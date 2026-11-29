@@ -29,13 +29,45 @@ function parseSources(raw) {
   return raw
     .map((item) => {
       if (!item) return null;
-      if (typeof item === "string") return { title: item, url: "" };
+      if (typeof item === "string") {
+        const value = item.trim();
+        if (!value) return null;
+        // Plain URL strings in front matter → clickable source links.
+        if (/^https?:\/\//i.test(value)) {
+          return { title: value, url: value };
+        }
+        return { title: value, url: "" };
+      }
       return {
         title: String(item.title || item.name || "").trim(),
         url: String(item.url || "").trim(),
       };
     })
     .filter((item) => item && item.title);
+}
+
+/**
+ * Pull a leading Short answer block (and optional leading H1) out of HTML so
+ * the detail template can render Short answer immediately under the page H1,
+ * before the founder byline. Existing posts that start with Short answer get
+ * the same treatment; posts without one are unchanged.
+ */
+function extractShortAnswerLead(html) {
+  let remaining = String(html || "");
+  let shortAnswerHtml = null;
+
+  // Drop a leading H1 — the page template already renders post.title as H1.
+  remaining = remaining.replace(/^\s*<h1\b[^>]*>[\s\S]*?<\/h1>\s*/i, "");
+
+  const shortAnswerMatch = remaining.match(
+    /^\s*(<(?:p|div)\b[^>]*>\s*(?:<(?:strong|b)\b[^>]*>)?\s*Short answer:[\s\S]*?<\/(?:p|div)>)\s*/i
+  );
+  if (shortAnswerMatch) {
+    shortAnswerHtml = shortAnswerMatch[1];
+    remaining = remaining.slice(shortAnswerMatch[0].length);
+  }
+
+  return { shortAnswerHtml, content: remaining };
 }
 
 function parseFaqs(raw) {
@@ -221,14 +253,19 @@ function normalizePost(filePath, raw) {
   if (!slug || isRetiredBlogSlug(slug)) return null;
 
   const title = String(data.title || "").trim();
-  const description = String(data.description || data.excerpt || "").trim();
+  // Accept meta_description (daily draft convention) alongside description/excerpt.
+  const description = String(
+    data.description || data.meta_description || data.excerpt || ""
+  ).trim();
   if (!title || !description) return null;
 
   const dateValue = data.date ? new Date(data.date) : null;
   if (!dateValue || Number.isNaN(dateValue.getTime())) return null;
 
   const htmlBody = wrapTables(marked.parse(content || ""));
-  const { html, toc } = injectHeadingIds(htmlBody);
+  const { shortAnswerHtml, content: bodyWithoutLead } =
+    extractShortAnswerLead(htmlBody);
+  const { html, toc } = injectHeadingIds(bodyWithoutLead);
   // Prefer existing targetService slug; accept target_service_url as alias.
   const targetService =
     normalizeServiceKey(data.targetService) ||
@@ -269,9 +306,16 @@ function normalizePost(filePath, raw) {
     serviceHref: service ? `/services/${service.slug}` : null,
     sources,
     faqs,
+    shortAnswerHtml,
     content: html,
+    // Full HTML (including Short answer) for FAQ extraction / word counts.
+    contentWithLead: shortAnswerHtml
+      ? `${shortAnswerHtml}\n${html}`
+      : html,
     toc,
-    readTime: estimateReadTime(html),
+    readTime: estimateReadTime(
+      shortAnswerHtml ? `${shortAnswerHtml}\n${html}` : html
+    ),
     imageUrl: data.imageUrl
       ? String(data.imageUrl)
       : "/images/Web.png",

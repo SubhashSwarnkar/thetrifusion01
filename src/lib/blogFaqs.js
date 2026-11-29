@@ -12,7 +12,8 @@ export function extractBlogFaqs(html = "") {
 
   while ((match = h2Regex.exec(html)) !== null) {
     const headingText = match[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
-    if (/faq/i.test(headingText)) {
+    // Match "FAQ", "FAQs", or the full phrase "Frequently asked questions".
+    if (/\bfaqs?\b|frequently\s+asked\s+questions/i.test(headingText)) {
       faqStart = match.index;
       faqHeadingLength = match[0].length;
       break;

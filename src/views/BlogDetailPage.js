@@ -87,7 +87,14 @@ export default function BlogDetailPage({
               <h1 className="mb-4 text-3xl font-bold text-theme-blue sm:text-4xl md:text-5xl">
                 {post.title}
               </h1>
-              <p className="mb-6 text-lg text-gray-600">{post.excerpt}</p>
+              {post.shortAnswerHtml ? (
+                <div
+                  className="blog-html mb-6 text-lg leading-relaxed text-gray-700"
+                  dangerouslySetInnerHTML={{ __html: post.shortAnswerHtml }}
+                />
+              ) : (
+                <p className="mb-6 text-lg text-gray-600">{post.excerpt}</p>
+              )}
               <FounderByline
                 compact
                 publishedLabel={`Published on ${formatDate(post.date)}`}
@@ -113,7 +120,11 @@ export default function BlogDetailPage({
 
             <BlogAdBottom />
 
-            {faqs.length > 0 ? (
+            {/* Skip duplicate FAQ block when the article body already has an FAQ heading. */}
+            {faqs.length > 0 &&
+            !/<h2\b[^>]*>[\s\S]*?(?:\bfaqs?\b|frequently\s+asked\s+questions)[\s\S]*?<\/h2>/i.test(
+              post.content || ""
+            ) ? (
               <section className="mt-12 border-t border-gray-200 pt-8" id="faq">
                 <h2 className="mb-6 text-2xl font-bold text-theme-blue">
                   Frequently asked questions
