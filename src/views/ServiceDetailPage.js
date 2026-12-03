@@ -11,6 +11,8 @@ import BrandTrustStrip from "components/BrandTrustStrip";
 import ServiceIcon from "components/ServiceIcon";
 import WhatsAppButton from "components/WhatsAppButton";
 import ShortLeadForm from "components/ShortLeadForm";
+import ServiceInquiryForm from "components/ServiceInquiryForm";
+import ServiceConversionProof from "components/ServiceConversionProof";
 import { getServiceBySlug, services } from "data/servicesData";
 import {
   INDEXED_HUB_REFERRING_LINKS,
@@ -28,7 +30,22 @@ import FounderByline from "components/FounderByline";
 import EvChargingProductLayout from "components/EvChargingProductLayout";
 import { FOUNDER } from "data/founder";
 import { trackEvent, AnalyticsEvents } from "utils/analytics";
-import { COMPANY_PHONE_DISPLAY, WHATSAPP_NUMBER } from "data/companyInfo";
+import {
+  COMPANY_EMAIL,
+  COMPANY_PHONE_DISPLAY,
+  WHATSAPP_NUMBER,
+} from "data/companyInfo";
+import { isRetiredBlogSlug } from "data/retiredBlogSlugs";
+
+function isUsableServiceLink(path) {
+  if (!path) return false;
+  if (!path.startsWith("/blog/")) return true;
+  const slug = path
+    .replace(/^\/blog\//, "")
+    .replace(/\/+$/, "")
+    .split(/[?#]/)[0];
+  return !isRetiredBlogSlug(slug);
+}
 
 const FINTECH_CHILD_PRODUCTS = [
   {
@@ -314,10 +331,38 @@ function phoneTelHref() {
   return digits ? `tel:+${digits}` : "tel:+916378133780";
 }
 
-function ServiceMidCta({ service }) {
-  const contactHref = canonicalInternalHref(
-    service.primaryCtaHref || `/contact?service=${service.slug}`
+function servicePrimaryHref(service) {
+  return canonicalInternalHref(
+    service.primaryCtaHref ||
+      (service.inquiryForm ? "#lead-form" : `/contact?service=${service.slug}`)
   );
+}
+
+function ServiceLeadForm({ service }) {
+  if (service.inquiryForm) {
+    return (
+      <ServiceInquiryForm
+        serviceLabel={service.leadProjectType || service.title}
+        leadSource={`service_${service.slug}`}
+        heading={
+          service.formHeading ||
+          "Request a Quote / Book a 15-min Architecture Call"
+        }
+        submitLabel={service.formSubmitLabel || "Request a quote"}
+      />
+    );
+  }
+  return (
+    <ShortLeadForm
+      defaultProjectType={service.leadProjectType || "Other"}
+      leadSource={`service_${service.slug}`}
+      heading={service.formHeading || "Get a scoped next step"}
+    />
+  );
+}
+
+function ServiceMidCta({ service }) {
+  const contactHref = servicePrimaryHref(service);
   return (
     <section className="container mx-auto px-5 py-10">
       <div className="bg-gradient-to-r from-theme-blue via-theme-purple to-theme-cyan rounded-[2rem] p-8 md:p-10 text-white shadow-xl">
@@ -448,7 +493,7 @@ export default function ServiceDetailPage({
     const mergedLinks = [];
     for (const item of [...hubReferringLinks, ...(service.relatedLinks || [])]) {
       const path = canonicalInternalHref(item.href);
-      if (!path || path.startsWith("/blog") || seen.has(path)) continue;
+      if (!isUsableServiceLink(path) || seen.has(path)) continue;
       seen.add(path);
       mergedLinks.push({ ...item, href: absoluteSiteUrl(path) });
     }
@@ -526,17 +571,26 @@ export default function ServiceDetailPage({
               )}
 
               <div className="flex flex-col sm:flex-row flex-wrap gap-3 mb-3">
-                <Link
-                  href={canonicalInternalHref(
-                    service.primaryCtaHref || `/contact?service=${service.slug}`
-                  )}
+                <a
+                  href={servicePrimaryHref(service)}
                   className="inline-flex items-center justify-center px-7 py-3.5 bg-theme-purple text-white rounded-full font-bold shadow-lg shadow-theme-purple/25 hover:bg-dark-theme-purple hover:scale-[1.02] transition-all"
                 >
-                  {service.primaryCtaLabel || "Get a free scoped estimate"}
+                  {service.primaryCtaLabel || "Request a quote"}
                   <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                   </svg>
-                </Link>
+                </a>
+                <WhatsAppButton
+                  directLink
+                  message={
+                    service.whatsappMessage ||
+                    `Hi TheTriFusion, I need help with ${service.title}.`
+                  }
+                  className="inline-flex items-center justify-center px-7 py-3.5 bg-emerald-500 text-white rounded-full font-bold hover:bg-emerald-600 transition-colors"
+                  label="WhatsApp us"
+                >
+                  WhatsApp us
+                </WhatsAppButton>
                 {service.secondaryCtaHref ? (
                   <Link
                     href={canonicalInternalHref(service.secondaryCtaHref)}
@@ -544,19 +598,7 @@ export default function ServiceDetailPage({
                   >
                     {service.secondaryCtaLabel || "Learn more"}
                   </Link>
-                ) : (
-                  <WhatsAppButton
-                    directLink
-                    message={
-                      service.whatsappMessage ||
-                      `Hi TheTriFusion, I need help with ${service.title}.`
-                    }
-                    className="inline-flex items-center justify-center px-7 py-3.5 bg-emerald-500 text-white rounded-full font-bold hover:bg-emerald-600 transition-colors"
-                    label="WhatsApp us"
-                  >
-                    WhatsApp us
-                  </WhatsAppButton>
-                )}
+                ) : null}
               </div>
               <div className="flex flex-wrap items-center gap-x-4 gap-y-2 mb-8 text-sm">
                 <a
@@ -569,6 +611,12 @@ export default function ServiceDetailPage({
                   className="font-semibold text-theme-blue hover:text-theme-purple underline-offset-4 hover:underline"
                 >
                   Call {COMPANY_PHONE_DISPLAY || "+91 63781 33780"}
+                </a>
+                <a
+                  href={`mailto:${COMPANY_EMAIL || "contact@thetrifusion.in"}`}
+                  className="font-semibold text-theme-blue hover:text-theme-purple underline-offset-4 hover:underline"
+                >
+                  {COMPANY_EMAIL || "contact@thetrifusion.in"}
                 </a>
                 {service.hidePricingEstimates ? null : (
                   <Link
@@ -598,13 +646,7 @@ export default function ServiceDetailPage({
             </div>
 
             <div className="relative space-y-6">
-              <div className="hidden lg:block">
-                <ShortLeadForm
-                  defaultProjectType={service.leadProjectType || "Other"}
-                  leadSource={`service_${service.slug}`}
-                  heading={service.formHeading || "Get a scoped next step"}
-                />
-              </div>
+              <ServiceLeadForm service={service} />
               <div className="relative">
                 <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-theme-purple via-theme-cyan to-theme-pink opacity-50 blur-sm" />
                 <div className="relative w-full aspect-[4/3] rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-gray-50">
@@ -632,13 +674,7 @@ export default function ServiceDetailPage({
 
       <AnswerFirst block={service.answerFirst} />
 
-      <div className="lg:hidden container mx-auto px-5 pb-8">
-        <ShortLeadForm
-          defaultProjectType={service.leadProjectType || "Other"}
-          leadSource={`service_${service.slug}`}
-          heading={service.formHeading || "Get a scoped next step"}
-        />
-      </div>
+      <ServiceConversionProof proof={service.conversionProof} />
 
       <section
         aria-label={`${FOUNDER.name}, ${FOUNDER.jobTitle}`}
@@ -738,9 +774,9 @@ export default function ServiceDetailPage({
               )}
             </>
           )}
-          <Link href={canonicalInternalHref(service.primaryCtaHref || "/contact")} className="ml-auto text-theme-purple font-black hover:underline whitespace-nowrap">
-            {service.primaryCtaLabel || "Get a free scoped estimate"} →
-          </Link>
+          <a href={servicePrimaryHref(service)} className="ml-auto text-theme-purple font-black hover:underline whitespace-nowrap">
+            {service.primaryCtaLabel || "Request a quote"} →
+          </a>
         </div>
       </nav>
 
@@ -1025,14 +1061,12 @@ export default function ServiceDetailPage({
                   "Phased weekly sprints with continuous staging access. Focused MVPs launch in 6–8 weeks; complex workflows in 10–12 weeks."}
               </p>
             </div>
-            <Link
-              href={canonicalInternalHref(
-                service.primaryCtaHref || `/contact?service=${service.slug}`
-              )}
+            <a
+              href={servicePrimaryHref(service)}
               className="w-full text-center py-3 rounded-xl bg-theme-purple text-white font-bold text-sm hover:bg-dark-theme-purple transition-all shadow-md"
             >
               Request Scoped Timeline →
-            </Link>
+            </a>
           </div>
 
           <div className="p-7 rounded-2xl border border-theme-cyan/30 bg-cyan-50/50 shadow-sm flex flex-col justify-between">
@@ -1047,14 +1081,12 @@ export default function ServiceDetailPage({
                 Share your requirements, mockups, or workflow notes. We return a written scope of work within 24 hours.
               </p>
             </div>
-            <Link
-              href={canonicalInternalHref(
-                service.primaryCtaHref || `/contact?service=${service.slug}`
-              )}
+            <a
+              href={servicePrimaryHref(service)}
               className="w-full text-center py-3 rounded-xl bg-theme-blue text-white font-bold text-sm hover:bg-theme-purple transition-all shadow-md"
             >
-              Get a free scoped estimate →
-            </Link>
+              Request a quote →
+            </a>
           </div>
         </div>
       </section>
@@ -1210,7 +1242,7 @@ export default function ServiceDetailPage({
         // GSC "Discovered" service URLs still appear on indexed hubs.
         for (const item of [...(service.relatedLinks || []), ...hubReferringLinks]) {
           const path = canonicalInternalHref(item.href);
-          if (!path || path.startsWith("/blog") || seen.has(path)) continue;
+          if (!isUsableServiceLink(path) || seen.has(path)) continue;
           seen.add(path);
           mergedLinks.push({
             ...item,
@@ -1254,14 +1286,12 @@ export default function ServiceDetailPage({
               "Share the problem, the users, and the deadline. We will come back with a scoped next step from Jaipur."}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link
-              href={canonicalInternalHref(
-                service.primaryCtaHref || `/contact?service=${service.slug}`
-              )}
+            <a
+              href={servicePrimaryHref(service)}
               className="inline-flex items-center px-8 py-3.5 bg-white text-theme-purple rounded-full font-bold hover:bg-light-theme-purple transition-colors shadow-lg"
             >
-              {service.primaryCtaLabel || "Get a free scoped estimate"}
-            </Link>
+              {service.primaryCtaLabel || "Request a quote"}
+            </a>
             <WhatsAppButton
               directLink
               message={

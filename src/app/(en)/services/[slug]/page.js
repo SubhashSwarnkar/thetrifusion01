@@ -161,7 +161,10 @@ export default function RoutePage({ params }) {
             />
           ) : null
         }
-        relatedGuides={getMarkdownGuidesForService(service.slug, 4)}
+        relatedGuides={getMarkdownGuidesForService(
+          service.slug,
+          service.inquiryForm ? 6 : 4
+        )}
       />
     </>
   );

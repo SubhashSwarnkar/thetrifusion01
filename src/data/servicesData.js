@@ -6,6 +6,7 @@ import BuildWebsite from "../assets/images/hero/BuildWebsite.png";
 import SoftwareFeatures from "../assets/images/Services/SoftwareFeatures.png";
 import { nicheServices } from "./nicheServicesData";
 import { servicePageSeo } from "./servicePageSeo";
+import { isRetiredBlogSlug } from "./retiredBlogSlugs";
 
 const coreServices = [
   {
@@ -2059,6 +2060,9 @@ const coreServices = [
 function liveHrefForRetiredBlog(href) {
   const s = String(href || "").toLowerCase();
   if (!s.startsWith("/blog/")) return href;
+  const slug = s.replace(/^\/blog\//, "").replace(/\/+$/, "").split(/[?#]/)[0];
+  // Keep live markdown guides intact — only rewrite known 410 slugs.
+  if (!isRetiredBlogSlug(slug)) return href;
   if (s.includes("ecommerce") || s.includes("shopify") || s.includes("woocommerce")) {
     return "/solutions/ecommerce-website-development";
   }

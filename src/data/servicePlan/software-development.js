@@ -27,16 +27,19 @@ export default {
   breadcrumbName: "Custom Software Development",
   serviceType: "Custom Software Development",
   whyHeading: "Why SMEs choose TheTriFusion for custom software",
-  primaryCtaLabel: "Get a software estimate",
-  primaryCtaHref: "/contact?service=software-development",
+  inquiryForm: true,
+  primaryCtaLabel: "Request a software quote",
+  primaryCtaHref: "#lead-form",
   whatsappMessage: "Hi TheTriFusion, I need custom software for: ",
   leadProjectType: "Custom software",
-  formHeading: "Describe your software in 1 message",
+  formHeading: "Request a Quote / Book a 15-min Architecture Call",
+  formSubmitLabel: "Request a software quote",
   midCtaText:
     "Share your users, must-have modules and deadline. We reply with a written range.",
   subjectOfCaseStudies: [
     "/portfolio/plugone-ev-charging-platform",
     "/portfolio/connect-dairy-supply-chain",
+    "/portfolio/atharv-narayan-dairy-logistics-website",
     "/portfolio/dailyconcepts-ecommerce-pos",
   ],
   caseStudy: {
@@ -46,6 +49,32 @@ export default {
       "Live EV charging product, dairy operations platform, and ecommerce plus POS-style admin — all built as custom software.",
     href: "/portfolio/plugone-ev-charging-platform",
     hrefLabel: "PlugOne case study",
+  },
+  conversionProof: {
+    kicker: "Verified work",
+    heading: "Live portfolio and custom CRM vs Zoho guide",
+    intro:
+      "Open Connect Dairy and Atharv Narayan on the portfolio, then the published guide on when custom software beats boxed CRM.",
+    items: [
+      {
+        kind: "portfolio",
+        href: "/portfolio/connect-dairy-supply-chain",
+        title: "Connect Dairy operations platform",
+        text: "Live fleet, role and P&L operations — verify at connectdairy.in.",
+      },
+      {
+        kind: "portfolio",
+        href: "/portfolio/atharv-narayan-dairy-logistics-website",
+        title: "Atharv Narayan Dairy Solutions",
+        text: "Live bilingual dairy-services website for Jaipur and Bhilwara.",
+      },
+      {
+        kind: "guide",
+        href: "/blog/custom-crm-vs-zoho-leadsquared-salesforce-cost-india",
+        title: "Custom CRM vs Zoho, LeadSquared, Salesforce",
+        text: "3-year cost math for Indian SMEs deciding build vs buy.",
+      },
+    ],
   },
   scopeHeading: "Custom software we build",
   ctaText:
@@ -335,9 +364,19 @@ export default {
       text: "Live operations platform — fleet, roles and P&L.",
     },
     {
+      href: "/portfolio/atharv-narayan-dairy-logistics-website",
+      title: "Atharv Narayan Dairy Solutions",
+      text: "Live bilingual dairy-services website for Jaipur and Bhilwara.",
+    },
+    {
       href: "/portfolio/dailyconcepts-ecommerce-pos",
       title: "DailyConcepts ecommerce + POS",
       text: "Live storefront plus POS-style admin.",
+    },
+    {
+      href: "/blog/custom-crm-vs-zoho-leadsquared-salesforce-cost-india",
+      title: "Custom CRM vs Zoho cost guide",
+      text: "When custom software beats boxed CRM over three years.",
     },
   ],
 };

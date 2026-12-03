@@ -8,6 +8,7 @@ import { serviceRankingContent } from "./serviceRankingContent20260929";
 import { evChargingPageContent } from "./evChargingPageContent";
 import { servicePlanContent } from "./servicePlan/index";
 import { serviceIndiaOnpage } from "./serviceIndiaOnpage";
+import { isRetiredBlogSlug } from "./retiredBlogSlugs";
 
 export const servicePageSeo = {
   "software-development": {
@@ -797,10 +798,15 @@ for (const [slug, extra] of Object.entries(serviceIndiaOnpage)) {
   };
 }
 
-/** Drop retired /blog links from live service chrome (blogs are 410 Gone). */
+/** Drop retired (410) /blog links; keep live markdown guides. */
 function isLiveRelatedLink(link) {
   if (!link || typeof link.href !== "string") return false;
-  return !link.href.startsWith("/blog");
+  if (!link.href.startsWith("/blog/")) return true;
+  const slug = link.href
+    .replace(/^\/blog\//, "")
+    .replace(/\/+$/, "")
+    .split(/[?#]/)[0];
+  return !isRetiredBlogSlug(slug);
 }
 
 for (const slug of Object.keys(servicePageSeo)) {

@@ -11,11 +11,17 @@ import ServiceIcon from "components/ServiceIcon";
 import FounderByline from "components/FounderByline";
 import EvArchitectureDiagram from "components/EvArchitectureDiagram";
 import ShortLeadForm from "components/ShortLeadForm";
+import ServiceInquiryForm from "components/ServiceInquiryForm";
+import ServiceConversionProof from "components/ServiceConversionProof";
 import WhatsAppButton from "components/WhatsAppButton";
 import RelatedGuides from "components/RelatedGuides";
 import { FOUNDER } from "data/founder";
 import { trackEvent, AnalyticsEvents } from "utils/analytics";
-import { COMPANY_PHONE_DISPLAY, WHATSAPP_NUMBER } from "data/companyInfo";
+import {
+  COMPANY_EMAIL,
+  COMPANY_PHONE_DISPLAY,
+  WHATSAPP_NUMBER,
+} from "data/companyInfo";
 
 function InlineText({ text }) {
   if (!text) return null;
@@ -219,7 +225,28 @@ export default function EvChargingProductLayout({
       "Hi TheTriFusion, I want EV charging software. Chargers/sites: "
   )}`;
   const contactHref = canonicalInternalHref(
-    service.primaryCtaHref || "/contact?service=ev-charging-app-development"
+    service.primaryCtaHref ||
+      (service.inquiryForm
+        ? "#lead-form"
+        : "/contact?service=ev-charging-app-development")
+  );
+
+  const leadForm = service.inquiryForm ? (
+    <ServiceInquiryForm
+      serviceLabel={service.leadProjectType || "EV charging software"}
+      leadSource={`service_${service.slug}`}
+      heading={
+        service.formHeading ||
+        "Request a Quote / Book a 15-min Architecture Call"
+      }
+      submitLabel={service.formSubmitLabel || "Request a CMS quote"}
+    />
+  ) : (
+    <ShortLeadForm
+      defaultProjectType={service.leadProjectType || "EV charging software"}
+      leadSource={`service_${service.slug}`}
+      heading={service.formHeading || "Get an EV charging CMS demo"}
+    />
   );
 
   return (
@@ -261,15 +288,15 @@ export default function EvChargingProductLayout({
               </ul>
 
               <div className="flex flex-col sm:flex-row flex-wrap gap-3 mb-3">
-                <Link
+                <a
                   href={contactHref}
                   className="inline-flex items-center justify-center px-7 py-3.5 bg-theme-purple text-white rounded-full font-bold shadow-lg shadow-theme-purple/25 hover:bg-dark-theme-purple hover:scale-[1.02] transition-all"
                 >
-                  {service.primaryCtaLabel || "Get a CMS demo / quote"}
+                  {service.primaryCtaLabel || "Request a CMS quote"}
                   <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                   </svg>
-                </Link>
+                </a>
                 <WhatsAppButton
                   directLink
                   message={
@@ -294,6 +321,12 @@ export default function EvChargingProductLayout({
                 >
                   Call {COMPANY_PHONE_DISPLAY || "+91 63781 33780"}
                 </a>
+                <a
+                  href={`mailto:${COMPANY_EMAIL || "contact@thetrifusion.in"}`}
+                  className="font-semibold text-theme-blue hover:text-theme-purple underline-offset-4 hover:underline"
+                >
+                  {COMPANY_EMAIL || "contact@thetrifusion.in"}
+                </a>
                 <Link
                   href="/pricing"
                   className="font-semibold text-gray-600 hover:text-theme-purple underline-offset-4 hover:underline"
@@ -310,13 +343,7 @@ export default function EvChargingProductLayout({
             </div>
 
             <div className="relative space-y-6">
-              <div className="hidden lg:block">
-                <ShortLeadForm
-                  defaultProjectType={service.leadProjectType || "EV charging software"}
-                  leadSource={`service_${service.slug}`}
-                  heading={service.formHeading || "Get an EV charging CMS demo"}
-                />
-              </div>
+              {leadForm}
               <div className="relative">
                 <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-theme-purple via-theme-cyan to-theme-pink opacity-40 blur-sm" aria-hidden="true" />
                 <div className="relative w-full aspect-[4/3] rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-gray-50">
@@ -407,13 +434,7 @@ export default function EvChargingProductLayout({
         </div>
       </section>
 
-      <div className="lg:hidden container mx-auto px-5 pb-8">
-        <ShortLeadForm
-          defaultProjectType={service.leadProjectType || "EV charging software"}
-          leadSource={`service_${service.slug}`}
-          heading={service.formHeading || "Get an EV charging CMS demo"}
-        />
-      </div>
+      <ServiceConversionProof proof={service.conversionProof} />
 
       {/* Sticky in-page nav */}
       <nav
@@ -1084,12 +1105,12 @@ export default function EvChargingProductLayout({
             {service.ctaText}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link
+            <a
               href={contactHref}
               className="inline-flex items-center px-8 py-3.5 bg-white text-theme-purple rounded-full font-bold hover:bg-light-theme-purple transition-colors shadow-lg"
             >
-              {service.primaryCtaLabel || "Get a CMS demo / quote"}
-            </Link>
+              {service.primaryCtaLabel || "Request a CMS quote"}
+            </a>
             <WhatsAppButton
               directLink
               message={

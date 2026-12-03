@@ -22,14 +22,54 @@ export default {
   breadcrumbName: "EV Charging Management Software",
   schemaServiceName: "EV Charging Management Software",
   serviceType: "EV Charging Management Software",
-  primaryCtaLabel: "Get a CMS demo / quote",
-  primaryCtaHref: "/contact?service=ev-charging-app-development",
+  inquiryForm: true,
+  primaryCtaLabel: "Request a CMS quote",
+  primaryCtaHref: "#lead-form",
   whatsappMessage:
     "Hi TheTriFusion, I want EV charging software. Chargers/sites: ",
   leadProjectType: "EV charging software",
-  formHeading: "Get an EV charging CMS demo",
+  formHeading: "Request a Quote / Book a 15-min Architecture Call",
+  formSubmitLabel: "Request a CMS quote",
   midCtaText:
     "Share your charger make, OCPP version and number of sites for a written scope.",
+  conversionProof: {
+    kicker: "Verified work",
+    heading: "PlugOne case study and EV technical guides",
+    intro:
+      "Open the live PlugOne portfolio page and the published CSMS, OCPP, load-management and payments guides — no invented charger counts or uptime claims.",
+    items: [
+      {
+        kind: "portfolio",
+        href: "/portfolio/plugone-ev-charging-platform",
+        title: "PlugOne EV charging platform",
+        text: "Live client CMS + driver apps — OCPP and OCPI. Verify at plugone.in.",
+      },
+      {
+        kind: "guide",
+        href: "/blog/ev-charging-management-system-csms-architecture-india",
+        title: "CSMS architecture guide",
+        text: "OCPP WebSockets, sessions, tariffs and GST for Indian CPOs.",
+      },
+      {
+        kind: "guide",
+        href: "/blog/ocpp-1-6j-to-2-0-1-migration-guide-india",
+        title: "OCPP 1.6J → 2.0.1 migration",
+        text: "Device model, security profiles and dual-stack CMS checklist.",
+      },
+      {
+        kind: "guide",
+        href: "/blog/ev-charger-load-management-ocpp-smart-charging-india",
+        title: "EV load management with OCPP",
+        text: "Smart charging profiles for societies, offices and depots.",
+      },
+      {
+        kind: "guide",
+        href: "/blog/ev-charging-payments-india-upi-rfid-plug-and-charge",
+        title: "EV charging payments in India",
+        text: "UPI, RFID and Plug & Charge flows mapped to OCPP.",
+      },
+    ],
+  },
   answerFirst: {
     id: "quick-answer",
     heading: "What is EV charging management software? Key facts",
@@ -152,6 +192,31 @@ export default {
   ],
   relatedLinks: [
     {
+      href: "/portfolio/plugone-ev-charging-platform",
+      title: "PlugOne EV charging case study",
+      text: "Live client EV charging product — OCPP + OCPI.",
+    },
+    {
+      href: "/blog/ev-charging-management-system-csms-architecture-india",
+      title: "CSMS architecture guide",
+      text: "OCPP WebSockets, sessions, tariffs and GST for Indian CPOs.",
+    },
+    {
+      href: "/blog/ocpp-1-6j-to-2-0-1-migration-guide-india",
+      title: "OCPP 1.6J to 2.0.1 migration",
+      text: "Migration checklist for dual-stack CMS builds.",
+    },
+    {
+      href: "/blog/ev-charger-load-management-ocpp-smart-charging-india",
+      title: "EV load management guide",
+      text: "OCPP smart charging for societies and depots.",
+    },
+    {
+      href: "/blog/ev-charging-payments-india-upi-rfid-plug-and-charge",
+      title: "EV charging payments guide",
+      text: "UPI, RFID and Plug & Charge for CPO apps.",
+    },
+    {
       href: "/services/mobile-app-development",
       title: "driver app development",
       text: "iOS and Android delivery when the driver app sits in a broader mobile brief.",
@@ -170,11 +235,6 @@ export default {
       href: "/services/software-development",
       title: "custom software",
       text: "When charging is one module inside a larger product platform.",
-    },
-    {
-      href: "/portfolio/plugone-ev-charging-platform",
-      title: "PlugOne EV charging case study",
-      text: "Live client EV charging product — OCPP + OCPI.",
     },
   ],
 };

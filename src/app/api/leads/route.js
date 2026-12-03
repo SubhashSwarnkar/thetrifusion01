@@ -79,16 +79,32 @@ export async function POST(request) {
     const phone = normalizePhone(body.phone);
     const projectIdea = String(body.projectIdea || "").trim();
     const leadSource = String(body.leadSource || "discuss_form");
-    const isAdsShortLead = leadSource.startsWith("ads_");
+    // Compact ads + service-page forms: name + (phone or email) is enough.
+    const isShortLead =
+      leadSource.startsWith("ads_") || leadSource.startsWith("service_");
 
-    if (!name || !phone) {
+    if (!name) {
       return NextResponse.json(
         { ok: false, error: "Please fill out all required fields." },
         { status: 400 }
       );
     }
 
-    if (!isAdsShortLead && (!company || !email || !projectIdea)) {
+    const phoneDigits = phone.replace(/\D/g, "");
+    const hasPhone = phoneDigits.length >= 10;
+    const hasEmail = Boolean(email);
+
+    if (isShortLead) {
+      if (!hasPhone && !hasEmail) {
+        return NextResponse.json(
+          {
+            ok: false,
+            error: "Please provide a phone number or email address.",
+          },
+          { status: 400 }
+        );
+      }
+    } else if (!hasPhone || !company || !email || !projectIdea) {
       return NextResponse.json(
         { ok: false, error: "Please fill out all required fields." },
         { status: 400 }
@@ -102,7 +118,7 @@ export async function POST(request) {
       );
     }
 
-    if (phone.replace(/\D/g, "").length < 10) {
+    if (phone && phoneDigits.length > 0 && phoneDigits.length < 10) {
       return NextResponse.json(
         { ok: false, error: "Please provide a valid phone number." },
         { status: 400 }

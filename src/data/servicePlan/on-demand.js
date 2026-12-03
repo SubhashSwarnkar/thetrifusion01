@@ -7,7 +7,7 @@ import { NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: developer profiles (anonymised OK).
  */
 export default {
-  contentUpdatedAt: "2026-11-25",
+  contentUpdatedAt: "2026-12-03",
   metaTitle: "Hire Dedicated Developers India | React & Node from Jaipur",
   bannerTitle: "Hire Dedicated Developers in India",
   metaDescription:
@@ -15,6 +15,36 @@ export default {
   keywords:
     "hire dedicated developers India, hire React developers India, staff augmentation company Jaipur, hire Node developers India, dedicated development team Jaipur, hire developers Jaipur",
   industries: [],
+  inquiryForm: true,
+  primaryCtaLabel: "Request a dedicated seat quote",
+  primaryCtaHref: "#lead-form",
+  whatsappMessage:
+    "Hi TheTriFusion, I want to hire a dedicated developer. Stack / role: ",
+  leadProjectType: "Hire dedicated developers",
+  formHeading: "Request a Quote / Book a 15-min Architecture Call",
+  formSubmitLabel: "Request a seat quote",
+  midCtaText:
+    "Share the stack, hours per week and timezone overlap you need. We reply with a named-seat proposal.",
+  conversionProof: {
+    kicker: "Hiring guide",
+    heading: "Dedicated developer vs agency vs freelancer",
+    intro:
+      "Read the published contract checklist before you hire — NDA, IP, notice and IST overlap maths for US, UK, UAE and Australia clients.",
+    items: [
+      {
+        kind: "guide",
+        href: "/blog/hire-dedicated-developers-vs-agency-vs-freelancer-india-contract-checklist",
+        title: "Dedicated developer vs agency vs freelancer",
+        text: "Decision framework plus a 14-point India contract checklist.",
+      },
+      {
+        kind: "module",
+        href: "/services/software-development",
+        title: "Scoped custom software instead",
+        text: "When you want a written MVP and Friday demos, not a standing seat.",
+      },
+    ],
+  },
   answerFirst: {
     id: "quick-answer",
     heading: "Hire dedicated developers in India: the short answer",
@@ -116,7 +146,13 @@ export default {
         "No. This page is a named seat (staff-aug). A fixed MVP with a written definition of done belongs on software development or mobile app development.",
     },
   ],
+  replaceRelatedLinks: true,
   relatedLinks: [
+    {
+      href: "/blog/hire-dedicated-developers-vs-agency-vs-freelancer-india-contract-checklist",
+      title: "Dedicated developer vs agency vs freelancer",
+      text: "Contract checklist and IST overlap maths before you hire.",
+    },
     {
       href: "/services/software-development",
       title: "Custom software development",

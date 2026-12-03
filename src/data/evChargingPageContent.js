@@ -28,8 +28,9 @@ export const evChargingPageContent = {
   ctaHeading: "Ready for a white-label EV charging CMS demo?",
   ctaText:
     "Share charger make/model and OCPP version, number of sites, whether you need roaming, and your payment gateway. We reply with a written scope from Jaipur. Every quote is a written scope.",
-  primaryCtaLabel: "Get a CMS demo / quote",
-  primaryCtaHref: "/contact?service=ev-charging-app-development",
+  inquiryForm: true,
+  primaryCtaLabel: "Request a CMS quote",
+  primaryCtaHref: "#lead-form",
   secondaryCtaLabel: "See PlugOne case study",
   secondaryCtaHref: "/portfolio/plugone-ev-charging-platform",
   serviceType: "EV Charging Management Software",
@@ -39,7 +40,8 @@ export const evChargingPageContent = {
   whatsappMessage:
     "Hi TheTriFusion, I want EV charging software. Chargers/sites: ",
   leadProjectType: "EV charging software",
-  formHeading: "Get an EV charging CMS demo",
+  formHeading: "Request a Quote / Book a 15-min Architecture Call",
+  formSubmitLabel: "Request a CMS quote",
   midCtaText:
     "Share your charger make, OCPP version and number of sites for a written scope.",
   imageAlt:

@@ -41,12 +41,14 @@ export default {
   breadcrumbName: "Fintech App Development (BBPS, AEPS, DMT)",
   schemaServiceName: "Fintech App Development (BBPS, AEPS, DMT)",
   serviceType: "Fintech App Development (BBPS, AEPS, DMT)",
-  primaryCtaLabel: "Get a fintech software demo",
-  primaryCtaHref: "/contact?service=fintech-app-development",
+  inquiryForm: true,
+  primaryCtaLabel: "Request a fintech quote",
+  primaryCtaHref: "#lead-form",
   whatsappMessage:
     "Hi TheTriFusion, I want BBPS/AEPS/DMT software. API partner: ",
   leadProjectType: "Fintech (BBPS/AEPS/DMT)",
-  formHeading: "Get a BBPS/AEPS software demo",
+  formHeading: "Request a Quote / Book a 15-min Architecture Call",
+  formSubmitLabel: "Request a fintech quote",
   midCtaText:
     "Already have an API partner? Send their name on WhatsApp and get a go-live plan.",
   caseStudy: {
@@ -55,6 +57,44 @@ export default {
       "We build the software, not the banking licence. Delivery is scoped around your BBPOU, bank or AEPS partner, KYC vendor and settlement rules.",
     href: "/services/fintech-app-development",
     hrefLabel: "See BBPS, AEPS and DMT modules",
+  },
+  conversionProof: {
+    kicker: "Modules & guides",
+    heading: "AEPS/BBPS guide and four fintech product pages",
+    intro:
+      "Read the ownership guide, then open the BBPS, AEPS, DMT and recharge module pages. You bring the licensed API partner; we build the panels.",
+    items: [
+      {
+        kind: "guide",
+        href: "/blog/aeps-bbps-portal-ready-made-vs-white-label-vs-custom",
+        title: "AEPS/BBPS: ready-made vs white-label vs custom",
+        text: "What you own vs rent, with a practical ownership checklist.",
+      },
+      {
+        kind: "module",
+        href: "/services/fintech-app-development/bbps-software",
+        title: "BBPS software",
+        text: "Bharat BillPay retailer and distributor panels.",
+      },
+      {
+        kind: "module",
+        href: "/services/fintech-app-development/aeps-software",
+        title: "AEPS software",
+        text: "Aadhaar-enabled cash services — you bring sponsor-bank access.",
+      },
+      {
+        kind: "module",
+        href: "/services/fintech-app-development/dmt-software",
+        title: "DMT software",
+        text: "Domestic money transfer panels for retailer networks.",
+      },
+      {
+        kind: "module",
+        href: "/services/fintech-app-development/recharge-software",
+        title: "Recharge software",
+        text: "Mobile and DTH top-up panels on your aggregator API.",
+      },
+    ],
   },
   answerFirst: {
     id: "quick-answer",
@@ -243,6 +283,11 @@ export default {
     },
   ],
   relatedLinks: [
+    {
+      href: "/blog/aeps-bbps-portal-ready-made-vs-white-label-vs-custom",
+      title: "AEPS/BBPS portal ownership guide",
+      text: "Ready-made vs white-label vs custom — what you own vs rent.",
+    },
     {
       href: "/services/fintech-app-development/bbps-software",
       title: "BBPS software",
