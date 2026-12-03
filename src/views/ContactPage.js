@@ -156,7 +156,7 @@ export default function ContactPage() {
                   <span className="text-gradient">in Jaipur</span>
                 </h1>
                 <address className="text-xl md:text-2xl text-gray-500 font-light max-w-3xl mx-auto leading-relaxed not-italic">
-                  Trifusion Infotech Private Limited
+                  Trifusion Infotech Pvt Ltd (TheTriFusion)
                   <span className="block mt-3 text-base md:text-lg text-theme-blue">
                     {siteConfig.addressLine}
                   </span>
@@ -166,15 +166,109 @@ export default function ContactPage() {
                   >
                     {siteConfig.phone}
                   </a>
+                  <a
+                    className="block mt-2 text-base md:text-lg font-semibold text-theme-purple"
+                    href={`mailto:${COMPANY_EMAIL}`}
+                  >
+                    {COMPANY_EMAIL}
+                  </a>
                   <span className="block mt-2 text-base text-gray-500">
                     {siteConfig.hoursLabel}
                   </span>
                 </address>
+                <p className="mt-8 text-base md:text-lg text-gray-600 font-light max-w-2xl mx-auto leading-relaxed">
+                  Use the form, call, or email to discuss custom software,
+                  websites, apps, fintech panels, EV charging software, or
+                  dedicated developers. We reply with a written next step — not
+                  a sales script.
+                </p>
             </div>
           </div>
         </section>
 
         <BrandTrustStrip />
+
+        <section className="relative py-16 bg-white border-b border-gray-100">
+          <div className="container mx-auto px-5">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 max-w-5xl mx-auto">
+              <div>
+                <h2 className="text-3xl font-black text-theme-blue tracking-tight mb-4">
+                  What happens after you reach out
+                </h2>
+                <ol className="space-y-4 text-gray-600 font-light leading-relaxed list-decimal list-inside">
+                  <li>
+                    We read your brief and reply during office hours (
+                    {siteConfig.hoursLabel}).
+                  </li>
+                  <li>
+                    You get a short clarifying call or WhatsApp thread so the
+                    scope is clear before any quote.
+                  </li>
+                  <li>
+                    We send a written next step — modules, timeline shape, and
+                    a price range when the brief is enough to estimate.
+                  </li>
+                </ol>
+                <p className="mt-4 text-sm text-gray-500 font-light">
+                  No invented response-time guarantees. If you already know the
+                  service, mention it in the form so we route the brief correctly.
+                </p>
+              </div>
+              <div>
+                <h2 className="text-3xl font-black text-theme-blue tracking-tight mb-4">
+                  Core services
+                </h2>
+                <p className="text-gray-600 font-light leading-relaxed mb-5">
+                  Browse the live service pages before you write — it helps us
+                  quote the right URL.
+                </p>
+                <ul className="space-y-3">
+                  {[
+                    {
+                      href: "/services",
+                      title: "All services",
+                      text: "Full catalog from the Jaipur studio.",
+                    },
+                    {
+                      href: "/services/software-development",
+                      title: "Custom software",
+                      text: "Portals, APIs, and ops tools.",
+                    },
+                    {
+                      href: "/services/fintech-app-development",
+                      title: "Fintech app development",
+                      text: "BBPS, AEPS, DMT, and recharge panels.",
+                    },
+                    {
+                      href: "/services/ev-charging-app-development",
+                      title: "EV charging software",
+                      text: "OCPP/OCPI CMS and driver apps.",
+                    },
+                    {
+                      href: "/services/on-demand",
+                      title: "Hire dedicated developers",
+                      text: "Named React, Node, or mobile seats.",
+                    },
+                  ].map((item) => (
+                    <li key={item.href}>
+                      <Link
+                        href={item.href}
+                        className="block rounded-2xl border border-gray-100 bg-gray-50 px-5 py-4 hover:border-theme-purple/40 hover:bg-white transition-colors"
+                      >
+                        <span className="block font-bold text-theme-blue">
+                          {item.title}
+                        </span>
+                        <span className="block text-sm text-gray-500 font-light mt-1">
+                          {item.text}
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
 
         <section className="relative py-20 bg-white">
           <div className="container mx-auto px-5">

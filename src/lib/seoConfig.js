@@ -84,7 +84,7 @@ export const pages = {
   "/contact": {
     title: "Contact TheTriFusion in Jaipur | Software Company Rajasthan",
     description:
-      "Contact TheTriFusion in Jaipur, Rajasthan for websites, apps, ecommerce, and digital marketing. Call, WhatsApp, or book a free consultation.",
+      "Contact Trifusion Infotech Pvt Ltd (TheTriFusion) at Amoro Building, Patrakar Colony, Jaipur 302020. Call +91 63781 33780 or email contact@thetrifusion.in — Mon–Sat 10 AM–7 PM IST.",
     keywords:
       "contact software company Jaipur, hire web developers Rajasthan, website development quote Jaipur, TheTriFusion contact",
   },

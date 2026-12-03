@@ -687,8 +687,8 @@ export default function ServiceDetailPage({
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {FINTECH_CHILD_PRODUCTS.map((item) => (
                 <li key={item.href}>
-                  <a
-                    href={absoluteSiteUrl(item.href)}
+                  <Link
+                    href={item.href}
                     className="block h-full rounded-xl border border-white bg-white p-4 hover:border-theme-purple/40 transition-colors"
                   >
                     <span className="block font-bold text-theme-purple mb-1">
@@ -697,7 +697,7 @@ export default function ServiceDetailPage({
                     <span className="block text-sm text-gray-600 font-light">
                       {item.text}
                     </span>
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -1206,6 +1206,8 @@ export default function ServiceDetailPage({
       {(() => {
         const seen = new Set();
         const mergedLinks = [];
+        // Prefer relatedLinks order, then hub boosts. Cap high enough that
+        // GSC "Discovered" service URLs still appear on indexed hubs.
         for (const item of [...(service.relatedLinks || []), ...hubReferringLinks]) {
           const path = canonicalInternalHref(item.href);
           if (!path || path.startsWith("/blog") || seen.has(path)) continue;
@@ -1216,7 +1218,7 @@ export default function ServiceDetailPage({
             title: item.title,
             text: item.text,
           });
-          if (mergedLinks.length >= 6) break;
+          if (mergedLinks.length >= 10) break;
         }
         if (!mergedLinks.length) return null;
         return (

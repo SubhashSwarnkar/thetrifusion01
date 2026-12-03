@@ -8,6 +8,8 @@ target_service_url: "https://thetrifusion.in/services/fintech-app-development"
 secondary_service_urls:
   - "https://thetrifusion.in/services/fintech-app-development/bbps-software"
   - "https://thetrifusion.in/services/fintech-app-development/aeps-software"
+  - "https://thetrifusion.in/services/fintech-app-development/dmt-software"
+  - "https://thetrifusion.in/services/fintech-app-development/recharge-software"
 target_query: "white label AEPS BBPS portal vs custom"
 sources:
   - "https://thetrifusion.in/pricing"
@@ -181,7 +183,7 @@ We are a software development company in Jaipur. We build the software, not the 
 What our published fintech offer covers, per our [service page](https://thetrifusion.in/services/fintech-app-development):
 
 - Retailer app, distributor panel, master distributor and admin, with roles, wallets, commission slabs and reports as scoped.
-- Modules for [BBPS bill payment software](https://thetrifusion.in/services/fintech-app-development/bbps-software), [AePS retailer software](https://thetrifusion.in/services/fintech-app-development/aeps-software), DMT/XDMT and recharge, integrated against the partner named in your contract.
+- Modules for [BBPS bill payment software](https://thetrifusion.in/services/fintech-app-development/bbps-software), [AePS retailer software](https://thetrifusion.in/services/fintech-app-development/aeps-software), [DMT software](https://thetrifusion.in/services/fintech-app-development/dmt-software) and [recharge software](https://thetrifusion.in/services/fintech-app-development/recharge-software), integrated against the partner named in your contract.
 - Android app published from your company's own Play Console account.
 - Full source code repository handover, deployment and CI/CD setup, and API documentation, as per the written scope.
 - A typical shape of about 1 week of discovery, 4–8 weeks of build and 2–3 weeks of UAT and go-live, i.e. 8–12 weeks after your sandbox access is ready.

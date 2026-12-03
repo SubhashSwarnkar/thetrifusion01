@@ -8,7 +8,7 @@ import { LIVE, NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: real CRM screenshots and one client outcome metric.
  */
 export default {
-  contentUpdatedAt: "2026-11-18",
+  contentUpdatedAt: "2026-12-03",
   replaceFaqs: true,
   replaceRelatedLinks: true,
   metaTitle: "Custom CRM Software Development Company in Jaipur, India",
@@ -140,7 +140,7 @@ export default {
       heading: "CRM or ERP: which do you need?",
       paragraphs: [
         "CRM here means the sales operating system: lead capture, account and contact masters, pipeline stages your team already uses, activity logging, quotations, and manager dashboards. WhatsApp notes and website form capture sit next to the deal — not in a parallel inbox. Network-marketing trees belong on [MLM software](/services/mlm-crm-development).",
-        "When the same company also needs inventory, GST ledgers, procurement or production, that is ERP work on [ERP software development](/services/erp-software-development). We can sequence CRM first and ERP second so sales does not wait for the warehouse go-live.",
+        "When the same company also needs inventory, GST ledgers, procurement or production, that is ERP work on [ERP software development](/services/erp-software-development). We can sequence CRM first and ERP second so sales does not wait for the warehouse go-live. Invoice entry, Tally sync and repetitive CRM updates without a model belong on [RPA services](/services/rpa).",
       ],
       comparison: {
         heading: "CRM or ERP: which do you need?",
@@ -291,6 +291,16 @@ export default {
   ],
   relatedLinks: [
     {
+      href: "/services/erp-software-development",
+      title: "ERP software development",
+      text: "Finance/GST, inventory, MRP, HR and multi-branch when CRM is not enough.",
+    },
+    {
+      href: "/services/rpa",
+      title: "RPA services",
+      text: "Invoice entry, Tally sync and CRM update bots beside the pipeline.",
+    },
+    {
       href: "/services/salesforce",
       title: "Salesforce customisation",
       text: "When you already pay for an org.",
@@ -304,11 +314,6 @@ export default {
       href: "/services/business-modernization",
       title: "Move from Excel to a CRM",
       text: "Phased spreadsheet cutovers into sales software.",
-    },
-    {
-      href: "/services/erp-software-development",
-      title: "ERP software development",
-      text: "Finance/GST, inventory, MRP, HR and multi-branch.",
     },
     {
       href: "/services/website-development",

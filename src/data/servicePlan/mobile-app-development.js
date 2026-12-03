@@ -8,7 +8,7 @@ import { LIVE, NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: client quotes for PlugOne and Connect Dairy.
  */
 export default {
-  contentUpdatedAt: "2026-11-18",
+  contentUpdatedAt: "2026-12-03",
   metaTitle: "Mobile App Development in India | iOS + Android from ₹50,000",
   bannerTitle: "Mobile App Development Company in India: iOS and Android",
   metaDescription:
@@ -79,7 +79,7 @@ export default {
       id: "app-types",
       heading: "Apps we build for iOS and Android",
       paragraphs: [
-        "Ecommerce apps, booking and delivery apps, field-force apps, customer portals, and ops apps that sit on the same API as a web admin. Store-specific process lives on the [iOS](/services/ios-app-development) and [Android](/services/android-app-development) pages. Design-only work is [UI/UX](/services/ui-ux-design).",
+        "Ecommerce apps, booking and delivery apps, field-force apps, customer portals, and ops apps that sit on the same API as a web admin. Store-specific process lives on the [iOS](/services/ios-app-development) and [Android](/services/android-app-development) pages. Design-only work is [UI/UX design](/services/ui-ux-design). App icon and identity sit on [branding](/services/branding); store listing art and in-app campaign kits sit on [graphic design](/services/graphic-design).",
       ],
     },
     {
@@ -238,6 +238,21 @@ export default {
   ],
   replaceRelatedLinks: true,
   relatedLinks: [
+    {
+      href: "/services/ui-ux-design",
+      title: "UI/UX design",
+      text: "Figma flows and component libraries before the mobile build.",
+    },
+    {
+      href: "/services/branding",
+      title: "Branding",
+      text: "App icon, colour and guidelines the stores can reuse.",
+    },
+    {
+      href: "/services/graphic-design",
+      title: "Graphic design",
+      text: "Store listing art and in-app campaign kits matched to the brand.",
+    },
     {
       href: "/services/android-app-development",
       title: "Android app development",

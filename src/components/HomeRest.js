@@ -35,7 +35,11 @@ export default function HomeRest({ latestGuides = [] }) {
             Looking for a specific build?
           </h2>
           <p className="text-gray-600 font-light leading-relaxed">
-            Browse{" "}
+            Start from the{" "}
+            <Link href="/services" prefetch={false} className="font-semibold text-theme-purple hover:underline">
+              services hub
+            </Link>
+            , or open{" "}
             <Link href="/services/android-app-development" prefetch={false} className="font-semibold text-theme-purple hover:underline">
               Android apps
             </Link>

@@ -8,6 +8,7 @@ target_service_url: "https://thetrifusion.in/services/crm-erp-development"
 secondary_service_urls:
   - "https://thetrifusion.in/services/salesforce"
   - "https://thetrifusion.in/services/erp-software-development"
+  - "https://thetrifusion.in/services/rpa"
 target_query: "custom CRM vs Zoho"
 sources:
   - "https://thetrifusion.in/services/crm-erp-development"
@@ -78,7 +79,7 @@ Our prices come from our [pricing page](https://thetrifusion.in/pricing) and ser
 | Salesforce Basic | ₹80,000 per project | Basic setup, standard configuration, up to 10 users, basic training |
 | Salesforce Standard | ₹2,00,000 per project | Custom configuration, up to 25 users, comprehensive training |
 | Salesforce Premium | ₹4,00,000 per project | Complete implementation, unlimited users, custom development |
-| RPA Basic (e.g. Tally sync) | ₹50,000 per project | 1–2 processes; our menu describes RPA as "invoice entry, Tally sync and CRM updates" |
+| [RPA Basic](https://thetrifusion.in/services/rpa) (e.g. Tally sync) | ₹50,000 per project | 1–2 processes; our menu describes RPA as "invoice entry, Tally sync and CRM updates" |
 
 We do not publish an annual maintenance (AMC) or hosting fee. Both are quoted on request after we see the scope. We are an independent team, not a Salesforce consulting partner, and Salesforce licences are always bought directly from Salesforce on your account ([our Salesforce page](https://thetrifusion.in/services/salesforce)).
 
@@ -113,7 +114,7 @@ How we got the custom line: hosting is a US$24 server plus a US$15 managed datab
 Common add-ons for every option:
 
 - **WhatsApp:** 3,000 utility and 2,000 marketing messages a month cost about ₹2,071 a month at Meta's India rates, or about ₹74,560 over three years. Connector fees come on top.
-- **Tally sync:** depends on scope. Our RPA Basic plan, which covers Tally sync work, starts at ₹50,000.
+- **Tally sync:** depends on scope. Our [RPA Basic plan](https://thetrifusion.in/services/rpa), which covers Tally sync work, starts at ₹50,000.
 
 **What this tells you honestly:**
 

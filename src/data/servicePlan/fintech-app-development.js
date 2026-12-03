@@ -7,7 +7,7 @@ import { NAP_LINE, SOURCES, TEAM } from "./_shared";
  * TODO OWNER: client count / operators live.
  */
 export default {
-  contentUpdatedAt: "2026-11-25",
+  contentUpdatedAt: "2026-12-03",
   replaceFaqs: true,
   replaceRelatedLinks: true,
   metaTitle: "Fintech App Development India | Jaipur BBPS, AEPS & DMT",
@@ -244,9 +244,24 @@ export default {
   ],
   relatedLinks: [
     {
-      href: "/services/mlm-crm-development",
-      title: "MLM software with e-wallet and payouts",
-      text: "When wallet payouts sit next to a compensation tree.",
+      href: "/services/fintech-app-development/bbps-software",
+      title: "BBPS software",
+      text: "Bharat BillPay retailer and distributor panels — you bring BBPOU access.",
+    },
+    {
+      href: "/services/fintech-app-development/aeps-software",
+      title: "AEPS software",
+      text: "Aadhaar-enabled cash services — you bring sponsor-bank access.",
+    },
+    {
+      href: "/services/fintech-app-development/dmt-software",
+      title: "DMT software",
+      text: "Domestic money transfer panels — you bring the bank or aggregator.",
+    },
+    {
+      href: "/services/fintech-app-development/recharge-software",
+      title: "Recharge software",
+      text: "Mobile and DTH top-up panels — you bring the aggregator API.",
     },
     {
       href: "/services/android-app-development",
@@ -264,24 +279,9 @@ export default {
       text: "CI/CD, hosting and monitoring for fintech backends.",
     },
     {
-      href: "/services/fintech-app-development/bbps-software",
-      title: "BBPS software",
-      text: "Bharat BillPay retailer and distributor panels.",
-    },
-    {
-      href: "/services/fintech-app-development/aeps-software",
-      title: "AEPS software",
-      text: "Aadhaar-enabled cash services — you bring sponsor-bank access.",
-    },
-    {
-      href: "/services/fintech-app-development/dmt-software",
-      title: "DMT software",
-      text: "Domestic money transfer panels — you bring the bank or aggregator.",
-    },
-    {
-      href: "/services/fintech-app-development/recharge-software",
-      title: "recharge software",
-      text: "Mobile and DTH top-up panels — you bring the aggregator API.",
+      href: "/services/mlm-crm-development",
+      title: "MLM software with e-wallet and payouts",
+      text: "When wallet payouts sit next to a compensation tree.",
     },
     {
       href: "/solutions/fintech-app-development-jaipur",

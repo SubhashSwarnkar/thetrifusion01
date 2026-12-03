@@ -561,6 +561,30 @@ export function webPageSchema({
   };
 }
 
+/** ContactPage + Organization graph for /contact indexing signals. */
+export function contactPageSchema() {
+  const url = absoluteSiteUrl("/contact");
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ContactPage",
+        "@id": `${url}#contactpage`,
+        url,
+        name: "Contact TheTriFusion in Jaipur",
+        description:
+          "Contact Trifusion Infotech Pvt Ltd (TheTriFusion) in Jaipur for custom software, websites, apps, fintech panels, and dedicated developers. Call, email, or use the form.",
+        isPartOf: { "@id": `${siteConfig.url}/#website` },
+        about: { "@id": ORGANIZATION_ID },
+        mainEntity: { "@id": ORGANIZATION_ID },
+        publisher: { "@id": ORGANIZATION_ID },
+        inLanguage: "en-IN",
+      },
+      organizationNode(),
+    ],
+  };
+}
+
 export function faqSchema(faqItems = [], inLanguage) {
   return {
     "@context": "https://schema.org",
