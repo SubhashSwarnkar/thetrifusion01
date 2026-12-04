@@ -79,33 +79,34 @@ export const getAllServicePricingPlans = () => {
             "E-commerce functionality"
           ]
         },
-        "mobile-app-development": {
+        // Key must match servicesData id ("mobile-development"), not the URL slug.
+        "mobile-development": {
           basic: [
-            "Single platform (iOS or Android)",
-            "Basic features",
-            "Standard UI/UX",
-            "App store submission",
+            "Android or iOS (or cross-platform MVP)",
+            "Up to ~5 core screens",
+            "Basic login",
+            "API integration",
+            "Play Store / App Store submission support",
             "1 month support"
           ],
           standard: [
-            "Cross-platform app",
-            "Advanced features",
-            "Custom UI/UX",
+            "Android + iOS (cross-platform)",
+            "About 10–15 screens",
+            "Admin panel",
             "Push notifications",
-            "3 months support",
-            "Analytics integration",
-            "Backend integration"
+            "Payment gateway integration",
+            "Store submission for both platforms",
+            "3 months support"
           ],
           premium: [
-            "Native iOS & Android",
-            "Premium features",
-            "Advanced UI/UX",
-            "Real-time updates",
+            "Custom / complex app",
+            "Complex or unlimited screens as scoped",
+            "Advanced backend & admin",
+            "Third-party integrations",
+            "Analytics setup",
+            "Post-launch support",
             "6 months support",
-            "24/7 support",
-            "Cloud backend",
-            "Advanced analytics",
-            "App optimization"
+            "Priority support"
           ]
         },
         "ui-ux-design": {
