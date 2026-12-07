@@ -236,25 +236,25 @@ We do not make charger hardware. We build the software that has to understand it
 
 ## FAQ
 
-**How does a 60 kW DC charger work?**
+### How does a 60 kW DC charger work?
 Power modules (for example two 30 kW modules; sizes vary by maker) turn three-phase AC into isolated DC. The charger checks cable insulation, matches the battery voltage, then supplies the current the car's battery management system requests, within its own limits.
 
-**Can a 120 kW dual-gun charger give 120 kW to two cars at once?**
+### Can a 120 kW dual-gun charger give 120 kW to two cars at once?
 No. Both guns share one module pool, so two cars typically get 60 + 60 kW, or an uneven split.
 
-**Which charger parts can cap power below the nameplate?**
+### Which charger parts can cap power below the nameplate?
 Modules that are current-limited at low pack voltage, the gun's current limit, a second car taking modules, a failed module, or heat derating at the cable or cabinet. The car's own taper is a separate limit, covered in our [charging time guide](https://thetrifusion.in/blog/ev-charging-time-india-kw-kwh-charging-curve).
 
-**Is IP54 enough for an outdoor charger in India?**
+### Is IP54 enough for an outdoor charger in India?
 IP54 and IP55 are both "dust protected", not dust-tight; IP55 adds water-jet protection. On dusty sites, filter maintenance matters more than the second digit.
 
-**What electricity connection does a 120 kW DC charger need?**
+### What electricity connection does a 120 kW DC charger need?
 By our calculation, about 126 kW of input power (≈128 kVA) at 95% efficiency and 0.99 power factor, before auxiliary loads. MoP's 2024 guidelines say DISCOMs must provide an LT connection up to 150 kW where a separate connection is applied for the charging station. Confirm the sanctioned load and connection type with your DISCOM.
 
-**Can the CSMS see CableCheck and PreCharge failures?**
+### Can the CSMS see CableCheck and PreCharge failures?
 Not natively in OCPP 1.6: only as a `Faulted` status with an error code, or via vendor codes and `DataTransfer`. Get the maker's code list before you buy.
 
-**What standards apply to DC chargers in India?**
+### What standards apply to DC chargers in India?
 MoP's 2024 Annexure I lists IS 17017-23 for 50–250 kW DC chargers, IS 17017-24 (CAN) or IS 15118 (PLC) for vehicle communication and IS 17017-2-3 for the connector, alongside CEA safety regulations. IS 17017-23 now has a 2026 revision, so check which edition a charger is certified against.
 
 ## Planning a DC network or a CSMS for one?
