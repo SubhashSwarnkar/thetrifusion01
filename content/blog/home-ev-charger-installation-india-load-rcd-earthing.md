@@ -35,7 +35,7 @@ Most home-charger guides stop at "call an electrician". This one is for owners w
 | Portable charger in a 15 A socket | Single-phase 230 V | Up to 15 A (≈ 3.45 kW ceiling) | Slowest. Tata.ev says its 7.2 kW AC charger charges "almost twice as fast as a 15A socket" ([Tata.ev](https://ev.tata.cars/charging-support.html)) |
 | 7.2–7.4 kW wallbox | Single-phase 230 V | ≈ 31–32 A | The common home choice. Needs real headroom in sanctioned load |
 | 11 kW wallbox | Three-phase 415 V | ≈ 15–16 A per phase | Only useful if the car's on-board charger accepts three-phase 11 kW |
-| 22 kW wallbox | Three-phase 415 V | ≈ 30–32 A per phase | Only useful if the car has a 22 kW on-board charger |
+| 22 kW wallbox | Three-phase 415 V | ≈ 30–32 A per phase | Only useful if the car has a 22 kW on-board charger. See [7.4 vs 11 vs 22 kW AC chargers](/blog/ac-ev-charger-7-4-vs-11-vs-22-kw-india). |
 
 The arithmetic behind the current column is simple:
 

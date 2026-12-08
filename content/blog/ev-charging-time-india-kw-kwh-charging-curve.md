@@ -212,7 +212,7 @@ It depends on the car's onboard charger and the wallbox. On published OEM figure
 Near full charge the battery's anode cannot safely absorb lithium as fast, so the BMS switches from constant current to constant voltage and the current falls. This protects the cells from lithium plating. The EPA notes that going beyond about 80% can double total charging time.
 
 ### Will a 22 kW AC charger charge my car faster than a 7.4 kW one?
-Only if the car's onboard charger accepts more than 7.4 kW. Many cars sold in India have 7.2–7.4 kW (or 3.3 kW) AC limits, so a 22 kW charger delivers no extra speed for them.
+Only if the car's onboard charger accepts more than 7.4 kW. Many cars sold in India have 7.2–7.4 kW (or 3.3 kW) AC limits, so a 22 kW charger delivers no extra speed for them. For a full buying comparison, see our guide to [7.4 vs 11 vs 22 kW AC chargers](/blog/ac-ev-charger-7-4-vs-11-vs-22-kw-india).
 
 ### What is the difference between kW and kWh for EV charging?
 kWh is energy: battery size or units added, which is what you are billed for. kW is power, the rate of charging. Time is kWh added divided by the average kW the car actually accepts.
