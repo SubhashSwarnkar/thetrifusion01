@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import {
   canonicalSitePathname,
   documentCanonicalPathname,
+  isGonePortfolioPath,
 } from "lib/canonicalPath";
 import { isRetiredBlogSlug } from "data/retiredBlogSlugs";
 
@@ -28,12 +29,7 @@ function isRemovedBlogPath(pathname) {
   if (path === "/blog" || path === "/blog/rss.xml") return false;
 
   const localeBlog = path.match(/^\/(es|pt|ar|id|hi)\/blog(?:\/(.*))?$/);
-  if (localeBlog) {
-    const rest = localeBlog[2] || "";
-    if (!rest) return false;
-    const slug = rest.split("/")[0];
-    return isRetiredBlogSlug(slug);
-  }
+  if (localeBlog) return true;
 
   if (!path.startsWith("/blog/")) return false;
   const slug = path.slice("/blog/".length).split("/")[0];
@@ -112,6 +108,9 @@ export function middleware(request) {
   // Retired blog slugs on ANY host — never 308 to apex then 410 (GSC Redirect error).
   // Skip for Next internals (they are never blog paths).
   if (!nextAsset && isRemovedBlogPath(pathname)) {
+    return goneResponse();
+  }
+  if (!nextAsset && isGonePortfolioPath(pathname)) {
     return goneResponse();
   }
 

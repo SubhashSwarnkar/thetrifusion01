@@ -166,7 +166,7 @@ A site built today will still be live in May 2027, and a plain-language notice b
 3. **Decide what the site must *do*.** Enquiries only? Bookings? Payments? A catalogue? Each step up moves you to the next price band.
 4. **List your languages.** English only, or English and Hindi? Plan it now.
 5. **Add the running costs.** Domain renewal, hosting at its *renewal* price, gateway fees, maintenance. Multiply by three years and add that to the build quote. That's your real cost.
-6. **Leave room for content.** Good photos and clear service copy do more for enquiries than any framework.
+6. **Leave room for content.** Good photos, [brand identity](https://thetrifusion.in/services/branding) and clear service copy do more for enquiries than any framework.
 
 If you want help shaping the design before you commit to a build, our [UI/UX design service](https://thetrifusion.in/services/ui-ux-design) lists a Basic plan from ₹20,000 for up to 5 screens with wireframes and a basic prototype. And once the site is live, getting found is a separate job; see our [digital marketing and SEO service](https://thetrifusion.in/services/digital-marketing).
 

@@ -85,6 +85,15 @@ export function canonicalSitePathname(pathname) {
   return portfolioCanonicalPath(path);
 }
 
+/** Unknown /portfolio/<x> or /project/<x> slugs (junk) → 410 in middleware. */
+export function isGonePortfolioPath(pathname) {
+  const path = pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname;
+  if (!/^\/(?:portfolio|project)\/[^/]+$/.test(path)) return false;
+  // Known slugs, /project/<known> and EXACT_REDIRECTS entries (e.g.
+  // atharv-narayan-wellness-website) resolve to something other than the hub.
+  return canonicalSitePathname(path) === "/portfolio";
+}
+
 /**
  * Pathname advertised in Link rel=canonical / HTML canonical / og:url.
  * Locale EV copies stay live (200, noindex) but point at the English money URL.

@@ -144,7 +144,7 @@ Design these screens with your [UI/UX design](https://thetrifusion.in/services/u
 
 ## Phase 5: listing, localisation and testing (1–2 weeks before launch)
 
-- [ ] Name, descriptions and screenshots that match the real build. Apple rejects misleading metadata (2.3) and generic review notes.
+- [ ] Name, descriptions and [screenshots](https://thetrifusion.in/services/graphic-design) that match the real build. Apple rejects misleading metadata (2.3) and generic review notes.
 - [ ] Working support URL and contact details; broken links are a common Apple issue.
 - [ ] **Hindi and regional listings.** Play supports translated listings including Hindi (hi-IN) ([Google](https://support.google.com/googleplay/android-developer/answer/9844778?hl=en)). For India, App Store Connect defaults to English (U.K.) and supports Hindi, Bangla, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, Telugu and Urdu ([Apple](https://developer.apple.com/help/app-store-connect/reference/app-store-localizations/)). Translate the listing only if the app works in that language.
 - [ ] Play closed test: testers who opt out before 14 days do not count, and Google asks how you recruited them and what feedback you acted on.

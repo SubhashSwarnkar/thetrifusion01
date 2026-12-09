@@ -162,7 +162,7 @@ export const nicheServices = [
     featuresImage: SoftwareFeatures,
     icon: "💳",
     platforms,
-    relatedBlogSlug: "fintech-app-development-india",
+    relatedBlogSlug: "aeps-bbps-portal-ready-made-vs-white-label-vs-custom",
     startingFrom: 99999,
     startingFromNote: "BBPS / AEPS / DMT software — retailer app + admin from ₹99,999",
     caseStudy: {

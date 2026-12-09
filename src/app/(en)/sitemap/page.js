@@ -1,7 +1,7 @@
 import HtmlSitemapPage from "views/HtmlSitemapPage";
 import JsonLd from "components/JsonLd";
 import { breadcrumbSchema } from "lib/schema";
-import { NOINDEX_PATHS, pageMetadata, pages } from "lib/seoConfig";
+import { NOINDEX_PATHS, REDIRECTED_STATIC_PATHS, pageMetadata, pages } from "lib/seoConfig";
 import { services } from "data/servicesData";
 import { seoLandingPages, getSeoLandingBySlug } from "data/seoLandingPages";
 import { REDIRECTED_SOLUTION_SLUGS } from "lib/solutionRedirects";
@@ -31,7 +31,12 @@ const GONE_CORE_PATHS = new Set();
 
 export default function RoutePage() {
   const core = Object.keys(pages)
-    .filter((path) => !NOINDEX_PATHS.has(path) && !GONE_CORE_PATHS.has(path))
+    .filter(
+      (path) =>
+        !NOINDEX_PATHS.has(path) &&
+        !GONE_CORE_PATHS.has(path) &&
+        !REDIRECTED_STATIC_PATHS.has(path)
+    )
     .map((path) => ({
       href: absoluteSiteUrl(path),
       label: CORE_LABELS[path] || path,

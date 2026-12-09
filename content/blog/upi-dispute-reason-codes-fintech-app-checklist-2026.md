@@ -197,9 +197,9 @@ More evidence means more personal data. Under the Digital Personal Data Protecti
 
 If you run a white-label retailer network from Jaipur or anywhere in Rajasthan (a retailer app, a distributor panel and an admin), you deal with a mix of rails, so dispute handling is messier than for a single online store.
 
-- **Recharge and bill payments:** a "debited but recharge not done" complaint is a classic not-received case. Your system needs the operator or biller confirmation reference next to the UTR. See how we approach this in [BBPS bill payment software](https://thetrifusion.in/services/fintech-app-development/bbps-software).
+- **Recharge and bill payments:** a "debited but recharge not done" complaint is a classic not-received case. Your system needs the operator or biller confirmation reference next to the UTR. See how we approach this in [BBPS bill payment software](https://thetrifusion.in/services/fintech-app-development/bbps-software) and [recharge software](https://thetrifusion.in/services/fintech-app-development/recharge-software).
 - **AEPS:** the RBI TAT for merchant-side AEPS failures is a credit adjustment within T+5 days by the acquirer. Your retailer app should show the retailer and customer the transaction status clearly instead of encouraging a second withdrawal attempt. Our [AEPS software](https://thetrifusion.in/services/fintech-app-development/aeps-software) page explains the device and sponsor-bank flows.
-- **DMT / IMPS:** IMPS failures follow a T+1 auto-reversal rule. Remitter-facing screens should show "pending" honestly and avoid instant retries to the same beneficiary.
+- **[DMT](https://thetrifusion.in/services/fintech-app-development/dmt-software) / IMPS:** IMPS failures follow a T+1 auto-reversal rule. Remitter-facing screens should show "pending" honestly and avoid instant retries to the same beneficiary.
 - **Wallet top-ups by UPI:** a deemed top-up that later succeeds must credit the retailer wallet exactly once. This is where idempotency and status re-checks pay off.
 
 A note on scope: software vendors like us build and integrate the product. The bank, BBPOU or aggregator relationship, and any licences, stay with the operator.
