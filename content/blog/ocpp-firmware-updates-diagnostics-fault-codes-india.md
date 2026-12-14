@@ -132,7 +132,7 @@ Each command below can help, or make things worse if fired at the wrong moment.
 |---|---|---|---|
 | Get fresh state | `TriggerMessage` (StatusNotification, Heartbeat, MeterValues, FirmwareStatusNotification…) | `TriggerMessage` | Use after reconnects or stale firmware status, not on a timer |
 | Restart software | `Reset` Soft / Hard | `Reset` OnIdle / Immediate | Prefer Soft/OnIdle; log who triggered it |
-| Free a stuck cable | `UnlockConnector` | `UnlockConnector` | Ends any running transaction on that connector first |
+| Free a stuck cable | `UnlockConnector` (ends any running transaction) | `UnlockConnector` (if an authorized transaction is ongoing, respond `OngoingAuthorizedTransaction` and do not unlock — CSMS should `RequestStopTransaction` first) | Prefer stop-then-unlock in 2.0.1; do not treat unlock as a session stop |
 | Take out of service | `ChangeAvailability` Inoperative | `ChangeAvailability` | Expect `Scheduled` if a session is running |
 | Start/stop for a driver | `RemoteStartTransaction` / `RemoteStopTransaction` | `RequestStartTransaction` / `RequestStopTransaction` | Match app UX to the charger's timeout |
 | Read/change settings | `GetConfiguration` / `ChangeConfiguration` | `GetVariables` / `SetVariables`, `GetBaseReport` | Store before/after values |
@@ -145,7 +145,7 @@ Spec details that should shape your code:
 
 - **Resets end sessions.** In 1.6, both soft and hard reset terminate any running transaction "normally" before rebooting, and a connector set to Unavailable stays that way after the reset. In 2.0.1, `OnIdle` returns `Scheduled` and waits for sessions to finish. `Immediate` ends them, and the transaction event carries `stopReason = ImmediateReset` ([2.0.1 B11/B12](https://raw.githubusercontent.com/mobilityhouse/ocpp/master/docs/v201/OCPP-2.0.1_part2_specification_edition2.pdf)). Show "1 active session will be stopped" before the operator confirms.
 - **`ChangeAvailability` persists.** Unavailable survives a reboot, so a forgotten setting is self-inflicted downtime. Report operator-disabled connectors daily.
-- **`UnlockConnector` is for cable retention**, not access doors or stopping sessions; use Remote Stop for that.
+- **`UnlockConnector` is for cable retention**, not access doors or stopping sessions. In OCPP 1.6 it ends any running transaction on that connector; in 2.0.1, if an authorized transaction is ongoing the station must reply `OngoingAuthorizedTransaction` and leave the connector locked — stop first with `RequestStopTransaction` (or Remote Stop in 1.6).
 - **Remote start depends on `AuthorizeRemoteTxRequests`.** If true, the charger authorises the idTag first; if false, the CMS checks it when `StartTransaction` arrives. The `ConnectionTimeOut` key decides when an unplugged start is cancelled ([OCPP 1.6 §5.11, §9.1.6](https://raw.githubusercontent.com/mobilityhouse/ocpp/master/docs/v16/ocpp-1.6.pdf)), so show a matching countdown in the app.
 - **`TriggerMessage` can be refused** (`Rejected`, `NotImplemented`) and returns only current data, never history.
 
