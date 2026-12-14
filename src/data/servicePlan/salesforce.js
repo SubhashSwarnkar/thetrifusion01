@@ -7,19 +7,19 @@ import { NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: any Salesforce project delivered (named, with permission).
  */
 export default {
-  contentUpdatedAt: "2026-11-18",
+  contentUpdatedAt: "2026-12-14",
   replaceFaqs: true,
   replaceRelatedLinks: true,
-  metaTitle: "Salesforce Developers in Jaipur | Flows, Apex & Integrations",
-  bannerTitle: "Salesforce Developers in Jaipur | Flows, Apex & Integrations",
+  metaTitle: "Salesforce Companies in Jaipur | Flows, Apex & Integrations",
+  bannerTitle: "Salesforce Customisation from Jaipur",
   metaDescription:
-    "Salesforce Flows, Apex/LWC, data migration and website or ERP integrations for orgs you already use. Independent Jaipur team. Work from ₹80,000.",
+    "Salesforce companies in Jaipur looking for Flows, Apex/LWC and integrations: independent TheTriFusion team on orgs you already pay for. From ₹80,000.",
   keywords:
-    "Salesforce developers Jaipur, Salesforce Flows Apex India, Salesforce integration India, Salesforce vs custom CRM",
+    "salesforce companies in jaipur, Salesforce developers Jaipur, Salesforce Flows Apex India, Salesforce integration India, Salesforce vs custom CRM",
   description:
     "TheTriFusion customises Salesforce from Jaipur for Indian sales teams: objects, Flows, Apex/LWC, and lead-form integrations into the org you already pay for. Configuration first; custom Apex when Flows are not enough. When commissions, MLM trees, or ops modules will never fit Salesforce cleanly, we say so and point to custom CRM/ERP or MLM software.",
   shortDescription:
-    "Salesforce Flows, Apex and integrations on an org you already pay for. From ₹80,000.",
+    "Salesforce Flows, Apex and integrations from Jaipur on an org you already pay for. From ₹80,000.",
   bannerDescription:
     "Objects, Flows, and website integrations on the org you already have — configuration first, custom code when standard is not enough.",
   locationLine:
@@ -239,7 +239,7 @@ export default {
       paragraphs: [
         "Flows, Apex and integrations on an org you already pay for, from ₹80,000. If a commissions CRM will not fit, see [custom CRM](/services/crm-erp-development).",
         "Indian mid-market teams often already pay for Sales Cloud and then ask for a commissions tree, Tally invoice sync, or a WhatsApp note on the lead. We implement what Fits Flows first. Apex and LWC when Flows are not enough. We are an independent Salesforce development team, not a Salesforce consulting partner. Published work starts from ₹80,000. If the cheaper long-term answer is a custom CRM, we say so before you buy more licences.",
-        "Kickoff is a video review of your org with the access you grant. Delivery is from Jaipur. Hindi field labels are ordinary when your sales team works in Hindi. Website or ERP connections are scoped after we read the other system’s docs.",
+        `Kickoff is a video review of your org with the access you grant, or a visit to ${NAP_LINE} when a Jaipur sales team wants to walk through the sandbox in person. Hindi field labels are ordinary when your sales team works in Hindi. Website or ERP connections are scoped after we read the other system’s docs. Partner vs independent buying notes: [Salesforce partner vs independent developer](/blog/salesforce-partner-vs-independent-developer-india-2026).`,
       ],
     },
   ],
@@ -248,6 +248,10 @@ export default {
       question: "Are you a Salesforce consulting partner?",
       answer:
         "No. We are an independent team that customises and integrates Salesforce orgs you already license. Licences are bought directly from Salesforce on your account.",
+    },
+    {
+      question: "Are you among Salesforce companies in Jaipur?",
+      answer: `We are an independent Salesforce development team based at ${NAP_LINE}. We customise and integrate orgs you already pay for — we are not a Salesforce consulting partner and we do not sell licences.`,
     },
     {
       question: "How much does Salesforce customization cost?",
@@ -310,6 +314,16 @@ export default {
       href: "/services/business-modernization",
       title: "Move from spreadsheets",
       text: "Spreadsheet cutovers into Salesforce or custom CRM.",
+    },
+    {
+      href: "/blog/salesforce-partner-vs-independent-developer-india-2026",
+      title: "Salesforce partner vs independent developer",
+      text: "How to choose without buying the wrong seat count.",
+    },
+    {
+      href: "/blog/custom-crm-vs-zoho-leadsquared-salesforce-cost-india",
+      title: "Custom CRM vs Zoho, LeadSquared, Salesforce",
+      text: "Cost and fit notes for Indian mid-market teams.",
     },
   ],
 };

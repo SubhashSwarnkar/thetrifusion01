@@ -446,17 +446,17 @@ export const servicePageSeo = {
     faqs: [],
   },
   salesforce: {
-    contentUpdatedAt: "2026-11-18",
-    metaTitle: "Salesforce Developers in Jaipur | Flows, Apex & Integrations",
+    contentUpdatedAt: "2026-12-14",
+    metaTitle: "Salesforce Companies in Jaipur | Flows, Apex & Integrations",
     metaDescription:
-      "Salesforce Flows, Apex/LWC, data migration and website or ERP integrations for orgs you already use. Independent Jaipur team. Work from ₹80,000.",
+      "Salesforce companies in Jaipur looking for Flows, Apex/LWC and integrations: independent TheTriFusion team on orgs you already pay for. From ₹80,000.",
     keywords:
-      "Salesforce developers Jaipur, Salesforce Flows Apex India, Salesforce developer Rajasthan, Salesforce integration Jaipur, Salesforce customization India",
-    bannerTitle: "Salesforce Developers in Jaipur | Flows, Apex & Integrations",
+      "salesforce companies in jaipur, Salesforce developers Jaipur, Salesforce Flows Apex India, Salesforce developer Rajasthan, Salesforce integration Jaipur, Salesforce customization India",
+    bannerTitle: "Salesforce Customisation from Jaipur",
     bannerDescription:
       "Objects, Flows, and website integrations on the org you already have — configuration first, custom code when standard is not enough.",
     shortDescription:
-      "Salesforce Flows, Apex and integrations on an org you already pay for. From ₹80,000.",
+      "Salesforce Flows, Apex and integrations from Jaipur on an org you already pay for. From ₹80,000.",
     description:
       "TheTriFusion customizes Salesforce from Jaipur for Indian sales teams: objects, Flows, and lead-form integrations into the org you already pay for. Configuration first; custom Apex when Flows are not enough. When commissions, MLM trees, or ops modules will never fit Salesforce cleanly, we say so and point to custom CRM/ERP or MLM software.",
     locationLine:

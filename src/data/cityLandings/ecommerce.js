@@ -15,13 +15,14 @@ export const ecommerceCityLandings = [
     slug: "ecommerce-website-development-jaipur",
     serviceAreaCity: "Jaipur",
     serviceAreaRegion: "Rajasthan",
-    title: "Ecommerce Website Development in Jaipur | Stores from ₹25,000",
-    h1: "Ecommerce Website Development in Jaipur — Jewellery, Craft and D2C",
+    title: "Ecommerce Website Development in Jaipur | From ₹25,000",
+    h1: "Ecommerce Website Development Company in Jaipur",
     navLabel: "Jaipur ecommerce (HQ)",
     metaDescription:
-      "Ecommerce website development in Jaipur: Shopify, WooCommerce or custom stores with Razorpay/UPI from ₹25,000. Jewellery, craft and D2C. Patrakar Colony studio.",
-    primaryKeyword: "ecommerce website development company in Jaipur",
+      "Ecommerce website development company in Jaipur: Shopify, WooCommerce or custom with Razorpay/UPI from ₹25,000. Jewellery, craft and D2C.",
+    primaryKeyword: "ecommerce website development company in jaipur",
     secondaryKeywords: [
+      "ecommerce website development in Jaipur",
       "jewellery ecommerce Jaipur",
       "Shopify development Jaipur",
       "Razorpay store Jaipur",
@@ -30,27 +31,27 @@ export const ecommerceCityLandings = [
     ],
     outcomeLine:
       "A Jaipur jeweller or craft brand gets a store that states metal, size and GST the way a buyer checks out — from ₹25,000, built at Patrakar Colony.",
-    intro: `TheTriFusion builds ecommerce websites in Jaipur: Shopify, WooCommerce or custom stores with Razorpay/UPI, Shiprocket when you already have a courier, and GST invoices on the order. The studio is ${NAP}. Published packages: website ${PRICE.website}, + Android ${PRICE.android}, + Android + iOS ${PRICE.ios}, high-end logistics ${PRICE.logistics}. The parent India write-up is [ecommerce website development company in India](${PARENT}).`,
+    intro: `TheTriFusion is an ecommerce website development company in Jaipur building Shopify, WooCommerce or custom stores with Razorpay/UPI, Shiprocket when you already have a courier, and GST invoices on the order. The studio is ${NAP}. Published packages: website ${PRICE.website}, + Android ${PRICE.android}, + Android + iOS ${PRICE.ios}, high-end logistics ${PRICE.logistics}. For platform comparison, pan-India FAQs and package detail, use the parent [ecommerce website development](${PARENT}) page.`,
     sections: [
       {
-        title: "Jewellery and craft catalogues that can check out",
-        body: `Jaipur jewellery needs metal, stone, weight and certification on the product page — and a made-to-order note when the piece is not in the tray. Craft and blue-pottery brands need size and shipping days that match the workshop, not a copied “24-hour dispatch”. We will not invent a BIS hallmark you cannot show.`,
+        title: "Jewellery, craft and D2C catalogues that can check out",
+        body: `Jaipur jewellery needs metal, stone, weight and certification on the product page — and a made-to-order note when the piece is not in the tray. Craft and blue-pottery brands need size and shipping days that match the workshop, not a copied “24-hour dispatch”. Sitapura exporters going direct need English (sometimes Hindi) product pages and a dealer or retail checkout path. We will not invent a BIS hallmark you cannot show.`,
       },
       {
-        title: "Razorpay, UPI and GST on the order",
-        body: `Checkout uses the gateway you contract. Your GSTIN is on the invoice. We do not hold settlement. COD is in scope only when you actually offer it.`,
+        title: "Razorpay, UPI, GST and courier on the order",
+        body: `Checkout uses the gateway you contract. Your GSTIN is on the invoice. We do not hold settlement. COD is in scope only when you actually offer it. Shiprocket or Delhivery connect when you already have the courier account — we do not pretend to be the 3PL. AI shopping agents and feed readiness are a separate readiness topic; see [AI shopping agents / store readiness](/blog/ai-shopping-agents-online-store-readiness-india).`,
       },
       {
-        title: "When Shopify vs WooCommerce vs custom",
-        body: `Shopify for a standard D2C catalogue. WooCommerce when the site is already WordPress. Custom when B2B rates, dealer logins or logistics rules will not fit an app. DailyConcepts India (dailyconceptsindia.com) is a live storefront we can name.`,
+        title: "When Shopify vs WooCommerce vs custom in Jaipur",
+        body: `Shopify for a standard D2C catalogue that needs to launch quickly. WooCommerce when the site is already WordPress. Custom when B2B rates, dealer logins or logistics rules will not fit an app. DailyConcepts India (dailyconceptsindia.com) is a live storefront we can name — not a GMV claim.`,
       },
       {
-        title: "Packages in INR",
-        body: `Website ${PRICE.website}. Website + Android ${PRICE.android}. Website + Android + iOS ${PRICE.ios}. High-end logistics ${PRICE.logistics}. Those are starting packages on the parent ecommerce page, not a GMV promise.`,
+        title: "Packages and delivery from Patrakar Colony",
+        body: `Website ${PRICE.website}. Website + Android ${PRICE.android}. Website + Android + iOS ${PRICE.ios}. High-end logistics ${PRICE.logistics}. Those are starting packages on the parent ecommerce page, not a GMV promise. Kickoff can be at ${NAP} or on video. Photos and SKUs usually gate the calendar more than code does.`,
       },
       {
-        title: "Parent page",
-        body: `Platform comparison, pan-India FAQs and packages: ecommerce website development company in Jaipur and India.`,
+        title: "When to use this page vs the India ecommerce page",
+        body: `Use this Jaipur page for local jewellery, craft and D2C store briefs. Use [ecommerce website development](${PARENT}) for India-wide packages, Shopify vs WooCommerce tables and national FAQs. Company websites without checkout belong on [website development in Jaipur](/solutions/website-development-company-jaipur).`,
       },
     ],
     faqs: [
@@ -69,6 +70,11 @@ export const ecommerceCityLandings = [
         answer:
           "When you already have the courier account. We do not pretend to be the 3PL.",
       },
+      {
+        question: "Is this the same as your India ecommerce page?",
+        answer:
+          "No. This page is Jaipur-local jewellery, craft and D2C context. The /solutions/ecommerce-website-development page is the India package and platform guide. Same studio.",
+      },
       gstFaq("Jaipur"),
     ],
     deliverables: [
@@ -77,6 +83,28 @@ export const ecommerceCityLandings = [
       "GST invoice on the order",
       "Shopify, WooCommerce or custom as scoped",
       "GST invoice from this company for the project",
+    ],
+    processSteps: [
+      {
+        title: "Catalogue brief",
+        description:
+          "SKUs, photos, metals/sizes, and whether checkout is retail, deposit, or dealer login. Meet at Patrakar Colony or on video.",
+      },
+      {
+        title: "Platform choice",
+        description:
+          "Shopify, WooCommerce or custom — written against your rules, not a default pitch.",
+      },
+      {
+        title: "Store build",
+        description:
+          "Catalogue, cart, checkout, gateway and courier as scoped. Weekly staging demos.",
+      },
+      {
+        title: "Launch",
+        description:
+          "GST invoice fields, test orders, and handover of admin access on your accounts.",
+      },
     ],
     audiences: [
       "Jaipur jewellers",
@@ -100,8 +128,21 @@ export const ecommerceCityLandings = [
       "ecommerce-website-development-jaipur",
       ["ecommerce-website-development"]
     ),
+    headings: { relatedLinks: "Related reading" },
     relatedLinks: [
       { href: PARENT, label: "Ecommerce website development company in India (parent page)" },
+      {
+        href: "/solutions/website-development-company-jaipur",
+        label: "Website development company in Jaipur",
+      },
+      {
+        href: "/blog/ai-shopping-agents-online-store-readiness-india",
+        label: "AI shopping agents — online store readiness",
+      },
+      {
+        href: "/blog/website-cost-jaipur-budget-vs-custom-nextjs-2026",
+        label: "Website cost in Jaipur 2026",
+      },
     ],
     cta: "Get a scoped Jaipur store estimate",
     updatedAt: UPDATED,

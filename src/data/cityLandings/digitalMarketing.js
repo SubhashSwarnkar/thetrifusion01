@@ -15,13 +15,14 @@ export const digitalMarketingCityLandings = [
     slug: "digital-marketing-company-jaipur",
     serviceAreaCity: "Jaipur",
     serviceAreaRegion: "Rajasthan",
-    title: "Digital Marketing Company in Jaipur | SEO & Ads from ₹15,000",
-    h1: "Digital Marketing Company in Jaipur — SEO, Google Ads and Meta Ads",
+    title: "Digital Marketing Company in Jaipur | From ₹15,000",
+    h1: "Digital Marketing Company in Jaipur",
     navLabel: "Jaipur digital marketing (HQ)",
     metaDescription:
       "Digital marketing company in Jaipur: local SEO, Google Ads and Meta Ads from ₹15,000. Ad spend separate. Studio at Patrakar Colony. No ranking guarantee.",
-    primaryKeyword: "digital marketing company in Jaipur",
+    primaryKeyword: "digital marketing company jaipur",
     secondaryKeywords: [
+      "digital marketing company in Jaipur",
       "SEO company Jaipur",
       "Google Ads agency Jaipur",
       "Meta Ads Jaipur jewellers",
@@ -30,27 +31,27 @@ export const digitalMarketingCityLandings = [
     ],
     outcomeLine:
       "A Jaipur jeweller, hotel or exporter gets SEO and ads on the site they already have — monthly reports, ad spend in their own accounts, no invented first-page promise.",
-    intro: `TheTriFusion runs SEO, Google Business Profile help, Google Ads and Meta Ads from ${NAP}. Published plans start at ${PRICE.basic}. Ad spend is billed to your Ads or Meta account, not included in the fee. We do not guarantee rankings. This page is the Jaipur service area. The parent write-up is [digital marketing](${PARENT}). We do not use the redirected slug digital-marketing-agency.`,
+    intro: `TheTriFusion is a digital marketing company in Jaipur running SEO, Google Business Profile help, Google Ads and Meta Ads from ${NAP}. Published plans start at ${PRICE.basic}. Ad spend is billed to your Ads or Meta account, not included in the fee. We do not guarantee rankings. This page is the Jaipur service area; the parent [digital marketing](${PARENT}) page is the India capability write-up.`,
     sections: [
       {
         title: "Local SEO for a real Jaipur NAP",
-        body: `Hotels, clinics and shops need the same name, address and phone on the site, the GST invoice and Google Business Profile. We will not create a second GBP for TheTriFusion at your shop. Rankings still depend on reviews and how crowded the query is.`,
+        body: `Hotels, clinics and shops need the same name, address and phone on the site, the GST invoice and Google Business Profile. Typical Jaipur work: category cleanup, photo guidance, and on-page titles that match how a C-Scheme or Sitapura buyer searches. We will not create a second GBP for TheTriFusion at your shop. Rankings still depend on reviews and how crowded the query is.`,
       },
       {
-        title: "Ads for jewellery, hotels and exporters",
-        body: `Google Ads for “jewellery showroom C-Scheme” is a different campaign from a Sitapura exporter looking for dealers. Meta Ads need creatives that match the live site. Graphic design is a sibling service when you need the pack.`,
+        title: "Ads and email for jewellery, hotels and exporters",
+        body: `Google Ads for “jewellery showroom C-Scheme” is a different campaign from a Sitapura exporter looking for dealers. Meta Ads need creatives that match the live site. Email campaigns belong in your own ESP account — see the [Mailchimp / email marketing plan for India](/blog/mailchimp-sale-email-marketing-plan-india) for a practical sequence. Graphic design is a sibling service when you need the creative pack.`,
       },
       {
-        title: "Published INR plans",
-        body: `Basic ${PRICE.basic}, Standard ${PRICE.standard}, Premium ${PRICE.premium}. Ad spend is extra. We do not invent ROAS.`,
+        title: "Published INR plans and delivery from Patrakar Colony",
+        body: `Basic ${PRICE.basic}, Standard ${PRICE.standard}, Premium ${PRICE.premium}. Ad spend is extra. We do not invent ROAS. Kickoff can be at ${NAP} or on video. Monthly written reports track the metric named in the scope — leads, qualified enquiries, or revenue only if you share access.`,
       },
       {
         title: "The site has to be eligible first",
-        body: `If the page cannot rank as a normal blue link, ads waste money. Fix titles and sitemap on website development, then market it.`,
+        body: `If the page cannot rank as a normal blue link, ads waste money. Fix titles and sitemap on [website development in Jaipur](/solutions/website-development-company-jaipur) or the parent [website development](/services/website-development) page, then market it.`,
       },
       {
-        title: "Parent page",
-        body: `India-wide SEO, Ads and CRO: digital marketing agency in Jaipur, India.`,
+        title: "When to use this page vs the India digital marketing page",
+        body: `Use this page for Jaipur-local SEO and ads briefs. Use [digital marketing](${PARENT}) for the India-wide service write-up, pricing tables and choosing criteria. Same studio at Patrakar Colony; different search intent.`,
       },
     ],
     faqs: [
@@ -62,12 +63,16 @@ export const digitalMarketingCityLandings = [
       },
       {
         question: "How much does digital marketing cost in Jaipur?",
-        answer: `Published plans start at ${PRICE.basic}. Ad spend is separate.`,
+        answer: `Published plans start at ${PRICE.basic}, then ${PRICE.standard} and ${PRICE.premium}. Ad spend is separate and billed to your accounts.`,
       },
       {
         question: "Will ads run from TheTriFusion’s account?",
         answer:
           "No. Campaigns sit in your Google Ads and Meta accounts. We ask for access.",
+      },
+      {
+        question: "Can we meet at your Jaipur office?",
+        answer: `Yes. The studio is at ${NAP}, Monday to Saturday, 10:00 AM to 7:00 PM IST. Discovery can also be video if you cannot leave the shop.`,
       },
       gstFaq("Jaipur"),
     ],
@@ -77,6 +82,28 @@ export const digitalMarketingCityLandings = [
       "Monthly written report",
       "Landing-page CRO notes",
       "GST invoice from Jaipur",
+    ],
+    processSteps: [
+      {
+        title: "Site and account review",
+        description:
+          "Search Console, live URLs, and Ads/Meta access. Visit Patrakar Colony or meet on video.",
+      },
+      {
+        title: "Written 90-day plan",
+        description:
+          "Channels, metric, and fee from the published plans. Ad spend stays on your accounts.",
+      },
+      {
+        title: "Build and launch",
+        description:
+          "On-page fixes, listing hygiene, and first campaigns against the scoped metric.",
+      },
+      {
+        title: "Monthly report",
+        description:
+          "Written summary of what moved, what did not, and what to keep or kill.",
+      },
     ],
     audiences: [
       "Jaipur jewellers and hotels",
@@ -98,8 +125,21 @@ export const digitalMarketingCityLandings = [
       "digitalMarketing",
       "digital-marketing-company-jaipur"
     ),
+    headings: { relatedLinks: "Related reading" },
     relatedLinks: [
       { href: PARENT, label: "Digital marketing company in India (parent page)" },
+      {
+        href: "/solutions/website-development-company-jaipur",
+        label: "Website development company in Jaipur",
+      },
+      {
+        href: "/blog/mailchimp-sale-email-marketing-plan-india",
+        label: "Mailchimp / email marketing plan for India",
+      },
+      {
+        href: "/blog/rcs-business-messaging-india-whatsapp-sms-2026",
+        label: "RCS vs WhatsApp vs SMS for Indian businesses",
+      },
     ],
     cta: "Get a scoped Jaipur marketing estimate",
     updatedAt: UPDATED,

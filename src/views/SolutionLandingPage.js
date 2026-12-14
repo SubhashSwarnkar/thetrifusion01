@@ -276,7 +276,7 @@ export default function SolutionLandingPage({
                   {section.title}
                 </h2>
                 <p className="text-gray-600 text-lg font-light leading-relaxed">
-                  {section.body}
+                  <InlineText text={section.body} />
                 </p>
                 {section.bullets?.length > 0 && (
                   <ul className="mt-4 space-y-2 text-gray-700">
@@ -484,7 +484,7 @@ export default function SolutionLandingPage({
               {page.relatedLinks?.length > 0 && (
                 <div>
                   <h2 className="text-xl font-bold text-theme-blue mb-4">
-                    {headings.relatedLinks || "Ecommerce packages"}
+                    {headings.relatedLinks || "Related reading"}
                   </h2>
                   <ul className="space-y-3">
                     {page.relatedLinks.map((link) => (

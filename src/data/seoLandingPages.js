@@ -66,11 +66,11 @@ export const seoLandingPages = [
     slug: "ecommerce-website-development",
     // TODO OWNER: live store links + GMV/conversion outcomes beyond DailyConcepts.
     // TODO OWNER: client quotes (Google/Clutch-verifiable).
-    title: "Ecommerce Website Development Company in India | From ₹25,000",
+    title: "Ecommerce Website Development in India | From ₹25,000",
     h1: "Ecommerce Website Development Company in India",
     navLabel: "Ecommerce website development",
     metaDescription:
-      "Shopify, WooCommerce and custom stores with Razorpay/UPI, Shiprocket and GST invoices for Indian brands. Built from Jaipur from ₹25,000; apps and logistics packages available.",
+      "Shopify, WooCommerce and custom ecommerce with Razorpay/UPI and GST for Indian brands. Built in Jaipur from ₹25,000; apps and logistics packages available.",
     updatedAt: "2026-11-28",
     primaryKeyword: "ecommerce website development company",
     secondaryKeywords: [
@@ -372,6 +372,14 @@ export const seoLandingPages = [
         href: "/portfolio/dailyconcepts-ecommerce-pos",
         label: "Case study: DailyConcepts India ecommerce + POS",
       },
+      {
+        href: "/blog/ai-shopping-agents-online-store-readiness-india",
+        label: "AI shopping agents — online store readiness",
+      },
+      {
+        href: "/services/website-development",
+        label: "Website development (company sites without checkout)",
+      },
     ],
     cta: "Planning an ecommerce website? Get a clear scope and quote",
   },
@@ -557,49 +565,74 @@ export const seoLandingPages = [
   },
   {
     slug: "msp-managed-it-services",
-    title: "MSP Managed IT Services in India | TheTriFusion",
-    h1: "MSP & Managed IT Services",
+    serviceAreaCity: "Jaipur",
+    serviceAreaRegion: "Rajasthan",
+    title: "MSP Managed IT Services in Jaipur | TheTriFusion",
+    h1: "MSP Managed IT Services in Jaipur",
+    navLabel: "MSP managed IT services",
     metaDescription:
-      "Managed IT services from TheTriFusion: website and app maintenance, monitoring, security updates, and backups for growing businesses.",
-    primaryKeyword: "MSP managed IT services",
+      "MSP managed IT services in Jaipur: website and app maintenance, monitoring, security updates and backups from Patrakar Colony. Scoped response windows.",
+    primaryKeyword: "msp managed it services",
     secondaryKeywords: [
+      "MSP managed IT services Jaipur",
       "managed service provider India",
-      "managed IT support",
-      "website maintenance company",
+      "managed IT support Jaipur",
+      "website maintenance company Jaipur",
       "IT support outsourcing India",
-      "application managed services",
+      "application managed services Rajasthan",
     ],
-    intro:
-      "Keep your digital products stable after launch. TheTriFusion offers MSP-style managed IT services — monitoring, updates, backups, security patches, and responsive support — so your team can focus on the business.",
+    intro: `Keep live websites, ecommerce stores and apps stable after launch. TheTriFusion offers MSP-style managed IT services from ${siteConfig.addressLine} — monitoring, dependency updates, backups, security patches and a written response window — so your team is not the after-hours helpdesk. Cloud pipelines and infrastructure work that goes beyond app maintenance sit on [DevOps services](/services/devops).`,
     sections: [
       {
-        title: "Proactive maintenance, not just break-fix",
-        body: "We monitor uptime, apply dependency updates, patch vulnerabilities, and resolve issues before they become downtime for your customers.",
+        title: "What MSP managed IT services cover here",
+        body: "For TheTriFusion, MSP means application-level managed support: uptime checks, dependency and CMS updates, SSL and backup verification, error triage, and a monthly written summary. Typical Jaipur briefs cover a company site, an ecommerce store, a Node/Next.js API, or a vendor-built app your team inherited. We do not invent a 24/7 NOC claim — response windows are written in the scope.",
       },
       {
-        title: "Application and infrastructure support",
-        body: "From websites and ecommerce stores to custom apps and cloud deployments, our managed services cover the stack you actually run.",
+        title: "Jaipur and Rajasthan delivery model",
+        body: `Kickoff can be at ${siteConfig.addressLine} or on video. Hours: ${siteConfig.hoursLabel}. Hindi and English are both fine. Onboarding starts with a short audit of hosting, access, backups and known issues, then a monthly plan. Jaipur SMEs often need a named contact for plugin updates and checkout errors more than a multi-city field force — that is the work we scope.`,
       },
       {
-        title: "Clear SLAs and communication",
-        body: "Defined response windows, status updates, and monthly summaries keep stakeholders informed without technical jargon overload.",
+        title: "Proactive maintenance, not only break-fix",
+        body: "We apply dependency updates, patch known vulnerabilities when access allows, verify backups restore on a sample, and resolve staging-reproduced bugs before they become customer-facing downtime. Source-code ownership stays with you; see [who owns software source code in India](/blog/who-owns-software-source-code-ip-guide-india) if contracts are unclear.",
+      },
+      {
+        title: "When DevOps or a rebuild is the better path",
+        body: "If the job is Kubernetes, Terraform, cost optimisation or a greenfield pipeline, start on [DevOps](/services/devops). If the codebase is unsafe to keep patching, a modernisation path is more honest than another retainer — see [legacy software modernisation](/blog/legacy-software-modernization-ai-cyberattacks-india). We will say so after the audit.",
+      },
+      {
+        title: "How this page differs from DevOps",
+        body: "This MSP page is for ongoing maintenance of live sites and apps. The DevOps service page is for cloud architecture, CI/CD and infrastructure. Both are delivered from the same Jaipur studio; pick the intent that matches the brief.",
       },
     ],
     faqs: [
       {
-        question: "What does MSP mean for a software company like TheTriFusion?",
+        question: "What does MSP mean for TheTriFusion?",
         answer:
-          "We act as your managed service partner for applications and IT operations — maintenance, support, monitoring, and continuous improvement after go-live.",
+          "We act as your managed service partner for applications — maintenance, monitoring, backups, security patches and a written response window after go-live. It is not a claim that we run a multi-city field-engineer network.",
+      },
+      {
+        question: "Where is the MSP team based?",
+        answer: `At ${siteConfig.addressLine}. Phone ${siteConfig.phone}. Hours: ${siteConfig.hoursLabel}. Remote support across India is normal; Jaipur clients can visit by appointment.`,
       },
       {
         question: "Can you maintain software built by another vendor?",
         answer:
-          "Often yes, after a short audit of codebase, hosting, and documentation. We then propose a managed support plan.",
+          "Often yes, after a short audit of codebase, hosting and documentation. We then propose a managed support plan — or tell you when a rebuild is safer.",
       },
       {
         question: "Is managed support available for ecommerce and mobile apps?",
         answer:
-          "Yes. Online stores, websites, APIs, and mobile apps can all be covered under managed service packages.",
+          "Yes. Online stores, websites, APIs and mobile apps can be covered when access and a written scope are in place.",
+      },
+      {
+        question: "Do you offer round-the-clock monitoring by default?",
+        answer:
+          "No. Round-the-clock coverage is available only when the scope names the channel and response window. Default hours match the Jaipur studio calendar.",
+      },
+      {
+        question: "How is this different from DevOps services?",
+        answer:
+          "MSP here is application maintenance after launch. DevOps is cloud, CI/CD and infrastructure. Many clients use both; they are scoped separately.",
       },
     ],
     relatedServiceSlugs: [
@@ -608,7 +641,20 @@ export const seoLandingPages = [
       "website-development",
       "on-demand",
     ],
+    headings: { relatedLinks: "Related reading" },
+    relatedLinks: [
+      { href: "/services/devops", label: "DevOps and cloud services (parent capability)" },
+      {
+        href: "/blog/who-owns-software-source-code-ip-guide-india",
+        label: "Who owns software source code — India guide",
+      },
+      {
+        href: "/blog/legacy-software-modernization-ai-cyberattacks-india",
+        label: "Legacy software modernisation notes",
+      },
+    ],
     cta: "Get managed IT support",
+    updatedAt: "2026-12-14",
   },
   {
     slug: "mobile-app-development-company",
@@ -848,38 +894,47 @@ export const seoLandingPages = [
     h1: "Software Company in Rajasthan",
     navLabel: "Software company in Rajasthan",
     metaDescription:
-      "Software company in Rajasthan for websites, custom software, and mobile apps. TheTriFusion is based in Jaipur and serves clients across India.",
+      "Software company in Rajasthan for websites, apps and custom software. Jaipur HQ; Bhilwara, Udaipur and Kota served remotely — no fake local offices.",
     primaryKeyword: "software company in Rajasthan",
     outcomeLine:
-      "A software company in Rajasthan builds websites, custom software, and mobile apps for SMEs and startups that need a Jaipur team in the same time zone. TheTriFusion is that company: Trifusion Infotech Private Limited, based in Jaipur, working with clients in Udaipur, Kota, Jodhpur, and across India by remote demos.",
+      "A software company in Rajasthan builds websites, custom software, and mobile apps for SMEs and startups that need a Jaipur team in the same time zone. TheTriFusion is that company: Trifusion Infotech Private Limited, based in Jaipur, working with clients in Bhilwara, Udaipur, Kota, Jodhpur, and across India by remote demos.",
     secondaryKeywords: [
       "IT company Rajasthan",
+      "IT companies in Bhilwara",
       "web development company Rajasthan",
       "software development Jaipur Udaipur Bhilwara",
       "app development Rajasthan",
       "digital agency Rajasthan",
     ],
-    intro:
-      "TheTriFusion is a software company in Rajasthan helping SMEs and startups ship websites, apps, and internal tools without metro-city agency overhead. We work from Jaipur with clients across Udaipur, Kota, Jodhpur, and remote teams nationwide.",
+    intro: `TheTriFusion is a software company in Rajasthan helping SMEs and startups ship websites, apps, and internal tools without metro-city agency overhead. Our only office is at ${siteConfig.addressLine}. We work with clients across Bhilwara, Udaipur, Kota, Jodhpur, and remote teams nationwide — video, WhatsApp, and weekly demos. We do not claim storefronts in those cities.`,
     sections: [
       {
         title: "Rajasthan-first, India-ready delivery",
         body: "Founders here often need practical scope, clear Hindi/English communication, and costs that match SME budgets. We write milestones, share demos, and keep source code ownership with you.",
       },
       {
+        title: "IT companies in Bhilwara — how we actually serve the city",
+        body: "Searches for IT companies in Bhilwara often mean a textile mill, trader, or family firm that wants a catalogue site, dealer enquiry, or ops tool without hiring a metro agency. TheTriFusion does not have a Bhilwara office. Delivery is from Jaipur: video kickoff, WhatsApp for shade cards and approvals, GST invoices from the Jaipur company, and travel when a plant visit is required. Atharv Narayan Dairy Solutions (atharvnarayan.in) is a live bilingual reference covering Bhilwara and Jaipur — not a claim that we run mills or publish traffic numbers we do not have.",
+      },
+      {
         title: "Services across the state",
-        body: "Custom software, company websites, ecommerce, Android/iOS apps, UI/UX, CRM/ERP-style tools, and digital marketing. If you already have a site, we can rebuild, speed it up, or add SEO and lead capture.",
+        body: "Custom software, company websites, ecommerce, Android/iOS apps, UI/UX, CRM/ERP-style tools, and digital marketing. Jaipur-local website briefs also have a dedicated [website development company in Jaipur](/solutions/website-development-company-jaipur) page. If you already have a site, we can rebuild, speed it up, or add SEO and lead capture.",
       },
       {
         title: "When to choose a Rajasthan software partner",
-        body: "Choose a local partner when you want overlapping time zones, easier payments in INR, and the option to visit. Choose us when you also want modern Next.js/React stacks and documented handoff — not just a static brochure site.",
+        body: "Choose a local partner when you want overlapping time zones, easier payments in INR, and the option to visit Jaipur. Choose us when you also want modern Next.js/React stacks and documented handoff — not just a static brochure site. For engagement-model notes, see [hire dedicated developers vs agency vs freelancer](/blog/hire-dedicated-developers-vs-agency-vs-freelancer-india-contract-checklist).",
       },
     ],
     faqs: [
       {
         question: "Where in Rajasthan is TheTriFusion located?",
         answer:
-          `Our office is at ${siteConfig.addressLine}. Phone ${siteConfig.phone}. Hours: ${siteConfig.hoursLabel}. We serve Udaipur, Kota, Jodhpur, and clients across India through remote collaboration.`,
+          `Our office is at ${siteConfig.addressLine}. Phone ${siteConfig.phone}. Hours: ${siteConfig.hoursLabel}. We serve Bhilwara, Udaipur, Kota, Jodhpur, and clients across India through remote collaboration.`,
+      },
+      {
+        question: "Do you have an office in Bhilwara?",
+        answer:
+          "No. Bhilwara is a service area from our Jaipur office. We will not print a Bhilwara address for TheTriFusion or open a Google Business Profile that pretends we sit there.",
       },
       {
         question: "Can you work with a Jaipur or Udaipur client remotely?",
@@ -891,6 +946,11 @@ export const seoLandingPages = [
         answer:
           "Typical public sites use Next.js and React. Apps, ecommerce, and custom software are scoped to the product — we recommend the stack during discovery, not before we understand the problem.",
       },
+      {
+        question: "What do Bhilwara textile firms usually ask for?",
+        answer:
+          "Suiting or yarn catalogues, dealer enquiry or WhatsApp quote paths, and occasionally dealer portals. We publish only the specifications you approve — we do not invent mill capacity figures.",
+      },
     ],
     relatedServiceSlugs: [
       "software-development",
@@ -898,7 +958,27 @@ export const seoLandingPages = [
       "mobile-app-development",
       "digital-marketing",
     ],
+    headings: { relatedLinks: "Related reading" },
+    relatedLinks: [
+      {
+        href: "/solutions/website-development-company-jaipur",
+        label: "Website development company in Jaipur",
+      },
+      {
+        href: "/services/software-development",
+        label: "Custom software development",
+      },
+      {
+        href: "/blog/hire-dedicated-developers-vs-agency-vs-freelancer-india-contract-checklist",
+        label: "Hire developers vs agency vs freelancer",
+      },
+      {
+        href: "/blog/custom-software-development-cost-india-module-by-module",
+        label: "Custom software cost in India — module by module",
+      },
+    ],
     cta: "Start a Rajasthan software project",
+    updatedAt: "2026-12-14",
   },
   {
     slug: "web-development-company-jaipur",

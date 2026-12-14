@@ -15,13 +15,14 @@ export const fintechCityLandings = [
     slug: "fintech-app-development-jaipur",
     serviceAreaCity: "Jaipur",
     serviceAreaRegion: "Rajasthan",
-    title: "Fintech App Development in Jaipur | BBPS, AEPS & DMT from ₹99,999",
-    h1: "Fintech App Development in Jaipur — BBPS, AEPS, DMT from Patrakar Colony",
+    title: "Fintech App Development in Jaipur | From ₹99,999",
+    h1: "Fintech App Development in Jaipur",
     navLabel: "Jaipur fintech (HQ)",
     metaDescription:
-      "BBPS, AEPS, DMT and recharge software from Jaipur. Retailer app, distributor panel and admin from ₹99,999. You bring the bank or API partner. Patrakar Colony studio.",
-    primaryKeyword: "fintech app development company in Jaipur",
+      "Fintech app development in Jaipur for BBPS, AEPS, DMT and recharge panels. From ₹99,999 at Patrakar Colony. You bring the bank or API partner.",
+    primaryKeyword: "fintech app development jaipur",
     secondaryKeywords: [
+      "fintech app development company in Jaipur",
       "BBPS software Jaipur",
       "AEPS software Rajasthan",
       "DMT software Jaipur",
@@ -30,27 +31,27 @@ export const fintechCityLandings = [
     ],
     outcomeLine:
       "A Rajasthan retailer network gets BBPS, AEPS, DMT or recharge panels built in Jaipur — you bring the bank or aggregator; we build the software. We do not issue NPCI licences.",
-    intro: `TheTriFusion builds white-label BBPS, AEPS, DMT, recharge and UPI software from ${NAP}: retailer app, distributor panel and admin. Published plans start from ${PRICE.basic}. You bring the bank, BBPOU or API partner. We do not issue RBI or NPCI licences. Parent page: [fintech app development](${PARENT}).`,
+    intro: `TheTriFusion builds white-label BBPS, AEPS, DMT, recharge and UPI software from ${NAP}: retailer app, distributor panel and admin. Published plans start from ${PRICE.basic}. You bring the bank, BBPOU or API partner. We do not issue RBI or NPCI licences. This Jaipur page is for local operator briefs; the parent [fintech app development](${PARENT}) page covers modules, product URLs and India-wide FAQs.`,
     sections: [
       {
-        title: "What Rajasthan operators actually need",
-        body: `CSC-style retailers in Jaipur and nearby towns need a Hindi-capable retailer app, a distributor overlay, and an admin that can explain a failed AEPS. We will not print an operator count we do not have. Live product URLs for BBPS, AEPS, DMT and recharge sit under the parent fintech hub.`,
+        title: "What Jaipur and Rajasthan operators actually need",
+        body: `CSC-style retailers in Jaipur and nearby towns need a Hindi-capable retailer app, a distributor overlay, and an admin that can explain a failed AEPS or bill-pay retry. Typical project types from this studio: white-label BBPS panels, AEPS cash-in/cash-out flows against your biometric partner, DMT/XDMT remittance screens, and recharge / utility top-up trees. We will not print an operator count or settlement volume we do not have. Live product URLs for BBPS, AEPS, DMT and recharge sit under the parent fintech hub.`,
       },
       {
-        title: "You bring the rail",
-        body: `NPCI and the bank set who may offer Bharat BillPay or AePS. We build the panels. Read npci.org.in and rbi.org.in. We are not a licence bureau.`,
+        title: "You bring the rail; we build the software",
+        body: `NPCI and the bank set who may offer Bharat BillPay or AePS. We build the panels against the credentials you contract. Read npci.org.in and rbi.org.in for membership rules. We are not a licence bureau and we do not hold customer settlement. Ready-made vs white-label vs custom is a real buying choice — see the [AEPS/BBPS portal comparison](/blog/aeps-bbps-portal-ready-made-vs-white-label-vs-custom) before you lock a brief.`,
       },
       {
-        title: "Published INR plans",
-        body: `From ${PRICE.basic}, then ₹1,99,999 and ₹3,99,999 on pricing. Aggregator fees are on your partner bills.`,
+        title: "Published INR plans and what sits outside them",
+        body: `Published plans start from ${PRICE.basic}, then ₹1,99,999 and ₹3,99,999 on the pricing page. Aggregator fees, biometric device cost, and bank onboarding fees are on your partner bills — not inside our software fee. UPI dispute and reason-code handling belong in the product checklist; see the [UPI dispute reason codes guide](/blog/upi-dispute-reason-codes-fintech-app-checklist-2026).`,
       },
       {
-        title: "Kickoff at the studio",
-        body: `Jaipur operators can visit. Demos are weekly. UPI MDR dates are NPCI’s to notify — see the recharge MDR guide on this site.`,
+        title: "Delivery model from Patrakar Colony",
+        body: `Jaipur operators can visit ${NAP} by appointment (Monday–Saturday, 10:00 AM–7:00 PM IST). Most kickoffs are a video review of your existing API docs, commission slabs and retailer tree. Weekly demos show staging builds. Hindi field labels are ordinary when agents work in Hindi. Software can be weeks after a locked brief; NPCI or bank onboarding stays on their clock.`,
       },
       {
-        title: "Parent page",
-        body: `Modules, products and India FAQs: fintech app development company in India.`,
+        title: "When to use this page vs the India fintech service page",
+        body: `Use this page when the search or the brief is Jaipur / Rajasthan local. Use [fintech app development](${PARENT}) when you need the full module list, product child pages (BBPS, AEPS, DMT, recharge) and India FAQs. Same studio; different intent.`,
       },
     ],
     faqs: [
@@ -58,15 +59,20 @@ export const fintechCityLandings = [
       {
         question: "Do you provide the BBPS or AEPS API?",
         answer:
-          "By default you bring the bank, BBPOU or aggregator. We build the software.",
+          "By default you bring the bank, BBPOU or aggregator. We build the retailer app, distributor panel and admin against those credentials.",
       },
       {
         question: "How much does fintech software cost in Jaipur?",
-        answer: `Published plans start at ${PRICE.basic}.`,
+        answer: `Published plans start at ${PRICE.basic}, then ₹1,99,999 and ₹3,99,999. Aggregator and bank fees are separate.`,
       },
       {
         question: "Will you get us an NPCI membership?",
-        answer: "No. We are not a licence bureau.",
+        answer:
+          "No. We are not a licence bureau. Membership and BBPOU relationships stay with you or your sponsor.",
+      },
+      {
+        question: "Can Jaipur operators visit for a kickoff?",
+        answer: `Yes. The studio is at ${NAP}. Book Monday to Saturday, 10:00 AM to 7:00 PM IST, or start on video if you cannot leave the counter.`,
       },
       gstFaq("Jaipur"),
     ],
@@ -76,6 +82,28 @@ export const fintechCityLandings = [
       "Integration against the partner you contract",
       "Weekly demos at the Jaipur studio or video",
       "GST invoice from this company",
+    ],
+    processSteps: [
+      {
+        title: "API and tree brief",
+        description:
+          "You share partner docs, commission slabs and whether Hindi UI is required. Visit Patrakar Colony or meet on video.",
+      },
+      {
+        title: "Written scope",
+        description:
+          "Modules, environments and a published-plan range before build. Licence work stays on your side.",
+      },
+      {
+        title: "Panel build",
+        description:
+          "Retailer, distributor and admin against your sandbox credentials. Weekly staging demos.",
+      },
+      {
+        title: "Go-live support",
+        description:
+          "Cutover notes for your partner go-live. We do not hold settlement.",
+      },
     ],
     audiences: [
       "Rajasthan retailer networks",
@@ -97,11 +125,20 @@ export const fintechCityLandings = [
       "fintech",
       "fintech-app-development-jaipur"
     ),
+    headings: { relatedLinks: "Related reading" },
     relatedLinks: [
       { href: PARENT, label: "Fintech app development company in India (parent page)" },
       {
         href: "/services/fintech-app-development/bbps-software",
         label: "BBPS software",
+      },
+      {
+        href: "/blog/aeps-bbps-portal-ready-made-vs-white-label-vs-custom",
+        label: "AEPS/BBPS: ready-made vs white-label vs custom",
+      },
+      {
+        href: "/blog/upi-dispute-reason-codes-fintech-app-checklist-2026",
+        label: "UPI dispute reason codes — fintech checklist",
       },
     ],
     cta: "Get a scoped Jaipur fintech estimate",

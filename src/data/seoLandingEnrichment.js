@@ -175,11 +175,11 @@ export const landingEnrichment = {
   },
   "msp-managed-it-services": {
     outcomeLine:
-      "Keep websites and apps stable with proactive maintenance and clear support.",
+      "MSP managed IT services from Jaipur: keep websites and apps stable with proactive maintenance and a written response window.",
     whatsappMessage:
-      "Hi TriFusion, I need managed IT / MSP support consultation.",
+      "Hi TriFusion, I need managed IT / MSP support consultation from your Jaipur studio.",
     audiences: [
-      "Businesses with live websites/apps",
+      "Jaipur businesses with live websites/apps",
       "Teams without in-house DevOps",
       "Stores needing uptime & updates",
       "Clients inheriting vendor-built software",
@@ -395,13 +395,7 @@ export function enrichLandingPage(page) {
 
   const mergedLinks = [
     ...(extra.relatedLinks || page.relatedLinks || []),
-  ].filter(
-    (link) =>
-      link &&
-      typeof link.href === "string" &&
-      !link.href.startsWith("/blog") &&
-      !link.href.includes("/blog/")
-  );
+  ].filter((link) => link && typeof link.href === "string");
 
   return {
     primaryCtaLabel: "Get a project estimate",
@@ -426,7 +420,8 @@ export function enrichLandingPage(page) {
       page.relatedSolutionSlugs ||
       related.relatedSolutionSlugs ||
       [],
-    // Blogs removed from the live site — never surface related blog cards.
+    // Do not auto-wire RELATED_BY_SLUG blogs — many point at retired 410 slugs.
+    // Live markdown posts belong in relatedLinks (href /blog/...).
     relatedBlogSlug: null,
     updatedAt: extra.updatedAt || page.updatedAt || "2026-08-20",
     whatsappMessage:

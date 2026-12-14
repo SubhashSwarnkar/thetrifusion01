@@ -18,12 +18,13 @@ export const websiteCityLandings = [
     serviceAreaCity: "Jaipur",
     serviceAreaRegion: "Rajasthan",
     title: "Website Development Company in Jaipur | From ₹15,000",
-    h1: "Website Development Company in Jaipur — Patrakar Colony Studio",
+    h1: "Website Development Company in Jaipur",
     navLabel: "Jaipur websites (HQ)",
     metaDescription:
-      "Website development company in Jaipur for jewellers, hotels, exporters and SMEs. React/Next.js or WordPress from ₹15,000. Studio at Patrakar Colony.",
-    primaryKeyword: "website development company in Jaipur",
+      "Website development company in Jaipur for jewellers, hotels, exporters and SMEs. React/Next.js or WordPress from ₹15,000. Patrakar Colony studio.",
+    primaryKeyword: "website development company jaipur",
     secondaryKeywords: [
+      "website development company in Jaipur",
       "web development company Jaipur Patrakar Colony",
       "jewellery website Jaipur",
       "hotel website Jaipur",
@@ -32,19 +33,19 @@ export const websiteCityLandings = [
     ],
     outcomeLine:
       "A Jaipur jeweller, hotel, exporter or coaching firm can brief the Patrakar Colony studio in person and leave with a site that names the product the way a buyer in Johari Bazaar or on Google actually searches it.",
-    intro: `TheTriFusion (Trifusion Infotech Private Limited) is a [website development company in India](${PARENT}) with its studio in Jaipur. The studio is at ${NAP}. Phone ${PHONE}. Hours: ${HOURS}. This page is for businesses that sit in Jaipur — gems and jewellery, hotels around Amer and C-Scheme, Sitapura and Vishwakarma exporters, hospitals, and coaching — and want a company site, catalogue or lead funnel built here, not a generic “India agency” brochure. Published plans start at ${PRICE.basic} for up to five pages.`,
+    intro: `TheTriFusion (Trifusion Infotech Private Limited) is a website development company in Jaipur. The studio is at ${NAP}. Phone ${PHONE}. Hours: ${HOURS}. This page is for businesses that sit in Jaipur — gems and jewellery, hotels around Amer and C-Scheme, Sitapura and Vishwakarma exporters, hospitals, and coaching — and want a company site, catalogue or lead funnel built here. For the full India capability write-up, stack choices and process, use the parent [website development](${PARENT}) service page. Published plans start at ${PRICE.basic} for up to five pages.`,
     sections: [
       {
         title: "What Jaipur businesses actually put on a website",
         body: `Jewellery firms around Johari Bazaar and the Sitapura SEZ need a catalogue that states metal, stone and certification the way a buyer asks — not a stock photo of a ring. Hotels and homestays need rooms, a real address that matches Google Business Profile, and a WhatsApp or call path that reaches the duty manager. Exporters in Vishwakarma and Sitapura need product pages in English, sometimes Hindi, with a GST-ready enquiry. Coaching and colleges want batch facts they can unpublish when the session ends. We will not invent a “Pink City rank” or a tourist-footfall number to pad a homepage.`,
       },
       {
-        title: "How a Jaipur kickoff runs from Patrakar Colony",
-        body: `You can visit the studio by appointment, Monday to Saturday. Many Jaipur briefs still start on a video call because the owner is on the shop floor. After kickoff, photos, SKUs and copy move on a shared board and WhatsApp. Hindi and English are both fine. Weekly staging demos show the site, not a slide. GST invoices come from this Jaipur company. If you already have a Google Business Profile for the shop or hotel, that NAP stays yours — we do not merge it with ours.`,
+        title: "Jaipur and Rajasthan delivery from Patrakar Colony",
+        body: `Kickoff can be in person at ${NAP}, or on video when the owner is on the shop floor. After kickoff, photos, SKUs and copy move on a shared board and WhatsApp. Hindi and English are both fine. Weekly staging demos show the site, not a slide. GST invoices come from this Jaipur company. Typical Jaipur project types: five-to-ten page company sites, jewellery or textile catalogues, hotel room pages with enquiry, and bilingual export sites. If you already have a Google Business Profile for the shop or hotel, that NAP stays yours — we do not merge it with ours.`,
       },
       {
         title: "Published website prices in INR",
-        body: `These are the starting prices on the pricing page, not a ranking guarantee. Basic ${PRICE.basic} (up to 5 pages, contact form, basic SEO, one month of support). Standard ${PRICE.standard} (up to 10 pages, CMS, payment gateway, analytics, three months). Premium ${PRICE.premium} (unlimited pages, admin, APIs, ecommerce functionality, six months). A jewellery catalogue with hundreds of SKUs, a hotel with live rates, or a bilingual export site is quoted after we see the inventory. Ecommerce storefronts start from ₹25,000 on the ecommerce page.`,
+        body: `These are the starting prices on the pricing page, not a ranking guarantee. Basic ${PRICE.basic} (up to 5 pages, contact form, basic SEO, one month of support). Standard ${PRICE.standard} (up to 10 pages, CMS, payment gateway, analytics, three months). Premium ${PRICE.premium} (unlimited pages, admin, APIs, ecommerce functionality, six months). A jewellery catalogue with hundreds of SKUs, a hotel with live rates, or a bilingual export site is quoted after we see the inventory. For a line-by-line cost breakdown of budget vs custom Next.js in Jaipur, read the [website cost in Jaipur guide](/blog/website-cost-jaipur-budget-vs-custom-nextjs-2026). Ecommerce storefronts start from ₹25,000 on the [Jaipur ecommerce page](/solutions/ecommerce-website-development-jaipur).`,
       },
       {
         title: "A Jaipur reference you can open",
@@ -52,7 +53,7 @@ export const websiteCityLandings = [
       },
       {
         title: "When to use this page vs the India service page",
-        body: `Use this Jaipur city page when the search and the brief are local: a shop in C-Scheme, a factory in Sitapura, a hotel that wants a visit. Use the parent website development service page when the buyer is anywhere in India and wants the full capability write-up, stack comparison and related guides. Both URLs are real pages with different intents — this city page for local Jaipur briefs, and the India service page for the full capability write-up. That is separate from “web development company Jaipur”, which already redirects to the national service page.`,
+        body: `Use this Jaipur city page when the search and the brief are local: a shop in C-Scheme, a factory in Sitapura, a hotel that wants a visit. Use the parent [website development](${PARENT}) service page when the buyer is anywhere in India and wants the full capability write-up, stack comparison and related guides. Both URLs are real pages with different intents — this city page for local Jaipur briefs, and the India service page for the national capability page. Selling products online belongs on ecommerce, not here.`,
       },
     ],
     faqs: [
@@ -63,12 +64,17 @@ export const websiteCityLandings = [
       },
       {
         question: "How much does a Jaipur business website cost?",
-        answer: `Published plans start at ${PRICE.basic} for up to five pages, ${PRICE.standard} for Standard, and ${PRICE.premium} for Premium. Jewellery catalogues, hotels with booking, and bilingual export sites are scoped after we see pages and photos.`,
+        answer: `Published plans start at ${PRICE.basic} for up to five pages, ${PRICE.standard} for Standard, and ${PRICE.premium} for Premium. Jewellery catalogues, hotels with booking, and bilingual export sites are scoped after we see pages and photos. See also the website cost in Jaipur guide on this site.`,
       },
       {
         question: "Do you build Hindi sites for Jaipur buyers?",
         answer:
           "Yes. Hindi, English, or both, when copy is provided or scoped. The office works in both languages.",
+      },
+      {
+        question: "Is this different from your India website development page?",
+        answer:
+          "Yes. This page is for Jaipur-local briefs and search. The /services/website-development page is the India capability write-up. Same studio; different intent.",
       },
       gstFaq("Jaipur"),
     ],
@@ -78,6 +84,28 @@ export const websiteCityLandings = [
       "WhatsApp and GST-ready enquiry",
       "Titles, sitemap and Search Console at launch",
       "GST invoice from the Jaipur company",
+    ],
+    processSteps: [
+      {
+        title: "Jaipur brief",
+        description:
+          "In-person at Patrakar Colony or on video. We list pages, photos, languages, and who approves copy.",
+      },
+      {
+        title: "Written scope",
+        description:
+          "You get pages, integrations, and a published-plan range before design starts.",
+      },
+      {
+        title: "Design and build",
+        description:
+          "Weekly staging demos. Hindi/English as scoped. WhatsApp and GST-ready enquiry when needed.",
+      },
+      {
+        title: "Launch on your domain",
+        description:
+          "Titles, sitemap, and Search Console handover. Your Google Business Profile NAP stays yours.",
+      },
     ],
     audiences: [
       "Jaipur jewellers and gem exporters",
@@ -97,11 +125,20 @@ export const websiteCityLandings = [
       "branding",
     ],
     relatedSolutionSlugs: siblingCitySlugs("website", "website-development-company-jaipur"),
+    headings: { relatedLinks: "Related reading" },
     relatedLinks: [
       { href: PARENT, label: "Website development company in India (parent page)" },
       {
         href: "/solutions/ecommerce-website-development-jaipur",
         label: "Ecommerce website development in Jaipur",
+      },
+      {
+        href: "/blog/website-cost-jaipur-budget-vs-custom-nextjs-2026",
+        label: "Website cost in Jaipur 2026: budget vs custom Next.js",
+      },
+      {
+        href: "/blog/hire-dedicated-developers-vs-agency-vs-freelancer-india-contract-checklist",
+        label: "Hire developers vs agency vs freelancer — contract checklist",
       },
     ],
     cta: "Get a scoped Jaipur website estimate",

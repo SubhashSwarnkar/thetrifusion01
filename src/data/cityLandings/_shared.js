@@ -4,7 +4,7 @@ import { siteConfig } from "config/site";
 export const NAP = siteConfig.addressLine;
 export const PHONE = siteConfig.phone;
 export const HOURS = siteConfig.hoursLabel;
-export const UPDATED = "2026-10-17";
+export const UPDATED = "2026-12-14";
 
 export const PRICES = {
   website: { basic: "₹15,000", standard: "₹35,000", premium: "₹75,000" },

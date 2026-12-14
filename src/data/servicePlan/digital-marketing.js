@@ -123,5 +123,15 @@ export default {
       title: "Graphic design",
       text: "Creatives for ads and social.",
     },
+    {
+      href: "/solutions/digital-marketing-company-jaipur",
+      title: "Digital marketing company in Jaipur",
+      text: "Local SEO and ads context for Jaipur briefs.",
+    },
+    {
+      href: "/blog/mailchimp-sale-email-marketing-plan-india",
+      title: "Mailchimp / email marketing plan for India",
+      text: "Practical email sequences without invented ROAS.",
+    },
   ],
 };

@@ -35,24 +35,25 @@ export default function SolutionsHubPage() {
               Solutions
             </p>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-theme-blue tracking-tight leading-[1.1] mb-5">
-              Clear solutions for software, web &amp; growth
+              IT solutions from Jaipur for Rajasthan &amp; India
             </h1>
             <p className="text-lg md:text-xl text-gray-600 font-light leading-relaxed max-w-2xl">
-              Pick the path that matches your goal — ecommerce, apps, custom
-              software, marketing, or regional delivery from Jaipur.
+              Pick the path that matches your goal — website, ecommerce,
+              fintech, digital marketing, MSP, or custom software — delivered
+              from our Patrakar Colony studio in Jaipur.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                href="/solutions/ecommerce-website-development"
+                href="/solutions/website-development-company-jaipur"
                 className="inline-flex items-center px-7 py-3.5 bg-theme-purple text-white rounded-full font-bold shadow-lg shadow-theme-purple/20 hover:scale-[1.02] transition-transform"
               >
-                Ecommerce from ₹25,000 to ₹99,000
+                Website development in Jaipur
               </Link>
               <Link
                 href="/solutions/ecommerce-website-development"
                 className="inline-flex items-center px-7 py-3.5 border-2 border-theme-blue/15 text-theme-blue rounded-full font-bold hover:border-theme-purple hover:text-theme-purple transition-colors"
               >
-                Ecommerce website development
+                Ecommerce from ₹25,000
               </Link>
               <Link
                 href="/contact"
@@ -71,6 +72,66 @@ export default function SolutionsHubPage() {
         </section>
 
         <BrandTrustStrip />
+
+        <section className="!mb-0 py-14 md:py-16 border-t border-gray-100">
+          <div className="container mx-auto px-5 max-w-4xl">
+            <h2 className="text-2xl md:text-3xl font-bold text-theme-blue mb-3">
+              Jaipur HQ, Rajasthan service areas
+            </h2>
+            <p className="text-gray-600 font-light leading-relaxed mb-8 max-w-3xl">
+              Trifusion Infotech Private Limited works from 5th Floor, Amoro
+              Building, Patrakar Colony, Jaipur 302020. Bhilwara, Udaipur, Kota
+              and Ajmer are service areas — remote delivery with weekly demos,
+              not fake local storefronts. Start with the Jaipur or Rajasthan
+              page that matches your brief.
+            </p>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {[
+                {
+                  href: "/solutions/website-development-company-jaipur",
+                  label: "Website development company in Jaipur",
+                },
+                {
+                  href: "/solutions/ecommerce-website-development-jaipur",
+                  label: "Ecommerce website development in Jaipur",
+                },
+                {
+                  href: "/solutions/digital-marketing-company-jaipur",
+                  label: "Digital marketing company in Jaipur",
+                },
+                {
+                  href: "/solutions/fintech-app-development-jaipur",
+                  label: "Fintech app development in Jaipur",
+                },
+                {
+                  href: "/solutions/msp-managed-it-services",
+                  label: "MSP managed IT services in Jaipur",
+                },
+                {
+                  href: "/solutions/software-company-rajasthan",
+                  label: "Software company in Rajasthan (incl. Bhilwara)",
+                },
+                {
+                  href: "/services/salesforce",
+                  label: "Salesforce customisation from Jaipur",
+                },
+                {
+                  href: "/solutions/ecommerce-website-development",
+                  label: "Ecommerce website development in India",
+                },
+              ].map((item) => (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    className="block rounded-xl border border-gray-100 px-5 py-4 text-theme-blue font-semibold hover:border-theme-purple hover:text-theme-purple transition-colors"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
 
         <section className="!mb-0 pb-20 md:pb-28">
           <div className="container mx-auto px-5 max-w-4xl">

@@ -15,6 +15,7 @@ import {
 import {
   breadcrumbSchema,
   faqSchema,
+  localBusinessSchema,
   serviceSchema,
 } from "lib/schema";
 
@@ -93,6 +94,7 @@ export default function RoutePage({ params }) {
   }
 
   const city = solutionCity(page);
+  const isJaipurHq = city?.city === "Jaipur";
 
   return (
     <>
@@ -114,6 +116,8 @@ export default function RoutePage({ params }) {
             : {}),
         })}
       />
+      {/* Jaipur HQ landings: same LocalBusiness node as home/contact (no invented geo/ratings). */}
+      {isJaipurHq ? <JsonLd data={localBusinessSchema()} /> : null}
       <JsonLd data={faqSchema(page.faqs)} />
       <JsonLd
         data={breadcrumbSchema([

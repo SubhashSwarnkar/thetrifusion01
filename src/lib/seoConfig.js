@@ -30,11 +30,11 @@ export const pages = {
       "IT services India, website development India, software development services, ecommerce website development, mobile app development India, Jaipur IT company",
   },
   "/solutions": {
-    title: "Digital Solutions in Jaipur | TheTriFusion",
+    title: "IT Solutions in Jaipur & Rajasthan | TheTriFusion",
     description:
-      "TheTriFusion solution pages for website development in Jaipur, software company Rajasthan, ecommerce, apps, and digital marketing.",
+      "Jaipur HQ solutions: website, ecommerce, fintech, digital marketing, MSP and Rajasthan software. Bhilwara and other cities served remotely.",
     keywords:
-      "website development company Jaipur, software company Rajasthan, web development Jaipur, ecommerce development, digital marketing agency India",
+      "website development company Jaipur, IT companies in Bhilwara, software company Rajasthan, ecommerce website development Jaipur, digital marketing company Jaipur, MSP managed IT services, fintech app development Jaipur",
   },
   "/portfolio": {
     title: "Portfolio | Jaipur Software Projects | TheTriFusion",

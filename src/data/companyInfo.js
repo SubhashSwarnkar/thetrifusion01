@@ -36,7 +36,7 @@ export const HOME_FAQS = [
   {
     question: "Do you work with Bhilwara, Udaipur, Kota, or Ajmer clients?",
     answer:
-      "Yes. Those cities are service areas from our Jaipur office — video, WhatsApp, and weekly demos. We do not claim storefronts there. See our pages for Bhilwara, Udaipur, Kota, and Ajmer under Solutions.",
+      "Yes. Those cities are service areas from our Jaipur office — video, WhatsApp, and weekly demos. We do not claim storefronts there. See Software company in Rajasthan under Solutions for how Bhilwara and other Rajasthan cities are served.",
   },
 ];
 
