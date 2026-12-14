@@ -244,6 +244,26 @@ function guideCard(post) {
   };
 }
 
+/**
+ * Listing / related-card fields only. Omits article HTML (content,
+ * contentWithLead, shortAnswerHtml, toc, faqs, sources) so /blog and other
+ * client views do not serialize multi-MB post bodies into the RSC payload.
+ */
+export function toMarkdownBlogCard(post) {
+  if (!post) return null;
+  return {
+    slug: post.slug,
+    title: post.title,
+    description: post.description,
+    excerpt: post.excerpt,
+    date: post.date,
+    readTime: post.readTime,
+    serviceHref: post.serviceHref,
+    serviceTitle: post.serviceTitle,
+    imageUrl: post.imageUrl,
+  };
+}
+
 function normalizePost(filePath, raw) {
   const { data, content } = matter(raw);
   const fileSlug = path.basename(filePath, path.extname(filePath));
@@ -358,6 +378,11 @@ export function getPublishedMarkdownPosts() {
   return loadPosts();
 }
 
+/** Hub listing cards — same order as getPublishedMarkdownPosts, without HTML. */
+export function getPublishedMarkdownBlogCards() {
+  return getPublishedMarkdownPosts().map(toMarkdownBlogCard);
+}
+
 export function getMarkdownPostBySlug(slug) {
   if (!slug || isRetiredBlogSlug(slug)) return null;
   return loadPosts().find((post) => post.slug === slug) || null;
@@ -366,15 +391,20 @@ export function getMarkdownPostBySlug(slug) {
 export function getRelatedMarkdownPosts(slug, limit = 3) {
   const current = getMarkdownPostBySlug(slug);
   const posts = getPublishedMarkdownPosts().filter((post) => post.slug !== slug);
-  if (!current) return posts.slice(0, limit);
-  const sameService = posts.filter(
-    (post) =>
-      current.targetService && post.targetService === current.targetService
-  );
-  const rest = posts.filter(
-    (post) => !sameService.some((item) => item.slug === post.slug)
-  );
-  return [...sameService, ...rest].slice(0, limit);
+  let related;
+  if (!current) {
+    related = posts.slice(0, limit);
+  } else {
+    const sameService = posts.filter(
+      (post) =>
+        current.targetService && post.targetService === current.targetService
+    );
+    const rest = posts.filter(
+      (post) => !sameService.some((item) => item.slug === post.slug)
+    );
+    related = [...sameService, ...rest].slice(0, limit);
+  }
+  return related.map(toMarkdownBlogCard);
 }
 
 export function getMarkdownGuidesForService(serviceSlug, limit = 6) {

@@ -3,12 +3,12 @@ import Page from "views/BlogPage";
 import JsonLd from "components/JsonLd";
 import { breadcrumbSchema, collectionPageSchema } from "lib/schema";
 import { pageMetadata } from "lib/seoConfig";
-import { getPublishedMarkdownPosts } from "lib/blogMarkdown";
+import { getPublishedMarkdownBlogCards } from "lib/blogMarkdown";
 
 export const metadata = pageMetadata("/blog");
 
 export default function RoutePage() {
-  const posts = getPublishedMarkdownPosts();
+  const posts = getPublishedMarkdownBlogCards();
 
   return (
     <>
