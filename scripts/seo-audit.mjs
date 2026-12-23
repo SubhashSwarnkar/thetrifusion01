@@ -503,6 +503,10 @@ async function main() {
     "/blog/google-gemini-vs-chatgpt-india-business",
     "/blog/rbi-mpc-meeting-5-7-october-2026/opengraph-image",
     "/blog/busan-film-festival-2026-oct-6-15-guide/opengraph-image",
+    // GSC crawl waste: unknown /portfolio and /project slugs are 410 Gone.
+    "/portfolio/asd1293uhjkhkjh2",
+    "/portfolio/not-a-real-project-slug",
+    "/project/asd1293uasdads1",
   ]) {
     const { res } = await fetchText(`${BASE_URL}${path}`);
     if (res.status !== 410) {
@@ -528,11 +532,10 @@ async function main() {
       "/ios-app-development",
       "https://thetrifusion.in/services/ios-app-development",
     ],
-    // Must be absolute apex — relative /portfolio resolves to www on www host.
-    ["/portfolio/asd1293uhjkhkjh2", "https://thetrifusion.in/portfolio"],
-    ["/portfolio/not-a-real-project-slug", "https://thetrifusion.in/portfolio"],
-    // Legacy /project junk must collapse in ONE hop (not /portfolio/{junk} then hub).
-    ["/project/asd1293uasdads1", "https://thetrifusion.in/portfolio"],
+    // Junk /portfolio and /project slugs are 410 Gone (no redirect hop).
+    ["/portfolio/asd1293uhjkhkjh2", null],
+    ["/portfolio/not-a-real-project-slug", null],
+    ["/project/asd1293uasdads1", null],
     [
       "/project/plugone-ev-charging-platform",
       "https://thetrifusion.in/portfolio/plugone-ev-charging-platform",
@@ -779,10 +782,6 @@ async function main() {
     ["/services/mobile-development", "/services/mobile-app-development"],
     // GSC Redirect error sample
     ["/solutions/web-development-company-jaipur", "/services/website-development"],
-    // GSC 404 junk portfolio
-    ["/portfolio/asd1293uhjkhkjh2", "/portfolio"],
-    // Legacy /project junk must not chain through /portfolio/{junk}
-    ["/project/asd1293uasdads1", "/portfolio"],
     ["/es", "/"],
     ["/hi/services", "/services"],
     ["/solutions/website-development-company-delhi", "/services/website-development"],
