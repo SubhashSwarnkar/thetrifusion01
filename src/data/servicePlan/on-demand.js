@@ -7,9 +7,9 @@ import { NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: developer profiles (anonymised OK).
  */
 export default {
-  contentUpdatedAt: "2026-12-03",
-  metaTitle: "Hire Dedicated Developers India | React & Node from Jaipur",
-  bannerTitle: "Hire Dedicated Developers in India",
+  contentUpdatedAt: "2026-12-23",
+  metaTitle: "Hire Dedicated Developers in India | React, Node, Mobile",
+  bannerTitle: "Hire Dedicated Developers in India — React, Node & Mobile",
   metaDescription:
     "Hire React, Next.js, Node and mobile developers from Jaipur — named lead, IST/UK overlap. Project work from ₹50,000; monthly rates scoped in writing.",
   keywords:

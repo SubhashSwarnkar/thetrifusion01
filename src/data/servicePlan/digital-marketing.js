@@ -7,9 +7,10 @@ import { NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: Google Partner / Meta Partner badges if held.
  */
 export default {
-  contentUpdatedAt: "2026-11-28",
-  metaTitle: "Digital Marketing Agency in India | SEO & Ads from Jaipur, ₹15,000",
-  bannerTitle: "Digital Marketing Agency in India — Jaipur Studio",
+  contentUpdatedAt: "2026-12-23",
+  metaTitle: "Digital Marketing Agency in India | SEO & Ads, from ₹15,000",
+  bannerTitle:
+    "Digital Marketing Agency in India — SEO, Google Ads & Meta Ads",
   metaDescription:
     "SEO, Google Ads, Meta Ads and landing-page CRO for Indian brands, run from Jaipur with monthly reports. Plans from ₹15,000 (ad spend separate).",
   keywords:
@@ -62,7 +63,7 @@ export default {
       id: "dm-who-leads",
       heading: "Who leads the work",
       paragraphs: [
-        `Named people on the [team page](/team): ${TEAM.pm}; ${TEAM.frontend} for landing pages. Partner badges are not in this repo.`,
+        `Named people on the [team page](/team): ${TEAM.pm}; ${TEAM.frontend} for landing pages.`,
       ],
     },
     {

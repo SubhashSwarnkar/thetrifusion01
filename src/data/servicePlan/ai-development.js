@@ -7,13 +7,13 @@ import { NAP_LINE, SOURCES, TEAM } from "./_shared";
  * TODO OWNER: pilot price you will publish (beyond the ₹2,00,000 Basic plan).
  */
 export default {
-  contentUpdatedAt: "2026-11-18",
+  contentUpdatedAt: "2026-12-23",
   replaceFaqs: true,
   replaceRelatedLinks: true,
-  metaTitle: "AI Chatbot & AI Agent Development in India | WhatsApp, RAG",
-  bannerTitle: "AI Chatbot & AI Agent Development in India | WhatsApp, RAG",
+  metaTitle: "AI Chatbot & AI Agent Development Company in India | RAG",
+  bannerTitle: "AI Chatbot & AI Agent Development Company in India",
   metaDescription:
-    "WhatsApp AI chatbots, document search (RAG), invoice/PDF extraction and AI agents with human review. 2–4 week pilot first. Plans from ₹2,00,000.",
+    "AI chatbot and AI agent development company in India: WhatsApp bots, RAG document search, PDF extraction and agents with human review. Pilots from ₹2,00,000.",
   keywords:
     "AI development company in India, WhatsApp AI chatbot development India, AI agent development company India, RAG search Jaipur, DPDP Act AI",
   description:

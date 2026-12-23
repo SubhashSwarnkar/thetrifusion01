@@ -5,6 +5,7 @@ slug: "legacy-software-modernization-ai-cyberattacks-india"
 date: "2026-11-19"
 author: "TheTriFusion team"
 targetService: "business-modernization"
+target_service_url: "https://thetrifusion.in/services/business-modernization"
 secondary_service_urls:
   - "/services/devops"
   - "/services/software-development"

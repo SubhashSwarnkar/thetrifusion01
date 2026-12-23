@@ -6,7 +6,7 @@ date: 2026-12-09
 author: "TheTriFusion team"
 target_service_url: "https://thetrifusion.in/services/ev-charging-app-development"
 secondary_service_urls:
-  - "https://thetrifusion.in/services/on-demand"
+  - "https://thetrifusion.in/services/mobile-app-development"
 target_query: "mobile EV charging van India / doorstep (on-demand) EV charging service: how it works, rules, software"
 sources:
   - "https://beeindia.gov.in/WriteReadData/L45218/2841453721548450.pdf"
@@ -163,7 +163,7 @@ Housing societies are a big part of the market, but getting access can be hard. 
 | Reconciliation | DISCOM meter vs energy sold | Depot meter vs van battery vs charger output |
 | Customer presence | Driver present | Often absent; access and evidence needed |
 
-A booking-and-dispatch layer of this kind shares a lot with other on-demand service apps (slots, live tracking, field-agent workflows). We cover that side under [on-demand app development](https://thetrifusion.in/services/on-demand). The charging-specific parts, OCPP, metering and energy reconciliation, are what set it apart.
+A booking-and-dispatch layer of this kind shares a lot with other on-demand service apps (slots, live tracking, field-agent workflows). We cover that side under [on-demand app development](https://thetrifusion.in/services/mobile-app-development). The charging-specific parts, OCPP, metering and energy reconciliation, are what set it apart.
 
 ## Pre-launch checklist for a mobile charging operator
 

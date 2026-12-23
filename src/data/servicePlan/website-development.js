@@ -10,10 +10,10 @@ import { LIVE, MAPS_SEARCH, NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: team size phrasing beyond “about ten” if you want a precise number on-page.
  */
 export default {
-  contentUpdatedAt: "2026-11-25",
+  contentUpdatedAt: "2026-12-23",
   metaTitle: "Website Development Company in India | From ₹15,000",
-  // Keep H1 as on live (best-performing page).
-  bannerTitle: "Website Development Company in India — Jaipur Studio",
+  // Keep title; H1 trimmed (drop generic "Jaipur Studio").
+  bannerTitle: "Website Development Company in India",
   metaDescription:
     "Business websites, WordPress, Next.js and ecommerce built in Jaipur for all India. From ₹15,000, live in 3–8 weeks, with SEO set up at launch.",
   keywords:
@@ -114,7 +114,7 @@ export default {
   extraSections: [
     {
       id: "website-types",
-      heading: "Website types we build",
+      heading: "Website types we build for Indian businesses",
       paragraphs: [
         "Company and service sites, lead-generation landing pages, WordPress sites your team can edit, Next.js sites when you want speed and SEO control, and ecommerce storefronts (Shopify, WooCommerce or custom — see [ecommerce website development](/solutions/ecommerce-website-development)). Design-only briefs go to [UI/UX design](/services/ui-ux-design); traffic after launch to [digital marketing](/services/digital-marketing).",
       ],

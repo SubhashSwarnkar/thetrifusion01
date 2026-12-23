@@ -5,6 +5,7 @@ slug: "mailchimp-sale-email-marketing-plan-india"
 date: "2026-11-21"
 author: "TheTriFusion team"
 targetService: "digital-marketing"
+target_service_url: "https://thetrifusion.in/services/digital-marketing"
 secondary_service_urls:
   - "/services/crm-erp-development"
   - "/services/website-development"

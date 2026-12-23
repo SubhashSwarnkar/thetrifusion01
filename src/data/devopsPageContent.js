@@ -94,7 +94,7 @@ export const devopsPageContent = {
     {
       id: "devops-services-merged",
       tocLabel: "DevOps services",
-      heading: "DevOps services we provide",
+      heading: "DevOps services: how we scope an engagement",
       schemaDescription:
         "CI/CD, Kubernetes, FinOps, DevSecOps, infrastructure as code, cloud migration and managed DevOps from Jaipur.",
       paragraphs: [

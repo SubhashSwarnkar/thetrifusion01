@@ -58,6 +58,7 @@ export const seoLandingPages = [
       "software-development",
       "website-development",
       "mobile-app-development",
+      "ai-development",
       "digital-marketing",
     ],
     cta: "Talk to India’s delivery-focused software team",

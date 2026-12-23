@@ -173,7 +173,7 @@ A brief with three ticked modules and no integrations fits a very different budg
 
 **Fixed price per project** suits a scope you can write down: known modules, known roles, a clear definition of done. You know the number before work starts and pay against milestones. Our Basic, Standard and Premium plans follow this model.
 
-**Time and materials or a dedicated developer** suits evolving products, where you expect to change direction after user feedback. You pay for hours, so budgeting is harder, but change is cheaper. Our [On Demand service](https://thetrifusion.in/services/on-demand) is published from ₹50,000 for 20 hours a month, ₹1,50,000 for 40 hours a month and ₹3,00,000 for 80+ hours a month on the pricing page.
+**Time and materials or a dedicated developer** suits evolving products, where you expect to change direction after user feedback. You pay for hours, so budgeting is harder, but change is cheaper. Our [hire dedicated developers](https://thetrifusion.in/services/on-demand) is published from ₹50,000 for 20 hours a month, ₹1,50,000 for 40 hours a month and ₹3,00,000 for 80+ hours a month on the pricing page.
 
 **Hiring in-house** is the third option. For context, AmbitionBox reports an [average software engineer salary in Jaipur of ₹8.8 lakh a year](https://www.ambitionbox.com/profile/software-engineer-salary/jaipur-location) and an [India-wide software developer average of ₹10 lakh a year](https://www.ambitionbox.com/profile/software-developer-salary), both self-reported and checked today. A single developer also needs a designer, tester and someone to manage deployments, so compare total team cost, not one salary, against a project quote.
 

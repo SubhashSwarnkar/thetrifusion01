@@ -35,9 +35,10 @@ function citySection(heading, paragraphs, links) {
 
 export const serviceIndiaOnpage = {
   "website-development": {
-    // Keep H1; title trimmed per indexed-pages spec. Location copy lives in servicePlan.
+    contentUpdatedAt: "2026-12-23",
+    // Keep title; H1 trimmed (drop generic "Jaipur Studio"). Location copy lives in servicePlan.
     metaTitle: "Website Development Company in India | From ₹15,000",
-    bannerTitle: "Website Development Company in India — Jaipur Studio",
+    bannerTitle: "Website Development Company in India",
     metaDescription:
       "Business websites, WordPress, Next.js and ecommerce built in Jaipur for all India. From ₹15,000, live in 3–8 weeks, with SEO set up at launch.",
     schemaAreaServed: INDIA_AREA_SERVED,
@@ -57,10 +58,12 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "digital-marketing": {
+    contentUpdatedAt: "2026-12-23",
     // Apex canonical preserved; www historical duplicate — observe, do not churn host.
     metaTitle:
-      "Digital Marketing Agency in India | SEO & Ads from Jaipur, ₹15,000",
-    bannerTitle: "Digital Marketing Agency in India — Jaipur Studio",
+      "Digital Marketing Agency in India | SEO & Ads, from ₹15,000",
+    bannerTitle:
+      "Digital Marketing Agency in India — SEO, Google Ads & Meta Ads",
     ...citySection(
       "SEO and ads for India (Jaipur studio)",
       [
@@ -85,10 +88,11 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "ai-development": {
-    metaTitle: "AI Chatbot & AI Agent Development in India | WhatsApp, RAG",
-    bannerTitle: "AI Chatbot & AI Agent Development in India | WhatsApp, RAG",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "AI Chatbot & AI Agent Development Company in India | RAG",
+    bannerTitle: "AI Chatbot & AI Agent Development Company in India",
     metaDescription:
-      "WhatsApp AI chatbots, document search (RAG), invoice/PDF extraction and AI agents with human review. 2–4 week pilot first. Plans from ₹2,00,000.",
+      "AI chatbot and AI agent development company in India: WhatsApp bots, RAG document search, PDF extraction and agents with human review. Pilots from ₹2,00,000.",
     locationLine:
       "Practical AI from Jaipur — features inside products, not model-training labs.",
     extraSections: [
@@ -181,10 +185,12 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   salesforce: {
-    metaTitle: "Salesforce Companies in Jaipur | Flows, Apex & Integrations",
-    bannerTitle: "Salesforce Customisation from Jaipur",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "Salesforce Development Company in Jaipur & India",
+    bannerTitle:
+      "Salesforce Development & Customisation Company in Jaipur, India",
     metaDescription:
-      "Salesforce companies in Jaipur looking for Flows, Apex/LWC and integrations: independent TheTriFusion team on orgs you already pay for. From ₹80,000.",
+      "Salesforce development in Jaipur & India: Flows, Apex/LWC and integrations by an independent team, on the org you already pay for. From ₹80,000.",
     locationLine:
       "Salesforce work from Jaipur — on your existing org, not a forced new CRM.",
     extraSections: [
@@ -262,10 +268,11 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "mlm-crm-development": {
-    metaTitle: "MLM Software Company in Jaipur | Binary, Unilevel, Matrix",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "MLM Software Development Company in Jaipur & India",
     bannerTitle: "MLM Software Development Company in Jaipur, India",
     metaDescription:
-      "Custom MLM software for binary, unilevel, matrix and hybrid plans: genealogy, e-wallet, KYC, payouts and distributor apps. Plans from ₹3,50,000.",
+      "MLM software development company in Jaipur & India: binary, unilevel, matrix and hybrid plans, genealogy, e-wallet, KYC and payouts. From ₹3,50,000.",
     locationLine:
       "MLM software from Jaipur — compensation engines, not a generic CRM plugin.",
     extraSections: [
@@ -300,13 +307,16 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "business-modernization": {
-    metaTitle: "Legacy Software Modernization India | Excel to Web App",
-    bannerTitle:
-      "Business & Legacy Software Modernization in Jaipur, India",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "Legacy Software Modernization Company in India | Excel",
+    bannerTitle: "Legacy Software Modernization Company in Jaipur, India",
+    metaDescription:
+      "Legacy software modernization company in India: replace Excel, WhatsApp workflows and old desktop software with phased web apps, CRM and mobile. From ₹1,50,000.",
     // india-city-pages + relatedLinks live in servicePlan (replaceRelatedLinks).
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "on-demand": {
+    contentUpdatedAt: "2026-12-23",
     extraSections: [
       {
         id: "india-city-pages",
@@ -320,9 +330,11 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "graphic-design": {
-    metaTitle:
-      "Graphic Design Company in India | Social, Ads & Print from Jaipur",
-    bannerTitle: "Graphic design for campaigns, print and packaging artwork",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "Graphic Design Company in Jaipur & India | Social & Print",
+    bannerTitle: "Graphic Design Company in Jaipur & India",
+    metaDescription:
+      "Graphic design company in Jaipur & India: social creatives, ad visuals, brochures, catalogues and packaging artwork matched to your brand. Packs from ₹10,000.",
     extraSections: [
       {
         id: "india-city-pages",
@@ -336,13 +348,15 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   devops: {
+    contentUpdatedAt: "2026-12-23",
     metaTitle: "DevOps Services Company in Jaipur & India | Free Audit",
-    bannerTitle: "DevOps & Cloud Services in Jaipur and India",
+    bannerTitle: "DevOps Services Company in Jaipur & India",
     // Location H2s merged away; fact box + process cover Jaipur delivery.
     // relatedLinks from servicePlan (replaceRelatedLinks).
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "ios-app-development": {
+    contentUpdatedAt: "2026-12-23",
     extraSections: [
       {
         id: "india-city-pages",

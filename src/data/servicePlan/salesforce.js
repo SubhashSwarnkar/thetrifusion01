@@ -7,13 +7,14 @@ import { NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: any Salesforce project delivered (named, with permission).
  */
 export default {
-  contentUpdatedAt: "2026-12-14",
+  contentUpdatedAt: "2026-12-23",
   replaceFaqs: true,
   replaceRelatedLinks: true,
-  metaTitle: "Salesforce Companies in Jaipur | Flows, Apex & Integrations",
-  bannerTitle: "Salesforce Customisation from Jaipur",
+  metaTitle: "Salesforce Development Company in Jaipur & India",
+  bannerTitle:
+    "Salesforce Development & Customisation Company in Jaipur, India",
   metaDescription:
-    "Salesforce companies in Jaipur looking for Flows, Apex/LWC and integrations: independent TheTriFusion team on orgs you already pay for. From ₹80,000.",
+    "Salesforce development in Jaipur & India: Flows, Apex/LWC and integrations by an independent team, on the org you already pay for. From ₹80,000.",
   keywords:
     "salesforce companies in jaipur, Salesforce developers Jaipur, Salesforce Flows Apex India, Salesforce integration India, Salesforce vs custom CRM",
   description:

@@ -40,7 +40,7 @@ One point before we start, because it shapes everything else: **software is not 
 
 ## The three models in one paragraph each
 
-**Ready-made (SaaS) portal.** You sign up, pay a monthly or one-time fee, and get a login with [your logo](https://thetrifusion.in/services/graphic-design) on a shared platform. The vendor hosts it, maintains it and usually also supplies the API route (their aggregator, their commission margin). You can go live in days. You own almost nothing: not the code, often not the server, and sometimes not even a clean export of your retailer and transaction data.
+**Ready-made (SaaS) portal.** You sign up, pay a monthly or one-time fee, and get a login with your logo on a shared platform. The vendor hosts it, maintains it and usually also supplies the API route (their aggregator, their commission margin). You can go live in days. You own almost nothing: not the code, often not the server, and sometimes not even a clean export of your retailer and transaction data.
 
 **White-label software.** A vendor gives you their existing product under your [brand name](https://thetrifusion.in/services/branding), domain and app listing. Depending on the contract, it may run on their servers or yours, and you may or may not get the source code. It is faster and cheaper than custom because the core already exists. What you own depends entirely on the paperwork.
 

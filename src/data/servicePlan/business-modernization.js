@@ -5,13 +5,13 @@ import { NAP_LINE, TEAM } from "./_shared";
  * Indexed-pages pass 2026-11-18 (§3.10).
  */
 export default {
-  contentUpdatedAt: "2026-11-18",
+  contentUpdatedAt: "2026-12-23",
   replaceFaqs: true,
   replaceRelatedLinks: true,
-  metaTitle: "Legacy Software Modernization India | Excel to Web App",
-  bannerTitle: "Business & Legacy Software Modernization in Jaipur, India",
+  metaTitle: "Legacy Software Modernization Company in India | Excel",
+  bannerTitle: "Legacy Software Modernization Company in Jaipur, India",
   metaDescription:
-    "Replace Excel, WhatsApp workflows and old desktop software with phased web apps, CRM and mobile, without stopping operations. Plans from ₹1,50,000.",
+    "Legacy software modernization company in India: replace Excel, WhatsApp workflows and old desktop software with phased web apps, CRM and mobile. From ₹1,50,000.",
   keywords:
     "legacy application modernization services India, replace Excel with software for business, digital transformation company Jaipur, Excel to software Jaipur",
   // Suppress generic Cloud Computing / Microservices / Industries boilerplate.

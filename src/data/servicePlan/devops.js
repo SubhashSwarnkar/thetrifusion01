@@ -8,11 +8,11 @@ import { NAP_LINE, SOURCES, TEAM } from "./_shared";
  * TODO OWNER: whether 24/7 managed support is actually offered [CONFIRM].
  */
 export default {
-  contentUpdatedAt: "2026-11-18",
+  contentUpdatedAt: "2026-12-23",
   replaceFaqs: true,
   replaceRelatedLinks: true,
   metaTitle: "DevOps Services Company in Jaipur & India | Free Audit",
-  bannerTitle: "DevOps & Cloud Services in Jaipur and India",
+  bannerTitle: "DevOps Services Company in Jaipur & India",
   metaDescription:
     "CI/CD, Kubernetes, Terraform, AWS/Azure/GCP migration and cloud cost reviews for Indian teams. Starts with a free infrastructure audit and a written plan.",
   keywords:
@@ -60,7 +60,7 @@ export default {
   extraSections: [
     {
       id: "devops-services",
-      heading: "DevOps services we provide",
+      heading: "DevOps services we provide in Jaipur and India",
       paragraphs: [
         "One engagement can cover the services below. We pick the slice the audit says you need first — not all eight on day one.",
       ],
@@ -155,7 +155,7 @@ export default {
     },
     {
       id: "process-30-60-90",
-      heading: "How a DevOps engagement runs (30/60/90 days)",
+      heading: "Free infrastructure audit and the 30/60/90-day plan",
       paragraphs: [
         "Days 1–30: audit, access, a first pipeline or cost cut that does not touch production blindly. Days 31–60: IaC for the environments you actually run, monitoring, secrets. Days 61–90: migration slice or managed handover. The written plan after the audit is the contract.",
       ],

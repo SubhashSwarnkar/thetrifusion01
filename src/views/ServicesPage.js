@@ -113,8 +113,8 @@ const SERVICE_CHOOSER = [
   },
   {
     href: absoluteSiteUrl("/services/graphic-design"),
-    label: "Graphic design company in Jaipur, India",
-    text: "for social, ads and catalogues that match the live site, from ₹10,000.",
+    label: "graphic design company for social, ads and print",
+    text: "from Jaipur, for catalogues that match the live site, from ₹10,000.",
   },
   {
     href: absoluteSiteUrl("/services/on-demand"),
@@ -584,7 +584,7 @@ export default function ServicesPage({ relatedGuides = [] }) {
                 href={absoluteSiteUrl("/services/graphic-design")}
                 className="font-semibold text-theme-purple hover:underline"
               >
-                graphic design
+                graphic design company for social, ads and print
               </a>
               ,{" "}
               <a

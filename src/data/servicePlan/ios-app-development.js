@@ -6,12 +6,12 @@ import { LIVE, NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: Apple-platform experience years of the iOS lead.
  */
 export default {
-  contentUpdatedAt: "2026-11-09",
+  contentUpdatedAt: "2026-12-23",
   industries: [],
-  metaTitle: "iOS App Development Company in India | iPhone Apps from Jaipur",
+  metaTitle: "iOS App Development Company in India | Swift, React Native",
   bannerTitle: "iOS App Development Company in India",
   metaDescription:
-    "Native Swift/SwiftUI or React Native iPhone & iPad apps built in Jaipur, with TestFlight and App Store submission handled. From ₹2,50,000.",
+    "iOS app development company in India: Swift/SwiftUI or React Native iPhone & iPad apps from Jaipur, with TestFlight and App Store submission. From ₹2,50,000.",
   keywords:
     "iOS app development company in India, iPhone app development company Jaipur, iOS app development cost India, Swift SwiftUI Jaipur, App Store app developer",
   answerFirst: {
@@ -86,7 +86,7 @@ export default {
       id: "shipped-ios",
       heading: "Shipped iOS apps",
       paragraphs: [
-        `${LIVE.plugone} includes an iOS driver experience. App Store URLs are not stored in this repo, so they are not invented here.`,
+        `${LIVE.plugone} includes an iOS driver experience.`,
         "Case study: [PlugOne](/portfolio/plugone-ev-charging-platform).",
       ],
     },
@@ -94,7 +94,7 @@ export default {
       id: "ios-who-leads",
       heading: "Who leads the work",
       paragraphs: [
-        `Named people on the [team page](/team): ${TEAM.mobile}; ${TEAM.pm}. Years of Apple-platform experience are not in this repo.`,
+        `Named people on the [team page](/team): ${TEAM.mobile}; ${TEAM.pm}.`,
       ],
     },
   ],

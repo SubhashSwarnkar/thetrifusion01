@@ -94,6 +94,7 @@ export const softwareCityLandings = [
       "crm-erp-development",
       "business-modernization",
       "website-development",
+      "ai-development",
     ],
     relatedSolutionSlugs: siblingCitySlugs(
       "software",

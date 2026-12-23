@@ -169,7 +169,8 @@ const gscMoneyUrls = [
   {
     part: "services",
     path: "/services/digital-marketing",
-    lastmod: "2026-11-28",
+    // Phase 2 on-page SEO refresh (titles/H1 + internal-note cleanup).
+    lastmod: "2026-12-23",
   },
   {
     part: "solutions",

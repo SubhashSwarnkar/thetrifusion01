@@ -198,7 +198,7 @@ The patterns are the same in Jaipur as in Mumbai, but a few local realities chan
 - **Hybrid retail needs offline-first software.** Many Rajasthan retailers sell in-store and online. A POS that keeps billing when the internet or the cloud fails, then syncs, is often more valuable than a second region.
 - **Field and logistics apps need graceful degradation.** For fleet and tracking apps, the question is what drivers and dispatchers can still do when the server is unreachable: cache today's routes, queue updates and retry.
 - **Always-on customer apps need the strictest tier.** On an EV charging platform, a driver standing at a charger cannot wait for a morning restore. Our charging work includes a live client, [PlugOne](https://thetrifusion.in/portfolio/plugone-ev-charging-platform) — OCPP + OCPI. Session start, payments and charger status belong in Tier 1.
-- **Old Windows and on-premise systems are a risk of their own.** If your core software only runs on one office server, cloud DR planning starts with modernisation. Our guide to [patching, isolating or replacing unpatchable legacy software](https://thetrifusion.in/blog/legacy-software-modernization-ai-cyberattacks-india) covers that decision.
+- **Old Windows and on-premise systems are a risk of their own.** If your core software only runs on one office server, cloud DR planning starts with [modernisation](https://thetrifusion.in/services/business-modernization). Our guide to [patching, isolating or replacing unpatchable legacy software](https://thetrifusion.in/blog/legacy-software-modernization-ai-cyberattacks-india) covers that decision.
 
 ## Common mistakes we see
 

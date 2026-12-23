@@ -7,13 +7,13 @@ import { NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: real design samples with permission.
  */
 export default {
-  contentUpdatedAt: "2026-11-28",
+  contentUpdatedAt: "2026-12-23",
   replaceFaqs: true,
   replaceRelatedLinks: true,
-  metaTitle: "Graphic Design Company in India | Social, Ads & Print from Jaipur",
-  bannerTitle: "Graphic design for campaigns, print and packaging artwork",
+  metaTitle: "Graphic Design Company in Jaipur & India | Social & Print",
+  bannerTitle: "Graphic Design Company in Jaipur & India",
   metaDescription:
-    "Social creatives, ad visuals, brochures, catalogues and packaging artwork from Jaipur — matched to your brand system and website. Project packs from ₹10,000.",
+    "Graphic design company in Jaipur & India: social creatives, ad visuals, brochures, catalogues and packaging artwork matched to your brand. Packs from ₹10,000.",
   keywords:
     "graphic design company India, social media creative design Jaipur, brochure catalogue design India, packaging artwork Jaipur, campaign ad visuals",
   description:

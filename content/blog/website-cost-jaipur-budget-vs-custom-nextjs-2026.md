@@ -8,6 +8,7 @@ target_service_url: "https://thetrifusion.in/services/website-development"
 secondary_service_urls:
   - "https://thetrifusion.in/services/ui-ux-design"
   - "https://thetrifusion.in/services/digital-marketing"
+  - "https://thetrifusion.in/services/graphic-design"
   - "https://thetrifusion.in/solutions/ecommerce-website-development"
 target_query: "website cost in Jaipur"
 sources:

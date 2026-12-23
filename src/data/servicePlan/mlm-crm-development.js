@@ -9,13 +9,13 @@ import { NAP_LINE, SOURCES, TEAM } from "./_shared";
  * TODO OWNER: any MLM client you can name.
  */
 export default {
-  contentUpdatedAt: "2026-11-18",
+  contentUpdatedAt: "2026-12-23",
   replaceFaqs: true,
   replaceRelatedLinks: true,
-  metaTitle: "MLM Software Company in Jaipur | Binary, Unilevel, Matrix",
+  metaTitle: "MLM Software Development Company in Jaipur & India",
   bannerTitle: "MLM Software Development Company in Jaipur, India",
   metaDescription:
-    "Custom MLM software for binary, unilevel, matrix and hybrid plans: genealogy, e-wallet, KYC, payouts and distributor apps. Plans from ₹3,50,000.",
+    "MLM software development company in Jaipur & India: binary, unilevel, matrix and hybrid plans, genealogy, e-wallet, KYC and payouts. From ₹3,50,000.",
   keywords:
     "MLM software development company India, MLM software company Jaipur, binary unilevel MLM software price, MLM CRM Jaipur",
   description:
@@ -148,7 +148,7 @@ export default {
     },
     {
       id: "mlm-modules",
-      heading: "MLM software modules",
+      heading: "MLM software modules in detail",
       paragraphs: [
         "Genealogy tree, distributor CRM and KYC, e-wallet and payouts, e-pin, rank and commission engine, admin reports, and a distributor app as scoped. Distributor mobile work often sits next to [distributor app for iOS and Android](/services/mobile-app-development).",
       ],
