@@ -7,11 +7,12 @@ import { NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: real brand projects (logo before/after) with permission.
  */
 export default {
-  contentUpdatedAt: "2026-11-25",
+  contentUpdatedAt: "2026-12-23",
   replaceFaqs: true,
   replaceRelatedLinks: true,
-  metaTitle: "Branding Agency India | Identity Systems from Jaipur",
-  bannerTitle: "Brand strategy and identity systems from Jaipur",
+  metaTitle: "Branding Agency in Jaipur & India | Logo & Brand Identity",
+  bannerTitle:
+    "Branding Agency in Jaipur & India — Logo and Brand Identity",
   metaDescription:
     "Brand strategy, naming, logo suite, colour, type and guidelines from Jaipur for Indian businesses — then a website that uses the system. From ₹30,000.",
   keywords:

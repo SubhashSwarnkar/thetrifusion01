@@ -3,7 +3,39 @@ import path from "path";
 import matter from "gray-matter";
 import { marked } from "marked";
 import { getServiceBySlug } from "data/servicesData";
+import { getFintechProductBySlug } from "data/fintechProductPages";
 import { isRetiredBlogSlug } from "data/retiredBlogSlugs";
+
+/**
+ * Resolve a blog target_service_url to title + href for the related-service card.
+ * Top-level /services/[slug] pages live in servicesData; the four fintech child
+ * pages (bbps/aeps/dmt/recharge) live in fintechProductPages and use a nested path.
+ */
+function resolveRelatedService(targetService) {
+  if (!targetService) return null;
+
+  const service = getServiceBySlug(targetService);
+  if (service) {
+    return {
+      title: service.bannerTitle || service.title,
+      href: `/services/${service.slug}`,
+    };
+  }
+
+  let productSlug = targetService;
+  if (targetService.startsWith("fintech-app-development/")) {
+    productSlug = targetService.slice("fintech-app-development/".length);
+  }
+  const product = getFintechProductBySlug(productSlug);
+  if (product) {
+    return {
+      title: product.h1,
+      href: product.path,
+    };
+  }
+
+  return null;
+}
 
 const CONTENT_DIR = path.join(process.cwd(), "content", "blog");
 
@@ -300,7 +332,7 @@ function normalizePost(filePath, raw) {
   const secondaryServiceKeys = [
     ...new Set([...secondaryFromUrls, ...secondaryFromLegacy]),
   ].filter((key) => key && key !== targetService);
-  const service = targetService ? getServiceBySlug(targetService) : null;
+  const relatedService = resolveRelatedService(targetService);
   const faqs = parseFaqs(data.faqs);
   const sources = parseSources(data.sources);
   const author = String(data.author || "TheTriFusion Team").trim();
@@ -320,10 +352,8 @@ function normalizePost(filePath, raw) {
     author,
     targetService,
     secondaryServiceKeys,
-    serviceTitle: service
-      ? service.bannerTitle || service.title
-      : null,
-    serviceHref: service ? `/services/${service.slug}` : null,
+    serviceTitle: relatedService ? relatedService.title : null,
+    serviceHref: relatedService ? relatedService.href : null,
     sources,
     faqs,
     shortAnswerHtml,

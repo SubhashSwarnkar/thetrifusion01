@@ -57,31 +57,31 @@ export default function HomeRest({ latestGuides = [] }) {
             </Link>
             {" "}(
             <Link href="/services/fintech-app-development/bbps-software" prefetch={false} className="font-semibold text-theme-purple hover:underline">
-              BBPS
+              BBPS software
             </Link>
             ,{" "}
             <Link href="/services/fintech-app-development/aeps-software" prefetch={false} className="font-semibold text-theme-purple hover:underline">
-              AEPS
+              AEPS software
             </Link>
             ,{" "}
             <Link href="/services/fintech-app-development/dmt-software" prefetch={false} className="font-semibold text-theme-purple hover:underline">
-              DMT
+              DMT software
             </Link>
             ,{" "}
             <Link href="/services/fintech-app-development/recharge-software" prefetch={false} className="font-semibold text-theme-purple hover:underline">
-              recharge
+              recharge software
             </Link>
             ),{" "}
             <Link href="/services/rpa" prefetch={false} className="font-semibold text-theme-purple hover:underline">
-              RPA
+              RPA services
             </Link>
             ,{" "}
             <Link href="/services/erp-software-development" prefetch={false} className="font-semibold text-theme-purple hover:underline">
-              ERP
+              ERP software development
             </Link>
             ,{" "}
             <Link href="/services/ui-ux-design" prefetch={false} className="font-semibold text-theme-purple hover:underline">
-              UI/UX
+              UI/UX design
             </Link>
             ,{" "}
             <Link href="/services/graphic-design" prefetch={false} className="font-semibold text-theme-purple hover:underline">
@@ -89,7 +89,7 @@ export default function HomeRest({ latestGuides = [] }) {
             </Link>
             ,{" "}
             <Link href="/services/branding" prefetch={false} className="font-semibold text-theme-purple hover:underline">
-              branding
+              branding agency
             </Link>
             , or{" "}
             <Link href="/services/on-demand" prefetch={false} className="font-semibold text-theme-purple hover:underline">

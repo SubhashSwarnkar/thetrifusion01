@@ -6,11 +6,11 @@ import { LIVE, NAP_LINE, TEAM } from "./_shared";
  * (which stays CRM-first). Do not copy CRM pipeline / Zoho-vs-custom wording here.
  */
 export default {
-  contentUpdatedAt: "2026-11-09",
-  metaTitle: "ERP Software Development Company in India | Jaipur Studio",
-  bannerTitle: "ERP Software Development Company in India — Jaipur Studio",
+  contentUpdatedAt: "2026-12-23",
+  metaTitle: "Custom ERP Software Development Company in Jaipur & India",
+  bannerTitle: "Custom ERP Software Development Company in Jaipur & India",
   metaDescription:
-    "Custom ERP for Indian SMEs — finance with GST, inventory, procurement, manufacturing, HR/payroll and multi-branch. Built in Jaipur; code you own. Phased from ₹6,00,000.",
+    "Custom ERP software for Indian SMEs: GST finance, inventory, procurement, manufacturing, HR/payroll and multi-branch. Jaipur team, code you own. From ₹6,00,000.",
   keywords:
     "ERP software development company India, custom ERP software India, ERP development Rajasthan, GST inventory ERP Jaipur, manufacturing ERP software India, custom ERP vs Tally SAP Odoo",
   industries: [],

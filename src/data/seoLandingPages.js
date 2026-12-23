@@ -918,7 +918,7 @@ export const seoLandingPages = [
       },
       {
         title: "Services across the state",
-        body: "Custom software, company websites, ecommerce, Android/iOS apps, UI/UX, CRM/ERP-style tools, and digital marketing. Jaipur-local website briefs also have a dedicated [website development company in Jaipur](/solutions/website-development-company-jaipur) page. If you already have a site, we can rebuild, speed it up, or add SEO and lead capture.",
+        body: "Custom software, company websites, ecommerce, Android/iOS apps, UI/UX, [custom CRM development](/services/crm-erp-development), [custom ERP software development in Jaipur](/services/erp-software-development), and digital marketing. Jaipur-local website briefs also have a dedicated [website development company in Jaipur](/solutions/website-development-company-jaipur) page. If you already have a site, we can rebuild, speed it up, or add SEO and lead capture.",
       },
       {
         title: "When to choose a Rajasthan software partner",

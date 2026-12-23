@@ -43,14 +43,14 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "software-development": {
-    metaTitle: "Custom Software Development Company India | From ₹1,00,000",
+    metaTitle: "Custom Software Development Company in India | From ₹1,00,000",
     bannerTitle: "Custom Software Development Company in India",
     metaDescription:
       "Portals, CRM/ERP modules, APIs and SaaS MVPs for Indian SMEs. Written scope, weekly demos, you own the code. MVPs from ₹1,00,000 in 6–12 weeks.",
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "mobile-app-development": {
-    metaTitle: "Mobile App Development in India | iOS + Android from ₹50,000",
+    metaTitle: "Mobile App Development Company in India | iOS & Android, ₹50,000",
     bannerTitle: "Mobile App Development Company in India: iOS and Android",
     metaDescription:
       "One React Native or Flutter app for iOS and Android, with backend and admin panel. From ₹50,000; focused MVP in 8–12 weeks. Jaipur team, all India.",
@@ -76,8 +76,10 @@ export const serviceIndiaOnpage = {
     ),
   },
   "fintech-app-development": {
-    metaTitle: "Fintech App Development India | Jaipur BBPS, AEPS & DMT",
-    bannerTitle: "Fintech App Development: BBPS, AEPS & DMT Software",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "Fintech App Development Company India | BBPS, AEPS & DMT",
+    bannerTitle:
+      "Fintech App Development Company in India: BBPS, AEPS & DMT Software",
     // Duplicate Jaipur H2 removed; module list lives in servicePlan scopeHeading.
     // relatedLinks come from servicePlan (replaceRelatedLinks); do not re-union here.
     schemaAreaServed: INDIA_AREA_SERVED,
@@ -101,8 +103,9 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "ui-ux-design": {
-    metaTitle: "UI/UX Design Agency in India | Figma Product Design from Jaipur",
-    bannerTitle: "UI/UX Design Agency in India — Jaipur Studio",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "UI/UX Design Company in Jaipur & India | Figma Product UI",
+    bannerTitle: "UI/UX Design Company in Jaipur & India",
     extraSections: [
       {
         id: "india-city-pages",
@@ -132,8 +135,10 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   branding: {
-    metaTitle: "Branding Agency India | Identity Systems from Jaipur",
-    bannerTitle: "Brand strategy and identity systems from Jaipur",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "Branding Agency in Jaipur & India | Logo & Brand Identity",
+    bannerTitle:
+      "Branding Agency in Jaipur & India — Logo and Brand Identity",
     extraSections: [
       {
         id: "india-city-pages",
@@ -148,8 +153,9 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   rpa: {
-    metaTitle: "RPA Services in India | Business Process Automation from Jaipur",
-    bannerTitle: "RPA Services in India — Jaipur Studio",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "RPA Development Company in Jaipur & India | Automation",
+    bannerTitle: "RPA Services & Automation Company in Jaipur & India",
     extraSections: [
       {
         id: "india-city-pages",
@@ -215,8 +221,11 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "erp-software-development": {
-    metaTitle: "ERP Software Development Company in India | Jaipur Studio",
-    bannerTitle: "ERP Software Development in India — Jaipur Studio",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "Custom ERP Software Development Company in Jaipur & India",
+    bannerTitle: "Custom ERP Software Development Company in Jaipur & India",
+    metaDescription:
+      "Custom ERP software for Indian SMEs: GST finance, inventory, procurement, manufacturing, HR/payroll and multi-branch. Jaipur team, code you own. From ₹6,00,000.",
     extraSections: [
       {
         id: "india-city-pages",
@@ -273,10 +282,11 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "ev-charging-app-development": {
-    contentUpdatedAt: "2026-11-25",
-    metaTitle: "EV Charging App & CSMS Software Development | OCPP",
-    bannerTitle:
-      "EV Charging Management Software & White-Label Charging App for CPOs in India",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "EV Charging App & OCPP CMS Development Company in India",
+    bannerTitle: "EV Charging App & OCPP CMS Development Company in India",
+    metaDescription:
+      "EV charging app and OCPP CMS development for Indian CPOs: OCPP 1.6J/2.0.1/2.1, OCPI roaming, UPI billing and GST invoices. Live client: PlugOne. From ₹4,50,000.",
     extraSections: [
       {
         id: "india-city-pages",
@@ -345,8 +355,9 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "android-app-development": {
-    metaTitle: "Android App Development Company in Jaipur | Kotlin Apps",
-    bannerTitle: "Android App Development Company in Jaipur",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "Android App Development Company in Jaipur & India | Kotlin",
+    bannerTitle: "Android App Development Company in Jaipur, India",
     metaDescription:
       "Kotlin or React Native Android apps with Play Console setup, signing and store listing. Focused MVP from ₹2,50,000 in 8–12 weeks. Jaipur team.",
     // relatedLinks / city sections come from servicePlan (replaceRelatedLinks).

@@ -1,6 +1,7 @@
 import Page from "views/ServicesPage";
 import JsonLd from "components/JsonLd";
 import { services } from "data/servicesData";
+import { fintechProductPages } from "data/fintechProductPages";
 import { SERVICE_HUB_FAQS } from "data/serviceHub";
 import { breadcrumbSchema, faqSchema, itemListSchema } from "lib/schema";
 import { pageMetadata } from "lib/seoConfig";
@@ -9,6 +10,15 @@ import { getLatestMarkdownGuides } from "lib/blogMarkdown";
 export const metadata = pageMetadata("/services");
 
 export default function RoutePage() {
+  const serviceItems = services.map((service) => ({
+    name: service.title,
+    path: `/services/${service.slug}`,
+  }));
+  const fintechChildItems = fintechProductPages.map((page) => ({
+    name: page.h1,
+    path: page.path,
+  }));
+
   return (
     <>
       <JsonLd
@@ -20,10 +30,7 @@ export default function RoutePage() {
       <JsonLd
         data={itemListSchema({
           name: "IT and digital services",
-          items: services.map((service) => ({
-            name: service.title,
-            path: `/services/${service.slug}`,
-          })),
+          items: [...serviceItems, ...fintechChildItems],
         })}
       />
       <JsonLd data={faqSchema(SERVICE_HUB_FAQS)} />

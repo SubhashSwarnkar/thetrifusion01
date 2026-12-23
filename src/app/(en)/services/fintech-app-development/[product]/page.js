@@ -49,7 +49,11 @@ export default function RoutePage({ params }) {
           description: page.metaDescription,
           path: page.path,
           price: 99999,
-          areaServed: [{ "@type": "Country", name: "India" }],
+          areaServed: [
+            { "@type": "Country", name: "India" },
+            { "@type": "City", name: "Jaipur" },
+            { "@type": "AdministrativeArea", name: "Rajasthan" },
+          ],
         })}
       />
       <JsonLd

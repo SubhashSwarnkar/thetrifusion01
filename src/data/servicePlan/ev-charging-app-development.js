@@ -8,14 +8,13 @@ import { NAP_LINE, SOURCES, TEAM } from "./_shared";
  * Owner-confirmed 2026-11-13: PlugOne uses OCPP (direct) + OCPI (roaming); integrated Ecoplug, Sonic, ChargeMOD, ChargeIndia OCPI hub.
  */
 export default {
-  contentUpdatedAt: "2026-11-28",
+  contentUpdatedAt: "2026-12-23",
   replaceFaqs: true,
   replaceRelatedLinks: true,
-  metaTitle: "EV Charging App & CSMS Software Development | OCPP",
-  bannerTitle:
-    "EV Charging Management Software & White-Label Charging App for CPOs in India",
+  metaTitle: "EV Charging App & OCPP CMS Development Company in India",
+  bannerTitle: "EV Charging App & OCPP CMS Development Company in India",
   metaDescription:
-    "EV charging app and CSMS software development for Indian CPOs: OCPP 1.6J/2.0.1/2.1, OCPI roaming, UPI billing, GST invoices. Live client: PlugOne.",
+    "EV charging app and OCPP CMS development for Indian CPOs: OCPP 1.6J/2.0.1/2.1, OCPI roaming, UPI billing and GST invoices. Live client: PlugOne. From ₹4,50,000.",
   keywords:
     "EV charging management software India, EV charging CMS, OCPP CSMS, charge point management system, white label EV charging app, OCPI roaming India, EV charging app development company",
   whyHeading: "Why charge point operators choose TheTriFusion",

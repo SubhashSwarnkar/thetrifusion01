@@ -7,11 +7,12 @@ import { NAP_LINE, SOURCES, TEAM } from "./_shared";
  * TODO OWNER: client count / operators live.
  */
 export default {
-  contentUpdatedAt: "2026-12-03",
+  contentUpdatedAt: "2026-12-23",
   replaceFaqs: true,
   replaceRelatedLinks: true,
-  metaTitle: "Fintech App Development India | Jaipur BBPS, AEPS & DMT",
-  bannerTitle: "Fintech App Development: BBPS, AEPS & DMT Software",
+  metaTitle: "Fintech App Development Company India | BBPS, AEPS & DMT",
+  bannerTitle:
+    "Fintech App Development Company in India: BBPS, AEPS & DMT Software",
   metaDescription:
     "BBPS, AEPS, DMT and recharge software development in Jaipur: retailer app, distributor panel and admin. From ₹99,999 — you bring the licensed API partner.",
   keywords:

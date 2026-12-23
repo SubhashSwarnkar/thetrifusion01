@@ -10,8 +10,8 @@ import { LIVE, NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: named lead-engineer bios + personal LinkedIn URLs.
  */
 export default {
-  contentUpdatedAt: "2026-12-03",
-  metaTitle: "Custom Software Development Company India | From ₹1,00,000",
+  contentUpdatedAt: "2026-12-23",
+  metaTitle: "Custom Software Development Company in India | From ₹1,00,000",
   bannerTitle: "Custom Software Development Company in India",
   metaDescription:
     "Portals, CRM/ERP modules, APIs and SaaS MVPs for Indian SMEs. Written scope, weekly demos, you own the code. MVPs from ₹1,00,000 in 6–12 weeks.",
@@ -115,7 +115,7 @@ export default {
       heading: "Custom software we build",
       paragraphs: [
         "Custom software here means the operating system of the business — roles, data and workflows — not a marketing website. Typical briefs are business portals, CRM and ERP modules, booking and inventory tools, dashboards, APIs, and a first SaaS slice. When field teams need a companion app, the same team can add [iOS](/services/ios-app-development) or [Android](/services/android-app-development). Product UI before build sits on [UI/UX design](/services/ui-ux-design).",
-        "If the public site is the product, start with [website development](/services/website-development). If the job is replacing spreadsheets or an old desktop tool without stopping operations, see [business modernization](/services/business-modernization). Sales-pipeline CRM with WhatsApp notes belongs on [custom CRM development](/services/crm-erp-development). Full warehouse and GST books are [ERP software development](/services/erp-software-development); invoice and Tally bots are [RPA](/services/rpa); named seats inside your sprint are [hire dedicated developers](/services/on-demand).",
+        "If the public site is the product, start with [website development](/services/website-development). If the job is replacing spreadsheets or an old desktop tool without stopping operations, see [business modernization](/services/business-modernization). Sales-pipeline CRM with WhatsApp notes belongs on [custom CRM development](/services/crm-erp-development). Full warehouse and GST books are [custom ERP software development](/services/erp-software-development); invoice and Tally bots are [RPA](/services/rpa); named seats inside your sprint are [hire dedicated developers](/services/on-demand).",
       ],
       included: [
         "Portals and admin tools with roles",
@@ -310,7 +310,7 @@ export default {
   relatedLinks: [
     {
       href: "/services/erp-software-development",
-      title: "ERP software development",
+      title: "custom ERP software development",
       text: "GST finance, inventory, MRP and multi-branch when CRM is not enough.",
     },
     {

@@ -8,9 +8,9 @@ import { LIVE, NAP_LINE, SOURCES, TEAM } from "./_shared";
  * TODO OWNER: device/vernacular proof (screenshots of Hindi UI, low-end device QA list).
  */
 export default {
-  contentUpdatedAt: "2026-11-18",
-  metaTitle: "Android App Development Company in Jaipur | Kotlin Apps",
-  bannerTitle: "Android App Development Company in Jaipur",
+  contentUpdatedAt: "2026-12-23",
+  metaTitle: "Android App Development Company in Jaipur & India | Kotlin",
+  bannerTitle: "Android App Development Company in Jaipur, India",
   metaDescription:
     "Kotlin or React Native Android apps with Play Console setup, signing and store listing. Focused MVP from ₹2,50,000 in 8–12 weeks. Jaipur team.",
   keywords:

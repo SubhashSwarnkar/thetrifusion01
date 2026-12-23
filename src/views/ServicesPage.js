@@ -219,8 +219,8 @@ export default function ServicesPage({ relatedGuides = [] }) {
   return (
     <div className="min-h-screen bg-white overflow-hidden">
       <SEO
-        title="IT Services in India | Software, Web, Apps from Jaipur"
-        description="IT services for Indian buyers: software, websites, apps, UI/UX and digital marketing from TheTriFusion’s Jaipur studio. Grouped by Build, Industry, Grow and Automate — with published starting prices."
+        title="Software, App & Web Development Services in India | Jaipur"
+        description="IT services from Jaipur: custom software, mobile apps, websites, ERP/CRM, fintech (BBPS, AEPS, DMT) and EV charging software, with published starting prices."
       />
       <Header />
 
@@ -234,7 +234,7 @@ export default function ServicesPage({ relatedGuides = [] }) {
                 Services
               </span>
               <h1 className="text-4xl sm:text-5xl md:text-6xl text-theme-blue font-black mb-3 tracking-tight leading-[1.1]">
-                IT services in India —{" "}
+                Software, app & web development services in India —{" "}
                 <span className="text-gradient">Jaipur</span> studio
               </h1>
               <div className="mb-6 h-1.5 w-20 rounded-full bg-gradient-to-r from-theme-purple via-theme-cyan to-theme-pink" />

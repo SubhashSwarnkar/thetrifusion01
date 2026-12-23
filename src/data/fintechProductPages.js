@@ -14,11 +14,11 @@ export const fintechProductPages = [
     slug: "bbps-software",
     path: `${FINTECH_HUB_PATH}/bbps-software`,
     breadcrumbName: "BBPS software",
-    contentUpdatedAt: "2026-11-28",
-    metaTitle: "BBPS Software Development India | Bharat BillPay Panels",
-    h1: "Bharat BillPay (BBPS) software for Indian retailer networks",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "BBPS Software Development Company in India | Bharat Connect",
+    h1: "BBPS Software Development Company in India — Bharat BillPay Panels",
     metaDescription:
-      "Bharat BillPay panels from Jaipur: fetch/pay, wallets and reconciliation. From ₹99,999. We build software; you bring BBPOU access — no NPCI licence claim.",
+      "BBPS software development company in India: Bharat BillPay panels, fetch/pay and wallets from Jaipur. From ₹99,999. You bring BBPOU access — no NPCI licence.",
     keywords:
       "BBPS software development India, Bharat BillPay retailer app, BBPOU bill payment software Jaipur, white label BBPS panels",
     serviceType: "BBPS software development",
@@ -209,11 +209,11 @@ export const fintechProductPages = [
     slug: "aeps-software",
     path: `${FINTECH_HUB_PATH}/aeps-software`,
     breadcrumbName: "AEPS software",
-    contentUpdatedAt: "2026-11-28",
-    metaTitle: "AEPS Software Development India | AePS Retailer Apps",
-    h1: "AePS software for Aadhaar-enabled payments at Indian counters",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "AEPS Software Development Company in India | AePS Portals",
+    h1: "AEPS Software Development Company in India — AePS Retailer Apps",
     metaDescription:
-      "AePS retailer software from Jaipur: biometric flows, distributor panel and admin. From ₹99,999. We build the panels; you bring sponsor-bank AePS access.",
+      "AEPS software development for Indian retailer networks: biometric flows, distributor panel, admin from Jaipur. From ₹99,999. You bring sponsor-bank AePS access.",
     keywords:
       "AEPS software development India, AePS retailer app Jaipur, Aadhaar enabled payment system software, white label AePS biometric",
     serviceType: "AEPS software development",
@@ -415,11 +415,11 @@ export const fintechProductPages = [
     slug: "dmt-software",
     path: `${FINTECH_HUB_PATH}/dmt-software`,
     breadcrumbName: "DMT software",
-    contentUpdatedAt: "2026-11-28",
-    metaTitle: "DMT Software Development India | Money Transfer Panels",
-    h1: "DMT software for domestic money transfer retailer networks",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "DMT Software Development Company in India | Money Transfer",
+    h1: "DMT Software Development Company in India — Money Transfer Panels",
     metaDescription:
-      "DMT/XDMT panels from Jaipur: remitter KYC, beneficiaries and float. From ₹99,999. We build the software; you bring the bank or aggregator — no RBI licence.",
+      "DMT software development for Indian money-transfer networks: remitter KYC, beneficiaries and float from Jaipur. From ₹99,999. You bring the bank or aggregator.",
     keywords:
       "DMT software development India, domestic money transfer retailer app, XDMT software Jaipur, IMPS NEFT remittance panels",
     serviceType: "DMT software development",
@@ -623,11 +623,11 @@ export const fintechProductPages = [
     slug: "recharge-software",
     path: `${FINTECH_HUB_PATH}/recharge-software`,
     breadcrumbName: "Recharge software",
-    contentUpdatedAt: "2026-11-28",
-    metaTitle: "Recharge Software Development India | Mobile & DTH Panels",
-    h1: "Recharge software for mobile and DTH retailer networks in India",
+    contentUpdatedAt: "2026-12-23",
+    metaTitle: "Recharge Software Development Company India | Mobile & DTH",
+    h1: "Recharge Software Development Company in India — Mobile & DTH Panels",
     metaDescription:
-      "Mobile and DTH recharge panels from Jaipur: operator APIs, plans and commissions. From ₹99,999. We build the software; you bring the recharge aggregator.",
+      "Recharge software development for mobile and DTH networks in India: operator APIs, plans and commissions from Jaipur. From ₹99,999. You bring the aggregator.",
     keywords:
       "recharge software development India, mobile DTH recharge panel Jaipur, white label recharge aggregator software, prepaid top-up retailer app",
     serviceType: "Recharge software development",

@@ -34,7 +34,7 @@ export const softwareCityLandings = [
     sections: [
       {
         title: "Jaipur workflows we actually automate",
-        body: `Jewellery wholesalers need a dealer login that shows weight, certification and rate only to logged-in buyers. Hotels need room status that is not a WhatsApp group. Sitapura and VKI units need dispatch and quality photos tied to a lot number. Coaching needs batch and fee records that are not a shared spreadsheet. We write those modules down before we design a screen. We will not claim an ERP that replaces SAP in twelve weeks.`,
+        body: `Jewellery wholesalers need a dealer login that shows weight, certification and rate only to logged-in buyers. Hotels need room status that is not a WhatsApp group. Sitapura and VKI units need dispatch and quality photos tied to a lot number. Coaching needs batch and fee records that are not a shared spreadsheet. We write those modules down before we design a screen. Sales pipelines and lead follow-ups sit on [custom CRM development](/services/crm-erp-development); warehouse, GST books and multi-branch ops sit on [custom ERP software development in Jaipur](/services/erp-software-development). We will not claim an ERP that replaces SAP in twelve weeks.`,
       },
       {
         title: "Custom vs SaaS for a Jaipur SME",

@@ -64,7 +64,7 @@ export function buildSitemapParts() {
       : new Date();
 
   // Services hub lastmod — keep in sync when the hub is re-submitted to GSC.
-  const servicesHubLastmod = new Date("2026-11-25");
+  const servicesHubLastmod = new Date("2026-12-23");
 
   const staticLastmod = {
     "/": new Date("2026-11-25"),

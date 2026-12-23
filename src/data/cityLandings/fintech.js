@@ -35,7 +35,7 @@ export const fintechCityLandings = [
     sections: [
       {
         title: "What Jaipur and Rajasthan operators actually need",
-        body: `CSC-style retailers in Jaipur and nearby towns need a Hindi-capable retailer app, a distributor overlay, and an admin that can explain a failed AEPS or bill-pay retry. Typical project types from this studio: white-label BBPS panels, AEPS cash-in/cash-out flows against your biometric partner, DMT/XDMT remittance screens, and recharge / utility top-up trees. We will not print an operator count or settlement volume we do not have. Live product URLs for BBPS, AEPS, DMT and recharge sit under the parent fintech hub.`,
+        body: `CSC-style retailers in Jaipur and nearby towns need a Hindi-capable retailer app, a distributor overlay, and an admin that can explain a failed AEPS or bill-pay retry. Typical project types from this studio: white-label [BBPS software development](/services/fintech-app-development/bbps-software), [AEPS software development](/services/fintech-app-development/aeps-software), [DMT software development](/services/fintech-app-development/dmt-software) and [recharge software development](/services/fintech-app-development/recharge-software). We will not print an operator count or settlement volume we do not have. Live product URLs for all four rails also sit under the parent fintech hub.`,
       },
       {
         title: "You bring the rail; we build the software",
@@ -130,7 +130,19 @@ export const fintechCityLandings = [
       { href: PARENT, label: "Fintech app development company in India (parent page)" },
       {
         href: "/services/fintech-app-development/bbps-software",
-        label: "BBPS software",
+        label: "BBPS software development",
+      },
+      {
+        href: "/services/fintech-app-development/aeps-software",
+        label: "AEPS software development",
+      },
+      {
+        href: "/services/fintech-app-development/dmt-software",
+        label: "DMT software development",
+      },
+      {
+        href: "/services/fintech-app-development/recharge-software",
+        label: "recharge software development",
       },
       {
         href: "/blog/aeps-bbps-portal-ready-made-vs-white-label-vs-custom",

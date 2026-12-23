@@ -6,9 +6,9 @@ import { NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: designer bios beyond the team-page name and role.
  */
 export default {
-  contentUpdatedAt: "2026-11-28",
-  metaTitle: "UI/UX Design Agency in India | Figma Product Design from Jaipur",
-  bannerTitle: "UI/UX Design Agency in India — Jaipur Studio",
+  contentUpdatedAt: "2026-12-23",
+  metaTitle: "UI/UX Design Company in Jaipur & India | Figma Product UI",
+  bannerTitle: "UI/UX Design Company in Jaipur & India",
   metaDescription:
     "UX research, wireframes, Figma UI and design systems for Indian apps and websites — with developer-ready handoff from Jaipur. Fixed-price projects from ₹20,000.",
   keywords:

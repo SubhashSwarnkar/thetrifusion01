@@ -23,11 +23,11 @@ export const pages = {
       "software company Jaipur, IT company Rajasthan, about TheTriFusion, Startup India, EV charging software Jaipur",
   },
   "/services": {
-    title: "IT Services in India | Software, Web, Apps from Jaipur",
+    title: "Software, App & Web Development Services in India | Jaipur",
     description:
-      "IT services for Indian buyers: software, websites, apps, UI/UX and digital marketing from TheTriFusion’s Jaipur studio — with published starting prices.",
+      "IT services from Jaipur: custom software, mobile apps, websites, ERP/CRM, fintech (BBPS, AEPS, DMT) and EV charging software, with published starting prices.",
     keywords:
-      "IT services India, website development India, software development services, ecommerce website development, mobile app development India, Jaipur IT company",
+      "software development services India, app development services Jaipur, web development India, ERP CRM fintech EV charging software, Jaipur IT company",
   },
   "/solutions": {
     title: "IT Solutions in Jaipur & Rajasthan | TheTriFusion",

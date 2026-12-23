@@ -8,8 +8,8 @@ import { LIVE, NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: client quotes for PlugOne and Connect Dairy.
  */
 export default {
-  contentUpdatedAt: "2026-12-03",
-  metaTitle: "Mobile App Development in India | iOS + Android from ₹50,000",
+  contentUpdatedAt: "2026-12-23",
+  metaTitle: "Mobile App Development Company in India | iOS & Android, ₹50,000",
   bannerTitle: "Mobile App Development Company in India: iOS and Android",
   metaDescription:
     "One React Native or Flutter app for iOS and Android, with backend and admin panel. From ₹50,000; focused MVP in 8–12 weeks. Jaipur team, all India.",

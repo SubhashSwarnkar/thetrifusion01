@@ -6,9 +6,9 @@ import { NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: UiPath / Power Automate certifications.
  */
 export default {
-  contentUpdatedAt: "2026-11-09",
-  metaTitle: "RPA Services in India | Business Process Automation from Jaipur",
-  bannerTitle: "RPA Services in India — Jaipur Studio",
+  contentUpdatedAt: "2026-12-23",
+  metaTitle: "RPA Development Company in Jaipur & India | Automation",
+  bannerTitle: "RPA Services & Automation Company in Jaipur & India",
   metaDescription:
     "Automate invoice entry, report pulls and CRM updates with UiPath, Power Automate or custom bots — built in Jaipur with a human exception path.",
   keywords:

@@ -88,6 +88,10 @@ export default function SolutionsHubPage() {
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {[
                 {
+                  href: "/services",
+                  label: "Software & app development services",
+                },
+                {
                   href: "/solutions/website-development-company-jaipur",
                   label: "Website development company in Jaipur",
                 },
@@ -110,6 +114,18 @@ export default function SolutionsHubPage() {
                 {
                   href: "/solutions/software-company-rajasthan",
                   label: "Software company in Rajasthan (incl. Bhilwara)",
+                },
+                {
+                  href: "/services/erp-software-development",
+                  label: "Custom ERP software development",
+                },
+                {
+                  href: "/services/ev-charging-app-development",
+                  label: "EV charging CMS & app development",
+                },
+                {
+                  href: "/services/rpa",
+                  label: "RPA services",
                 },
                 {
                   href: "/services/salesforce",
