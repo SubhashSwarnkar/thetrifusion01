@@ -74,6 +74,16 @@ export default {
     facts: [
       { label: "Starting price", value: "From ₹15,000 (Basic, up to 5 pages)" },
       { label: "Typical timeline", value: "3–8 weeks for a focused marketing site" },
+      {
+        label: "Cost & timeline",
+        value:
+          "From ₹15,000; a focused marketing site usually goes live in 3–8 weeks.",
+      },
+      {
+        label: "Live client work",
+        value:
+          "[Atharv Narayan Dairy Solutions](/portfolio/atharv-narayan-dairy-logistics-website), [DailyConcepts](/portfolio/dailyconcepts-ecommerce-pos)",
+      },
       { label: "Stack", value: "React, Next.js, WordPress, Node.js" },
       { label: "Office", value: NAP_LINE },
     ],

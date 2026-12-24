@@ -70,7 +70,7 @@ export default {
       id: "rpa-who-leads",
       heading: "Who leads the work",
       paragraphs: [
-        `Named people on the [team page](/team): ${TEAM.backend}; ${TEAM.pm}. Tool certifications are not in this repo.`,
+        `Named people on the [team page](/team): ${TEAM.backend}; ${TEAM.pm}. We do not list vendor tool certifications on this page.`,
       ],
     },
   ],

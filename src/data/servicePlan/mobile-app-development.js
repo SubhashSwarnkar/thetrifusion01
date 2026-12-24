@@ -70,6 +70,16 @@ export default {
     facts: [
       { label: "Starting price", value: "From ₹50,000" },
       { label: "Typical MVP timeline", value: "8–12 weeks after discovery" },
+      {
+        label: "Cost & timeline",
+        value:
+          "From ₹50,000; a focused cross-platform MVP typically takes 8–12 weeks after discovery.",
+      },
+      {
+        label: "Live client work",
+        value:
+          "[PlugOne](/portfolio/plugone-ev-charging-platform) (iOS + Android) and [Connect Dairy](/portfolio/connect-dairy-supply-chain)",
+      },
       { label: "Stack", value: "React Native, Flutter, Swift, Kotlin, Firebase, Node.js" },
       { label: "Office", value: NAP_LINE },
     ],

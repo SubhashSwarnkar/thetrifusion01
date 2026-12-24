@@ -143,7 +143,17 @@ export async function POST(request) {
     // Server send is blocked unless EmailJS Account → Security
     // "Allow API for non-browser applications" is enabled.
     if (!body.clientSent) {
-      await sendEmailJs(templateParams);
+      try {
+        await sendEmailJs(templateParams);
+      } catch (error) {
+        // Log source + message only — never phone or email.
+        console.error(
+          "[lead] server EmailJS failed",
+          leadSource,
+          error?.message || String(error)
+        );
+        throw error;
+      }
     }
 
     const webhookUrl = process.env.LEAD_WEBHOOK_URL;

@@ -21,6 +21,15 @@ export default {
       "TheTriFusion (Trifusion Infotech Private Limited) builds custom ERP software from a Jaipur, Rajasthan studio for Indian manufacturers, traders, and multi-branch operators who have outgrown Tally-plus-spreadsheets. We ship finance and GST ledgers, inventory and warehouse, procurement, production planning, sales and distribution, HR/payroll, multi-branch control, and reporting — in phases you can run. You own the code. A multi-module ERP programme typically starts from ₹6,00,000 on our published plans; a single ops slice can start lower. Sales pipelines and lead CRM live on [custom CRM development](/services/crm-erp-development), not on this page.",
     facts: [
       { label: "Starting price", value: "From ₹6,00,000 (multi-module ERP; Standard plan)" },
+      {
+        label: "Cost & timeline",
+        value: "First live module often 8–14 weeks after discovery.",
+      },
+      {
+        label: "Live client work",
+        value:
+          "[Connect Dairy](/portfolio/connect-dairy-supply-chain) ops, [DailyConcepts](/portfolio/dailyconcepts-ecommerce-pos) admin",
+      },
       { label: "You own", value: "Source code, after completion and payment" },
       { label: "India modules", value: "GST finance, inventory, MRP, multi-branch — as scoped" },
       { label: "Office", value: NAP_LINE },

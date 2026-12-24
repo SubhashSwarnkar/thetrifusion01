@@ -11,7 +11,7 @@ import {
   isLeadPopupBlocked,
   writeLeadPopupStatus,
 } from "lib/leadPopupGate";
-import { sendSiteEmail } from "lib/sendSiteEmail";
+import { sendSiteEmailWithFallback } from "lib/sendSiteEmail";
 import { getAttribution } from "utils/attribution";
 import { AnalyticsEvents, trackEvent } from "utils/analytics";
 
@@ -269,16 +269,10 @@ export default function LeadPopup() {
         ...attribution,
       };
 
-      await sendSiteEmail(buildLeadTemplateParams(leadPayload));
-
-      await fetch("/api/leads", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          ...leadPayload,
-          clientSent: true,
-        }),
-      }).catch(() => {});
+      await sendSiteEmailWithFallback(
+        buildLeadTemplateParams(leadPayload),
+        leadPayload
+      );
 
       trackEvent(AnalyticsEvents.GENERATE_LEAD, {
         method: "popup_lead",
@@ -293,7 +287,9 @@ export default function LeadPopup() {
       phaseRef.current = "success";
       setPhase("success");
     } catch (sendError) {
-      setError(sendError?.message || "Could not send right now. Please try again.");
+      setError(
+        sendError?.message || "Failed to send. Try WhatsApp instead."
+      );
     } finally {
       setSubmitting(false);
     }

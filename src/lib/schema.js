@@ -32,6 +32,58 @@ const ORGANIZATION_SAME_AS = [
   siteConfig.linkedin,
   "https://www.goodfirms.co/company/thetrifusion",
   "https://clutch.co/profile/trifusion-infotech",
+  "https://www.f6s.com/trifusion-infotech-pvt-ltd",
+  "https://www.agencyspotter.com/trifusion-infotech-pvt-ltd",
+  "https://www.hotfrog.in/company/AaIHUnh2cRC_dV2iKDiZYg/trifusion-infotech-pvt-ltd/jaipur/software",
+  "https://github.com/TheTriFusion",
+];
+
+/** Shared knowsAbout topics for Organization + LocalBusiness. */
+const LOCAL_BUSINESS_KNOWS_ABOUT = [
+  "Software Development",
+  "Website Development",
+  "Ecommerce Website Development",
+  "Ecommerce Development",
+  "Mobile App Development",
+  "Android App Development",
+  "iOS App Development",
+  "White-label Software Development",
+  "UI/UX Design",
+  "Digital Marketing",
+  "RPA",
+  "Branding",
+  "MLM CRM Development",
+  "Fintech App Development",
+  "BBPS Software",
+  "AEPS Software",
+  "DMT Software",
+  "XDMT Software",
+  "EV Charging Management Software (CMS & App)",
+  "CRM and ERP Development",
+  "MLM Software",
+  "Hire Dedicated Developers",
+  "Branding Agency",
+  "Legacy Software Modernization",
+  "Large Language Models",
+  "Retrieval Augmented Generation",
+  "WhatsApp Business API",
+];
+
+const EXTRA_KNOWS_ABOUT = [
+  "OCPP",
+  "OCPI",
+  "EV Charging App Development",
+  "ERP Software Development",
+  "CRM Software Development",
+  "AI Chatbot Development",
+  "AI Agent Development",
+  "DevOps",
+  "Cloud Migration",
+];
+
+const ORGANIZATION_KNOWS_ABOUT = [
+  ...LOCAL_BUSINESS_KNOWS_ABOUT,
+  ...EXTRA_KNOWS_ABOUT,
 ];
 
 /**
@@ -134,9 +186,11 @@ function organizationNode() {
       value: 10,
     },
     areaServed: AREA_SERVED,
+    knowsAbout: ORGANIZATION_KNOWS_ABOUT,
     contactPoint: contactPoints(),
-    // sameAs: Instagram, LinkedIn, GoodFirms, Clutch (profile URL only).
-    // TODO OWNER: GBP, YouTube, X URLs.
+    // sameAs: Instagram, LinkedIn, GoodFirms, Clutch, F6S, Agency Spotter,
+    // Hotfrog India, GitHub (profile URLs only — no ratings markup).
+    // TODO OWNER: GBP, YouTube, X URLs. Crunchbase only when re-confirmed live.
     sameAs: ORGANIZATION_SAME_AS,
   };
 }
@@ -204,35 +258,7 @@ function localBusinessNode() {
     paymentAccepted: "UPI, Bank Transfer, Cards",
     areaServed: LOCAL_AREA_SERVED,
     knowsLanguage: ["en-IN", "hi"],
-    knowsAbout: [
-      "Software Development",
-      "Website Development",
-      "Ecommerce Website Development",
-      "Ecommerce Development",
-      "Mobile App Development",
-      "Android App Development",
-      "iOS App Development",
-      "White-label Software Development",
-      "UI/UX Design",
-      "Digital Marketing",
-      "RPA",
-      "Branding",
-      "MLM CRM Development",
-      "Fintech App Development",
-      "BBPS Software",
-      "AEPS Software",
-      "DMT Software",
-      "XDMT Software",
-      "EV Charging Management Software (CMS & App)",
-      "CRM and ERP Development",
-      "MLM Software",
-      "Hire Dedicated Developers",
-      "Branding Agency",
-      "Legacy Software Modernization",
-      "Large Language Models",
-      "Retrieval Augmented Generation",
-      "WhatsApp Business API",
-    ],
+    knowsAbout: [...LOCAL_BUSINESS_KNOWS_ABOUT, ...EXTRA_KNOWS_ABOUT],
     contactPoint: contactPoints(),
     sameAs: ORGANIZATION_SAME_AS,
   };

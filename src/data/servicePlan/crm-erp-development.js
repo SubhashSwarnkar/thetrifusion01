@@ -165,6 +165,16 @@ export default {
       "TheTriFusion builds custom CRM software for Indian SMEs: leads, pipelines, follow-ups, quotations, WhatsApp notes and website or IndiaMART lead capture, with a mobile app for field sales when needed. A single CRM module MVP starts at ₹3,00,000 and often takes 6–12 weeks. You own the source code after completion and payment.",
     facts: [
       { label: "Starting price", value: "From ₹3,00,000 (single CRM module MVP)" },
+      {
+        label: "Cost & timeline",
+        value:
+          "From ₹3,00,000; a single CRM module MVP often takes 6–12 weeks.",
+      },
+      {
+        label: "Live client work",
+        value:
+          "[Arkis One (Arkis CRM)](/portfolio/arkis-one-crm), arkisone.com",
+      },
       { label: "You own", value: "Source code, after completion and payment" },
       { label: "India extras", value: "WhatsApp notes, website/IndiaMART leads, quotation PDFs — as scoped" },
       { label: "Office", value: NAP_LINE },

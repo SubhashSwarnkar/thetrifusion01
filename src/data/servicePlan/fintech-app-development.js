@@ -104,6 +104,11 @@ export default {
       "TheTriFusion builds white-label BBPS, AEPS, DMT, recharge and UPI software for fintech operators in India: a retailer app, distributor panel and admin. You bring the bank, BBPOU or API partner, and we build and integrate the software. Plans start at ₹99,999, and go-live typically takes 8–12 weeks after your API sandbox access is ready.",
     facts: [
       { label: "Starting price", value: "From ₹99,999 (published Basic plan)" },
+      {
+        label: "Cost & timeline",
+        value:
+          "From ₹99,999; go-live typically 8–12 weeks after API sandbox access is ready.",
+      },
       { label: "You bring", value: "Bank / BBPOU / API partner" },
       { label: "We build", value: "Retailer app, distributor panel, admin" },
       { label: "Office", value: NAP_LINE },

@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { toast } from "react-toastify";
 import { trackEvent, AnalyticsEvents } from "utils/analytics";
 import { getAttribution } from "utils/attribution";
-import { sendSiteEmail } from "lib/sendSiteEmail";
+import { sendSiteEmailWithFallback } from "lib/sendSiteEmail";
 import { buildLeadTemplateParams } from "lib/leadMessage";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -90,16 +90,10 @@ export default function ServiceInquiryForm({
         ...attribution,
       };
 
-      await sendSiteEmail(buildLeadTemplateParams(leadPayload));
-
-      await fetch("/api/leads", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          ...leadPayload,
-          clientSent: true,
-        }),
-      }).catch(() => {});
+      await sendSiteEmailWithFallback(
+        buildLeadTemplateParams(leadPayload),
+        leadPayload
+      );
 
       trackEvent(AnalyticsEvents.GENERATE_LEAD, {
         method: leadSource,

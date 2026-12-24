@@ -80,6 +80,11 @@ export default {
       { label: "Delivery", value: "White-label · you own the code" },
       { label: "Live example", value: "PlugOne — plugone.in" },
       { label: "Starting price", value: "From ₹4,50,000 ex-GST" },
+      {
+        label: "Cost & timeline",
+        value:
+          "From ₹4,50,000 ex-GST; a focused first CMS + driver app is often 10–14 weeks once charger access and payment credentials are ready.",
+      },
       { label: "Office", value: NAP_LINE },
     ],
   },

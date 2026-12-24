@@ -94,6 +94,11 @@ export default {
     facts: [
       { label: "Starting price", value: "From ₹2,00,000 (published Basic plan)" },
       { label: "Usual first step", value: "A 2–4 week pilot with a written success metric" },
+      {
+        label: "Cost & timeline",
+        value:
+          "From ₹2,00,000; usual first step is a 2–4 week pilot with a written success metric.",
+      },
       { label: "Privacy", value: "DPDP Act 2023 handling in the contract" },
       { label: "Office", value: NAP_LINE },
     ],

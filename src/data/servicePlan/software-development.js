@@ -105,6 +105,16 @@ export default {
     facts: [
       { label: "Starting price", value: "From ₹1,00,000 (published Basic plan)" },
       { label: "Typical timeline", value: "6–12 weeks for a focused MVP module" },
+      {
+        label: "Cost & timeline",
+        value:
+          "From ₹1,00,000; a focused module usually takes 6–12 weeks.",
+      },
+      {
+        label: "Live client work",
+        value:
+          "[PlugOne](/portfolio/plugone-ev-charging-platform), [Connect Dairy](/portfolio/connect-dairy-supply-chain), [DailyConcepts](/portfolio/dailyconcepts-ecommerce-pos)",
+      },
       { label: "You own", value: "Source code, after completion and payment" },
       { label: "Office", value: NAP_LINE },
     ],

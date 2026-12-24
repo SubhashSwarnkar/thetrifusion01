@@ -29,11 +29,6 @@ function todayIso() {
   return new Date().toISOString().slice(0, 10);
 }
 
-function newestBlogDate(posts) {
-  if (!posts.length) return todayIso();
-  return posts[0].updatedAt || posts[0].date || todayIso();
-}
-
 function blogLines(posts) {
   return posts.map(
     (post) =>
@@ -88,13 +83,84 @@ function serviceTitle(slug) {
   return svc?.title || slug;
 }
 
+function formatInr(amount) {
+  return new Intl.NumberFormat("en-IN", {
+    style: "currency",
+    currency: "INR",
+    maximumFractionDigits: 0,
+  }).format(amount);
+}
+
+function pricingForSlug(slug) {
+  const svc = services.find((s) => s.slug === slug);
+  return svc?.pricing || null;
+}
+
+/** Published /pricing table rows — amounts from servicesData so they cannot drift. */
+function publishedPricingTableMarkdown() {
+  const rows = [
+    ["Custom software development", "software-development", "/services/software-development"],
+    ["Website development", "website-development", "/services/website-development"],
+    ["Mobile app development", "mobile-app-development", "/services/mobile-app-development"],
+    ["AI development", "ai-development", "/services/ai-development"],
+    ["DevOps & cloud", "devops", "/services/devops"],
+    ["MLM CRM development", "mlm-crm-development", "/services/mlm-crm-development"],
+    ["Fintech (BBPS / AEPS / DMT)", "fintech-app-development", "/services/fintech-app-development"],
+    ["EV charging CMS & app", "ev-charging-app-development", "/services/ev-charging-app-development"],
+    ["iOS app development", "ios-app-development", "/services/ios-app-development"],
+    ["Android app development", "android-app-development", "/services/android-app-development"],
+    ["CRM development", "crm-erp-development", "/services/crm-erp-development"],
+    ["ERP software development", "erp-software-development", "/services/erp-software-development"],
+  ];
+
+  const lines = [
+    "| Service | Basic | Standard | Premium | Page |",
+    "|---|---|---|---|---|",
+  ];
+
+  for (const [label, slug, path] of rows) {
+    const pricing = pricingForSlug(slug);
+    if (!pricing) continue;
+    lines.push(
+      `| ${label} | ${formatInr(pricing.basic)} | ${formatInr(pricing.standard)} | ${formatInr(pricing.premium)} | ${path} |`
+    );
+  }
+
+  lines.push(
+    `| Ecommerce website | packages from ₹25,000 | | | /solutions/ecommerce-website-development |`
+  );
+
+  return lines.join("\n");
+}
+
+function verifiedProfilesMarkdown() {
+  return `## Verified profiles
+
+- LinkedIn: https://linkedin.com/company/the-trifusion
+- Instagram: https://instagram.com/thetrifusion
+- Clutch: https://clutch.co/profile/trifusion-infotech
+- GoodFirms: https://www.goodfirms.co/company/thetrifusion
+- F6S: https://www.f6s.com/trifusion-infotech-pvt-ltd
+- Agency Spotter: https://www.agencyspotter.com/trifusion-infotech-pvt-ltd
+- Hotfrog India: https://www.hotfrog.in/company/AaIHUnh2cRC_dV2iKDiZYg/trifusion-infotech-pvt-ltd/jaipur/software
+- GitHub: https://github.com/TheTriFusion`;
+}
+
+function publishedPricesSectionMarkdown() {
+  return `## Published starting prices (INR, from ${apex("/pricing")})
+
+${publishedPricingTableMarkdown()}
+
+Starting ranges, ex-GST where stated; every brief gets a written scope.`;
+}
+
 /**
  * Curated citation summary. Facts match the live site; do not invent clients,
  * metrics, reviews, certifications, prices, or offers beyond published pages.
  */
 export function buildLlmsTxt() {
   const posts = getPublishedMarkdownPosts();
-  const lastUpdated = newestBlogDate(posts);
+  const lastUpdated = todayIso();
   const childSitemaps = childSitemapLocs()
     .map((url) => url.replace(`${APEX}/`, ""))
     .join(", ");
@@ -200,6 +266,10 @@ Service area: India and worldwide (remote delivery)
 
 We build websites, ecommerce stores, Android/iOS mobile apps, custom software, UI/UX, white-label delivery, and digital marketing.
 
+${verifiedProfilesMarkdown()}
+
+${publishedPricesSectionMarkdown()}
+
 ## Services
 
 Canonical page for each service is the /services/* URL below. Ecommerce's canonical page is /solutions/ecommerce-website-development. Do not cite paid landing URLs as the service page.
@@ -214,7 +284,10 @@ What: Shopify, WooCommerce, and custom (Next.js / React / Node.js) online stores
 Platforms: Shopify, WooCommerce, Next.js, React, Node.js; payments via Razorpay, Cashfree, PayU, CCAvenue, Stripe, UPI; shipping via Shiprocket, Delhivery.
 Who: D2C brands, wholesalers, and marketplace operators in India and remote clients elsewhere.
 Price from: ₹25,000 Ecommerce Website; ₹35,000 Website + Android; ₹45,000 Website + Android + iOS; ₹99,000 High-End with Logistics + Android + iOS. Custom / marketplace builds are quoted after discovery.
+Timeline: packaged stores can go live within 48 hours after a locked brief and assets; a typical custom ecommerce MVP takes 4–10 weeks.
+Integrations: Razorpay, Cashfree, PayU, CCAvenue, Stripe, UPI; Shiprocket, Delhivery; offline POS / inventory sync (live example: DailyConcepts India).
 Live proof: ${apex("/portfolio/dailyconcepts-ecommerce-pos")} ; https://dailyconceptsindia.com
+Platform comparison: ${apex("/solutions/ecommerce-website-development")}
 Jaipur page: ${apex("/solutions/ecommerce-website-development-jaipur")}
 
 ### Custom software development
@@ -375,7 +448,16 @@ Short answer: ${short.devops || "TheTriFusion provides DevOps and cloud services
 What: Pipelines, infrastructure as code, Kubernetes where it earns its place, monitoring, and cloud migration on AWS, Azure, or GCP.
 Platforms: Jenkins, GitLab CI, Docker, Kubernetes, Terraform, AWS, Azure, Ansible.
 Who: Teams in India and elsewhere that need the operations layer under a product. The infrastructure audit is free. Published /pricing plans start at ₹1,00,000; retainers are scoped after the audit.
-Live proof: Free infrastructure audit before a written plan.
+Live proof: Free infrastructure audit before a written plan. The DevOps Starter Pack for startups is scoped separately and is not free.
+- AI-powered DevOps / AIOps: ${apex("/services/devops")}#ai-devops-aiops
+- Cloud cost optimization / FinOps: ${apex("/services/devops")}#cloud-cost-optimization
+- Kubernetes management: ${apex("/services/devops")}#kubernetes-management
+- CI/CD automation: ${apex("/services/devops")}#ci-cd-automation
+- DevSecOps readiness (not certification): ${apex("/services/devops")}#devsecops
+- Infrastructure as Code: ${apex("/services/devops")}#infrastructure-as-code
+- Cloud migration (AWS, Azure, or GCP): ${apex("/services/devops")}#cloud-migration
+- Managed DevOps: ${apex("/services/devops")}#managed-devops
+- DevOps Starter Pack for startups: ${apex("/services/devops")}#devops-starter-pack
 ${devopsGuides.length ? devopsGuides.join("\n") + "\n" : ""}
 ### On-demand / hire dedicated developers
 URL: ${apex("/services/on-demand")}
@@ -437,6 +519,22 @@ Price from: ₹4,50,000 / ₹9,00,000 / ₹18,00,000 ex-GST after discovery (sta
 Live proof: PlugOne (https://plugone.in) — OCPP + OCPI; ${apex("/portfolio/plugone-ev-charging-platform")}
 Contact: ${apex("/contact")} · WhatsApp +91 63781 33780
 Protocol docs: OCPP https://openchargealliance.org/protocols/open-charge-point-protocol/ · OCPI https://evroaming.org/
+- Platform modules: ${apex("/services/ev-charging-app-development")}#modules
+- CMS / CSMS: ${apex("/services/ev-charging-app-development")}#cms-csms
+- Driver app: ${apex("/services/ev-charging-app-development")}#driver-app
+- Billing & settlement: ${apex("/services/ev-charging-app-development")}#billing-settlement
+- Roaming (OCPI): ${apex("/services/ev-charging-app-development")}#roaming
+- Load management: ${apex("/services/ev-charging-app-development")}#load-management
+- O&M & complaints: ${apex("/services/ev-charging-app-development")}#om-complaints
+- Fleet & depot: ${apex("/services/ev-charging-app-development")}#fleet-depot
+- APIs & integrations: ${apex("/services/ev-charging-app-development")}#apis-integrations
+- Who it's for: ${apex("/services/ev-charging-app-development")}#who-its-for
+- OCPP vs OCPI: ${apex("/services/ev-charging-app-development")}#ocpp-vs-ocpi
+- Protocols: ${apex("/services/ev-charging-app-development")}#protocols
+- White-label vs SaaS vs custom: ${apex("/services/ev-charging-app-development")}#white-label
+- PlugOne proof: ${apex("/services/ev-charging-app-development")}#plugone-proof
+- PlugOne case study: ${apex("/portfolio/plugone-ev-charging-platform")}
+- India delivery: ${apex("/services/ev-charging-app-development")}#india-context
 ${evGuides.length ? evGuides.join("\n") + "\n" : ""}
 ### CRM development
 URL: ${apex("/services/crm-erp-development")}
@@ -463,57 +561,6 @@ Live proof: You own the code after completion and payment; ops references includ
 
 - All services: ${apex("/services")}
 
-## Ecommerce website development
-
-Primary page: ${apex("/solutions/ecommerce-website-development")}
-Title: Ecommerce Website Development Company in India | From ₹25,000
-Summary: TheTriFusion (Trifusion Infotech Pvt. Ltd., Jaipur, India) is an ecommerce website development company in India building Shopify, WooCommerce and custom (Next.js / React / Node.js) online stores, B2B / wholesale ordering portals and multi-vendor marketplaces for clients across India and worldwide (remote).
-Short answer: TheTriFusion builds Shopify, WooCommerce and custom ecommerce stores for Indian businesses from Jaipur, with Razorpay/UPI and GST invoices. Packaged stores start at ₹25,000.
-- Packaged pricing (published on the canonical page): Ecommerce Website ₹25,000; Website + Android App ₹35,000; Website + Android + iOS App ₹45,000; High-End Ecommerce with Logistics + Android + iOS App ₹99,000; website live within 48 hours after a locked brief and assets.
-- Custom / B2B / ERP-integrated builds: quoted after discovery; a typical custom ecommerce MVP takes 4–10 weeks.
-- Integrations: Razorpay, Cashfree, PayU, CCAvenue, Stripe, UPI; Shiprocket, Delhivery; offline POS / inventory sync (live example: DailyConcepts India).
-- Platform comparison (Shopify vs WooCommerce vs custom): ${apex("/solutions/ecommerce-website-development")}
-- Jaipur page: ${apex("/solutions/ecommerce-website-development-jaipur")}
-- Case study: ${apex("/portfolio/dailyconcepts-ecommerce-pos")}
-- Contact: +91 63781 33780 · contact@thetrifusion.in
-
-## DevOps & Cloud services
-
-Page: ${apex("/services/devops")}
-Jaipur-based delivery for India and worldwide. The initial infrastructure audit and cloud cost audit are free. The DevOps Starter Pack for startups is scoped separately and is not free.
-
-- AI-powered DevOps / AIOps: ${apex("/services/devops")}#ai-devops-aiops
-- Cloud cost optimization / FinOps: ${apex("/services/devops")}#cloud-cost-optimization
-- Kubernetes management: ${apex("/services/devops")}#kubernetes-management
-- CI/CD automation: ${apex("/services/devops")}#ci-cd-automation
-- DevSecOps readiness (not certification): ${apex("/services/devops")}#devsecops
-- Infrastructure as Code: ${apex("/services/devops")}#infrastructure-as-code
-- Cloud migration (AWS, Azure, or GCP): ${apex("/services/devops")}#cloud-migration
-- Managed DevOps: ${apex("/services/devops")}#managed-devops
-- DevOps Starter Pack for startups: ${apex("/services/devops")}#devops-starter-pack
-${devopsGuides.length ? devopsGuides.join("\n") + "\n" : ""}
-## EV Charging Management Software (CMS & App)
-
-Page: ${apex("/services/ev-charging-app-development")}
-White-label EV charging management software for CPOs, fleets and charger owners, built in Jaipur for India and worldwide. Modules: CMS/CSMS, driver app, billing & settlement, OCPI roaming (UEI can be scoped), load management, O&M & complaints, fleet & depot, APIs. The pricing page lists a starting range; this page does not sell a fixed package. Live client: PlugOne (OCPP + OCPI; Ecoplug, Sonic, ChargeMOD, ChargeIndia). No separate IoT service page — charger connectivity is part of this engagement.
-
-- Platform modules: ${apex("/services/ev-charging-app-development")}#modules
-- CMS / CSMS: ${apex("/services/ev-charging-app-development")}#cms-csms
-- Driver app: ${apex("/services/ev-charging-app-development")}#driver-app
-- Billing & settlement: ${apex("/services/ev-charging-app-development")}#billing-settlement
-- Roaming (OCPI): ${apex("/services/ev-charging-app-development")}#roaming
-- Load management: ${apex("/services/ev-charging-app-development")}#load-management
-- O&M & complaints: ${apex("/services/ev-charging-app-development")}#om-complaints
-- Fleet & depot: ${apex("/services/ev-charging-app-development")}#fleet-depot
-- APIs & integrations: ${apex("/services/ev-charging-app-development")}#apis-integrations
-- Who it's for: ${apex("/services/ev-charging-app-development")}#who-its-for
-- OCPP vs OCPI: ${apex("/services/ev-charging-app-development")}#ocpp-vs-ocpi
-- Protocols: ${apex("/services/ev-charging-app-development")}#protocols
-- White-label vs SaaS vs custom: ${apex("/services/ev-charging-app-development")}#white-label
-- PlugOne proof: ${apex("/services/ev-charging-app-development")}#plugone-proof
-- PlugOne case study: ${apex("/portfolio/plugone-ev-charging-platform")}
-- India delivery: ${apex("/services/ev-charging-app-development")}#india-context
-
 ## Blog
 
 Live English posts from content/blog (also listed in sitemap-blog.xml). Cite these; do not cite retired /blog/* URLs that return 410.
@@ -539,7 +586,9 @@ ${blogSection}
 - Connect Dairy: https://connectdairy.in — ${apex("/portfolio/connect-dairy-supply-chain")}
 - DailyConcepts India: https://dailyconceptsindia.com — ${apex("/portfolio/dailyconcepts-ecommerce-pos")}
 - Atharv Narayan Dairy Solutions: https://atharvnarayan.in — ${apex("/portfolio/atharv-narayan-dairy-logistics-website")}
-- Arkis One / Arkis CRM (AI sales CRM for AWS Partner teams): https://arkisone.com — ${apex("/portfolio/arkis-one-crm")}
+- Arkis One / Arkis CRM (AI sales CRM for AWS Partner teams — pipeline, inbox, AI outbound, voice): https://arkisone.com — ${apex("/portfolio/arkis-one-crm")}
+- Shanav Technologies: https://shanav.com (listed on /pricing Our clients)
+- Anax Mobility Solutions: https://anaxmobility.com (listed on /pricing Our clients)
 
 ## Full inventory for AI/search crawlers
 
@@ -593,7 +642,7 @@ function portfolioBlurb(project) {
 export function buildLlmsFullTxt() {
   const posts = getPublishedMarkdownPosts();
   const parts = buildSitemapParts();
-  const lastUpdated = newestBlogDate(posts);
+  const lastUpdated = todayIso();
 
   const corePaths = [
     "/",
@@ -681,6 +730,10 @@ Email: contact@thetrifusion.in
 Site: ${APEX}
 Contact: ${apex("/contact")}
 
+${verifiedProfilesMarkdown()}
+
+${publishedPricesSectionMarkdown()}
+
 ## Core
 
 ${coreLines.join("\n")}
@@ -741,6 +794,8 @@ ${solutionLines.join("\n")}
 
 ${portfolioLines.join("\n")}
 ${liveCredits.join("\n")}
+- Shanav Technologies: https://shanav.com (listed on /pricing Our clients)
+- Anax Mobility Solutions: https://anaxmobility.com (listed on /pricing Our clients)
 
 ## Blog — indexable posts
 

@@ -8,7 +8,7 @@ import { useRouter } from "next/navigation";
 import { Form } from "elements/Form";
 import { trackEvent, AnalyticsEvents } from "utils/analytics";
 import { getAttribution } from "utils/attribution";
-import { sendSiteEmail } from "lib/sendSiteEmail";
+import { sendSiteEmailWithFallback } from "lib/sendSiteEmail";
 import { buildLeadTemplateParams } from "lib/leadMessage";
 
 const SERVICE_OPTIONS = [
@@ -121,16 +121,10 @@ export const DiscussForm = (actions) => {
         ...attribution,
       };
 
-      await sendSiteEmail(buildLeadTemplateParams(leadPayload));
-
-      await fetch("/api/leads", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          ...leadPayload,
-          clientSent: true,
-        }),
-      }).catch(() => {});
+      await sendSiteEmailWithFallback(
+        buildLeadTemplateParams(leadPayload),
+        leadPayload
+      );
 
       trackEvent(AnalyticsEvents.GENERATE_LEAD, {
         method: leadSource,
@@ -143,7 +137,7 @@ export const DiscussForm = (actions) => {
       resetForm();
       router.push(`/thank-you?from=${encodeURIComponent(leadSource)}`);
     } catch (error) {
-      toast.error(error.message || "Failed to send message.");
+      toast.error(error.message || "Failed to send. Try WhatsApp instead.");
     } finally {
       setSubmitting(false);
     }
