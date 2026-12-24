@@ -8,6 +8,7 @@ export const PORTFOLIO_SLUGS = new Set([
   "connect-dairy-supply-chain",
   "atharv-narayan-dairy-logistics-website",
   "dailyconcepts-ecommerce-pos",
+  "arkis-one-crm",
   "meditative-yoga-platform",
   "pet-sitting-services-website",
   "podcast-landing-page",

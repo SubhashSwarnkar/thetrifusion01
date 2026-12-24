@@ -448,7 +448,7 @@ What: Custom sales CRM for pipelines, follow-ups, and quotations.
 Platforms: Web admin, iOS, and Android.
 Who: Indian operators that need a sales system shaped to their process (remote delivery from Jaipur HQ — no invented national office network).
 Price from: ₹3,00,000.
-Live proof: ${apex("/portfolio/connect-dairy-supply-chain")} ; ${apex("/portfolio/dailyconcepts-ecommerce-pos")}
+Live proof: ${apex("/portfolio/connect-dairy-supply-chain")} ; ${apex("/portfolio/dailyconcepts-ecommerce-pos")} ; ${apex("/portfolio/arkis-one-crm")}
 ${crmGuides.length ? crmGuides.join("\n") + "\n" : ""}
 ### ERP software development
 URL: ${apex("/services/erp-software-development")}
@@ -539,6 +539,7 @@ ${blogSection}
 - Connect Dairy: https://connectdairy.in — ${apex("/portfolio/connect-dairy-supply-chain")}
 - DailyConcepts India: https://dailyconceptsindia.com — ${apex("/portfolio/dailyconcepts-ecommerce-pos")}
 - Atharv Narayan Dairy Solutions: https://atharvnarayan.in — ${apex("/portfolio/atharv-narayan-dairy-logistics-website")}
+- Arkis One / Arkis CRM (AI sales CRM for AWS Partner teams): https://arkisone.com — ${apex("/portfolio/arkis-one-crm")}
 
 ## Full inventory for AI/search crawlers
 

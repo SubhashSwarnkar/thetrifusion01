@@ -8,7 +8,7 @@ import { LIVE, NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: real CRM screenshots and one client outcome metric.
  */
 export default {
-  contentUpdatedAt: "2026-12-03",
+  contentUpdatedAt: "2026-12-24",
   replaceFaqs: true,
   replaceRelatedLinks: true,
   metaTitle: "Custom CRM Software Development Company in Jaipur, India",
@@ -47,11 +47,12 @@ export default {
     "/portfolio/dailyconcepts-ecommerce-pos",
     "/portfolio/connect-dairy-supply-chain",
     "/portfolio/atharv-narayan-dairy-logistics-website",
+    "/portfolio/arkis-one-crm",
   ],
   caseStudy: {
-    title: "Client work: DailyConcepts and Connect Dairy",
+    title: "Client work: DailyConcepts, Connect Dairy and Arkis CRM",
     summary:
-      "DailyConcepts (dailyconceptsindia.com) needed ecommerce plus a POS-style admin. Connect Dairy (connectdairy.in) is live agri-logistics: fleets, roles, and P&L. Different industries, same lesson: admin workflows are the product.",
+      "DailyConcepts (dailyconceptsindia.com) needed ecommerce plus a POS-style admin. Connect Dairy (connectdairy.in) is live agri-logistics: fleets, roles, and P&L. Arkis CRM (arkisone.com) is a live multi-tenant sales CRM for AWS Partner teams. Different industries, same lesson: admin workflows are the product.",
     href: "/portfolio/dailyconcepts-ecommerce-pos",
     hrefLabel: "DailyConcepts case study",
     liveUrl: "https://www.connectdairy.in/",
@@ -74,6 +75,12 @@ export default {
         href: "/portfolio/atharv-narayan-dairy-logistics-website",
         title: "Atharv Narayan Dairy Solutions",
         text: "Live bilingual dairy-services site for Jaipur and Bhilwara.",
+      },
+      {
+        kind: "portfolio",
+        href: "/portfolio/arkis-one-crm",
+        title: "Arkis CRM (Arkis One)",
+        text: "Live multi-tenant sales CRM for AWS Partner teams — pipeline, inbox, AI outbound and voice. Verify at arkisone.com.",
       },
       {
         kind: "guide",
@@ -236,10 +243,10 @@ export default {
     },
     {
       id: "crm-live",
-      heading: "Client work: DailyConcepts and Connect Dairy",
+      heading: "Client work: DailyConcepts, Connect Dairy and Arkis CRM",
       paragraphs: [
         `${LIVE.dairy} is live fleet, role and P&L operations — the primary CRM/ops proof. ${LIVE.daily} is a live storefront plus POS-style admin (useful when the “CRM” is really order-and-counter workflow).`,
-        "Case studies: [Connect Dairy](/portfolio/connect-dairy-supply-chain) and [DailyConcepts](/portfolio/dailyconcepts-ecommerce-pos). Deeper warehouse and finance modules are described on [ERP software development](/services/erp-software-development).",
+        "Case studies: [Connect Dairy](/portfolio/connect-dairy-supply-chain) and [DailyConcepts](/portfolio/dailyconcepts-ecommerce-pos). [Arkis CRM](/portfolio/arkis-one-crm) (arkisone.com) is a live multi-tenant sales CRM for AWS Partner teams with pipeline, omnichannel inbox, AI outbound and voice qualification. Deeper warehouse and finance modules are described on [ERP software development](/services/erp-software-development).",
       ],
     },
     {

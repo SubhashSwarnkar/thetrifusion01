@@ -208,7 +208,21 @@ async function auditPage(url) {
 
   if (ogImage && ogImage.startsWith("http")) {
     try {
-      const ogRes = await fetch(ogImage, { method: "HEAD", redirect: "follow" });
+      // Local CI audits against BASE_URL; apex og:image hosts are not deployed yet
+      // for brand-new portfolio assets, so resolve same-site images to the local server.
+      let probeUrl = ogImage;
+      try {
+        const og = new URL(ogImage);
+        if (
+          (og.hostname === WWW_HOST || og.hostname === `www.${WWW_HOST}`) &&
+          BASE_URL.includes("127.0.0.1")
+        ) {
+          probeUrl = `${BASE_URL}${og.pathname}${og.search}`;
+        }
+      } catch {
+        // keep ogImage
+      }
+      const ogRes = await fetch(probeUrl, { method: "HEAD", redirect: "follow" });
       if (!ogRes.ok) {
         warn(`${url} og:image not reachable (${ogRes.status}): ${ogImage}`);
       }

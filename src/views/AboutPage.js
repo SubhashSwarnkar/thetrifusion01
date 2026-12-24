@@ -195,6 +195,16 @@ export default function AboutPage() {
                 offline sales.
               </p>
               <p>
+                <Link href="/portfolio/arkis-one-crm" className={linkClass}>
+                  Arkis One (Arkis CRM)
+                </Link>{" "}
+                is a live sales CRM built by Trifusion Infotech for AWS Partner
+                teams, combining contacts, a deal pipeline with AI close scores,
+                an omnichannel inbox for email, WhatsApp and calls, AI outbound
+                campaigns and voice qualification, and white-label reseller
+                support. It is live at arkisone.com.
+              </p>
+              <p>
                 More projects, with screenshots and details, are on the
                 portfolio page.
               </p>

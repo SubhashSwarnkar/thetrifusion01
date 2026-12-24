@@ -277,6 +277,52 @@ export const Portfolios = [
     },
   },
   {
+    id: "arkis-one-crm",
+    title: "Arkis One (Arkis CRM)",
+    imageUrl: liveShot("arkis-one-crm"),
+    type: "Website", // MUST be "Website" or "Mobile Apps": /portfolio tabs only render those two types
+    featured: true,
+    contentUpdatedAt: "2026-12-24",
+    cardDescription:
+      "AI-native sales CRM for AWS Partner teams — pipeline, inbox, AI outbound and voice",
+    relatedServiceSlug: "crm-erp-development",
+    seoTitle: "Arkis One (Arkis CRM) | AI Sales CRM | TheTriFusion",
+    seoDescription:
+      "Arkis CRM case study: multi-tenant, white-label sales CRM for AWS Partner teams with pipeline, inbox, AI outbound and voice. Live at arkisone.com.",
+    description:
+      "Arkis CRM (arkisone.com) is a live sales CRM built by Trifusion Infotech — described on its site as “the sales operating system for AWS Partner teams — CRM, outbound, and voice in one place.” It combines contacts and companies, a drag-and-drop deal pipeline with AI close scores, an omnichannel inbox for email, WhatsApp and call notes, AI outbound campaigns, analytics, and white-label reseller support.",
+    responsibility: [
+      "SaaS Product Development",
+      "CRM Development",
+      "UI/UX Design",
+      "AI Outbound & Voice Workflows",
+      "Multi-tenant & White-label Architecture",
+    ],
+    credit: "https://arkisone.com/",
+    imageAlt:
+      "Arkis CRM homepage on arkisone.com — sales operating system for AWS Partner teams built by Trifusion Infotech",
+    tags: [
+      "Arkis One",
+      "Arkis CRM",
+      "AI sales CRM",
+      "CRM for AWS Partners",
+      "AI outbound",
+      "white-label CRM",
+      "multi-tenant SaaS",
+    ],
+    caseStudy: {
+      heading: "Case study: Arkis CRM, the sales operating system for AWS Partner teams",
+      problem:
+        "The Arkis About page describes the problem directly: partner sellers live in too many tools — a CRM here, a sequencer there, a dialer somewhere else — and the story of the deal gets lost between them. The brief was a modern outbound CRM that keeps sourcing, campaigns, inbox, voice and pipeline on one record, feels calm rather than cluttered, and can be sold by resellers under their own brand.",
+      whatWeBuilt:
+        "Trifusion Infotech built Arkis CRM, live at arkisone.com, and the About page states that Arkis is built by Trifusion Infotech. The public product pages show the modules: contacts and companies with firmographics, enrichment cards and lifecycle status; a drag-and-drop deal pipeline with AI close scores and activity history tied to contacts and companies; an omnichannel inbox that keeps email, WhatsApp and call notes on one shared timeline, with AI draft replies you can edit before sending and intent tags on inbound messages; AI outbound; analytics covering campaign pulse, win rates and pipeline health; and white-label support for reseller domains, branding and sub-tenant billing. The AI outbound loop runs in six steps shown on the site — source verified contacts with firmographics, run multi-touch campaigns, triage replies as hot, warm, out-of-office or not interested, queue hot leads for an AI voice agent that returns transcripts and a live hand-off, nurture warm leads, and move qualified opportunities into the pipeline. The platform is multi-tenant by design, with roles, subscriptions and reseller sub-tenants, and a Super Admin console for platform control.",
+      deliveryNotes:
+        "Arkis is delivered as a self-serve SaaS product: visitors can create a workspace from the public site, and plans are billed in INR with online payments collected by Razorpay. The published plans are Starter, Pro, Enterprise (custom, with a self-hosted option and SSO / advanced security) and White-Label (custom domain and branding, revenue share billing, PWA rebrand), with a 14-day trial. The public site runs on Next.js behind nginx. On this website, Arkis is the named live reference for sales-CRM and SaaS product work alongside Connect Dairy and DailyConcepts on the custom CRM development page. No customer counts, revenue, conversion or usage figures are published on arkisone.com, and none are stated here.",
+      forBuyers:
+        "If you are comparing CRM development partners for a sales pipeline, lead inbox or outbound product, open arkisone.com and look at the product, AI outbound, pricing and white-label pages yourself. Arkis shows that TheTriFusion (Trifusion Infotech, Jaipur) can design and ship a multi-tenant SaaS CRM with subscriptions, an omnichannel inbox, AI outbound and voice qualification, and reseller white-label support. Bring your sales stages, the channels your team uses (email, WhatsApp, calls), and whether you need separate workspaces for different teams or resellers. Published custom CRM plans start from ₹3,00,000 on our pricing page; we will scope honestly after discovery and will not quote outcome metrics for Arkis that have not been published.",
+    },
+  },
+  {
     id: "meditative-yoga-platform",
     title: "Meditative",
     imageUrl: liveShot("meditative-yoga-platform"),
