@@ -20,6 +20,13 @@ export function SiteHead() {
         type="font/woff2"
         crossOrigin="anonymous"
       />
+      <link
+        rel="preload"
+        href="/fonts/poppins-700.woff2"
+        as="font"
+        type="font/woff2"
+        crossOrigin="anonymous"
+      />
       <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
       <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
       <link rel="dns-prefetch" href="https://connect.facebook.net" />

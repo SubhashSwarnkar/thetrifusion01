@@ -814,7 +814,7 @@ html.tf-wa-keyboard .tf-wa-send {
 /* Metric-adjusted Arial so the first paint matches Poppins before the real files load. */
 @font-face {
   font-family: PoppinsFallback;
-  src: local("Arial");
+  src: local("Arial"), local("Helvetica Neue"), local("Arimo"), local("Roboto");
   ascent-override: 93.62%;
   descent-override: 31.21%;
   line-gap-override: 8.92%;
