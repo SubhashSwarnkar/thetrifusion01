@@ -67,6 +67,47 @@ const TECH_POINTS = [
   },
 ];
 
+function InlineText({ text }) {
+  if (!text) return null;
+  const re = /\[([^\]]+)\]\(([^)]+)\)/g;
+  const nodes = [];
+  let last = 0;
+  let match;
+  let key = 0;
+  while ((match = re.exec(text))) {
+    if (match.index > last) nodes.push(text.slice(last, match.index));
+    const rawHref = match[2];
+    const external = /^https?:\/\//i.test(rawHref);
+    const href = external ? rawHref : canonicalInternalHref(rawHref);
+    if (external) {
+      nodes.push(
+        <a
+          key={key++}
+          href={href}
+          className="font-semibold text-theme-purple hover:underline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {match[1]}
+        </a>
+      );
+    } else {
+      nodes.push(
+        <Link
+          key={key++}
+          href={href}
+          className="font-semibold text-theme-purple hover:underline"
+        >
+          {match[1]}
+        </Link>
+      );
+    }
+    last = match.index + match[0].length;
+  }
+  if (last < text.length) nodes.push(text.slice(last));
+  return nodes;
+}
+
 function SectionHead({ kicker, title, intro }) {
   return (
     <div className="mb-8 max-w-3xl">
@@ -80,7 +121,9 @@ function SectionHead({ kicker, title, intro }) {
       </h2>
       <div className="mt-3 h-1.5 w-16 rounded-full bg-gradient-to-r from-theme-purple via-theme-cyan to-theme-pink" />
       {intro ? (
-        <p className="mt-5 text-gray-600 font-light leading-relaxed">{intro}</p>
+        <p className="mt-5 text-gray-600 font-light leading-relaxed">
+          <InlineText text={intro} />
+        </p>
       ) : null}
     </div>
   );
@@ -279,7 +322,7 @@ export default function PlugOneCaseStudyLayout({ project }) {
         <SectionHead
           kicker="Architecture"
           title="How PlugOne connects chargers, CMS, apps and roaming"
-          intro="Same flow as our EV charging management software page: hardware on OCPP, product surfaces on the CMS, roaming on OCPI."
+          intro="Same flow as our [OCPP EV charging software](/services/ev-charging-app-development) page: hardware on OCPP, product surfaces on the CMS, roaming on OCPI. Driver surfaces also reuse patterns from [mobile app development for iOS and Android](/services/mobile-app-development)."
         />
         <EvArchitectureDiagram
           markerId="plugoneEvArrow"

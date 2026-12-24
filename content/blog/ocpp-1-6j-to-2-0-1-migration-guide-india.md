@@ -40,7 +40,7 @@ sources:
 
 **Short answer:** OCPP 2.0.1 is not a patch on 1.6J. The two are incompatible. 2.0.1 adds a device model, standard security profiles, a single TransactionEvent message, richer smart charging, ISO 15118 hooks and display and cost messages. Many chargers sold in India still list 1.6J, so TheTriFusion recommends a CMS that runs both versions side by side.
 
-For Indian CPOs the real question is how one CMS handles new chargers on 2.0.1 firmware and older ones staying on 1.6J for years. This guide is for teams that build or buy [EV charging management software (CMS & app)](https://thetrifusion.in/services/ev-charging-app-development): what changes in the protocol, what it means for your database, billing and operations, and how to migrate without breaking live sessions.
+For Indian CPOs the real question is how one CMS handles new chargers on 2.0.1 firmware and older ones staying on 1.6J for years. This guide is for teams that build or buy [EV charging management software (CMS & app)](https://thetrifusion.in/services/ev-charging-app-development): what changes in the protocol, what it means for your database, billing and operations, and how to migrate without breaking live sessions. A dual-stack CMS is the core of [OCPP EV charging software](https://thetrifusion.in/services/ev-charging-app-development) when fleets mix firmware generations.
 
 For what happens inside the charger (control pilot, contactor, metering), see our [EVSE controller basics guide](https://thetrifusion.in/blog/evse-controller-control-pilot-ocpp-guide-india). This post starts at the backend.
 

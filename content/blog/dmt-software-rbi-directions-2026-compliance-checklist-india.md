@@ -141,7 +141,7 @@ Test negative cases in UAT—expired AFA OTP, duplicate reference ID, ₹5,001 o
 
 ## DMT Software Cost in India: What You Actually Pay For
 
-When comparing DMT portal quotes, avoid comparing a locked SaaS login against an owned codebase. Our [AEPS and BBPS portal ownership guide](https://thetrifusion.in/blog/aeps-bbps-portal-ready-made-vs-white-label-vs-custom) breaks down ready-made vs. white-label vs. custom economics—and the same ownership rules apply to DMT.
+When comparing DMT portal quotes, avoid comparing a locked SaaS login against an owned codebase. Our [AEPS and BBPS portal ownership guide](https://thetrifusion.in/blog/aeps-bbps-portal-ready-made-vs-white-label-vs-custom) breaks down ready-made vs. white-label vs. custom economics—and the same ownership rules apply to DMT. Networks that also run cash-withdrawal counters usually pair remittance with [AEPS software development](https://thetrifusion.in/services/fintech-app-development/aeps-software) so device, wallet and KYC rules stay separate.
 
 On TheTriFusion's published [fintech app development](https://thetrifusion.in/services/fintech-app-development) and [pricing](https://thetrifusion.in/pricing) pages, starting software build tiers are (published niche ranges are INR, ex-GST, after discovery):
 

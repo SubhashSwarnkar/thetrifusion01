@@ -185,7 +185,7 @@ Custom software is not always the right answer, and a good vendor should tell yo
 - **Stay on spreadsheets or no-code** if a small team tracks a simple list and nobody is losing money from errors.
 - **Build custom** when commissions, inventory rules, approvals or integrations keep fighting a boxed product every week, or when per-seat fees grow faster than your margin.
 
-If your need is mainly sales pipelines and follow-ups, start with our [custom CRM development](https://thetrifusion.in/services/crm-erp-development) page (published from ₹3,00,000 for a single CRM module). If you need GST finance, inventory, MRP and multiple branches together, see [ERP software development](https://thetrifusion.in/services/erp-software-development), where a multi-module ERP start (Standard) is published from ₹6,00,000.
+If your need is mainly sales pipelines and follow-ups, start with our [custom CRM development](https://thetrifusion.in/services/crm-erp-development) page (published from ₹3,00,000 for a single CRM module). If you need GST finance, inventory, MRP and multiple branches together, see [ERP software development](https://thetrifusion.in/services/erp-software-development), where a multi-module ERP start (Standard) is published from ₹6,00,000. If you already pay for Salesforce seats and only need custom objects, Flows or integrations, [Salesforce customisation and development](https://thetrifusion.in/services/salesforce) is usually a smaller scope than replacing the org.
 
 ## How to reduce the cost without cutting quality
 
@@ -198,7 +198,7 @@ If your need is mainly sales pipelines and follow-ups, start with our [custom CR
 
 ## How to compare two quotes fairly
 
-When one quote says ₹1.2 lakh and another says ₹4 lakh for "the same" software, check these before deciding:
+When one quote says ₹1.2 lakh and another says ₹4 lakh for "the same" software, check these before deciding. A named design phase is easier to compare when a [UI/UX design company in Jaipur](https://thetrifusion.in/services/ui-ux-design) has already listed the screens, flows and handoff files.
 
 - **Module list:** are both quoting the same modules, or did one leave out reports, migration or the admin panel?
 - **Integrations:** are payment, WhatsApp and Tally named explicitly, or hidden under "API integration as required"?
@@ -209,7 +209,7 @@ When one quote says ₹1.2 lakh and another says ₹4 lakh for "the same" softwa
 - **Change requests:** how are new features priced after sign-off?
 - **Taxes and third-party fees:** is GST extra? Are gateway, WhatsApp, app store and cloud costs listed separately?
 
-A cheaper quote that excludes migration and support can cost more by the end of year one.
+A cheaper quote that excludes migration and support can cost more by the end of year one. A new product may also need [branding and logo design in Jaipur](https://thetrifusion.in/services/branding) before interface work starts, so the screens follow one visual system.
 
 ## What this looks like in Jaipur and Rajasthan
 

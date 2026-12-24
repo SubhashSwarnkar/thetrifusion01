@@ -36,6 +36,14 @@ const EXACT_REDIRECTS = {
   "/ecommerce-development": "/solutions/ecommerce-website-development",
   "/portfolio/atharv-narayan-wellness-website":
     "/portfolio/atharv-narayan-dairy-logistics-website",
+  // Unused 404 variants → money pages (one-hop 308).
+  "/services/ev-charging-software-development":
+    "/services/ev-charging-app-development",
+  "/services/ev-charging-app": "/services/ev-charging-app-development",
+  "/services/aeps-software": "/services/fintech-app-development/aeps-software",
+  "/services/dmt-software": "/services/fintech-app-development/dmt-software",
+  "/services/recharge-software":
+    "/services/fintech-app-development/recharge-software",
 };
 
 for (const item of SOLUTION_SERVICE_REDIRECTS) {

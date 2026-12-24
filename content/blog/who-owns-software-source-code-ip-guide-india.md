@@ -103,7 +103,7 @@ Ownership is not the only model, and it is not always the right one. There are t
 | **Exclusive licence** | Vendor keeps ownership, but only you can use it, on agreed terms | Cases where the vendor reuses a core engine but customises it for you | Licence term, termination triggers and what happens if the vendor shuts down |
 | **Non-exclusive licence / SaaS** | A right to use, often subscription-based | Standard needs such as accounting or email that off-the-shelf tools already handle | You own your data, not the software; check data export |
 
-A Rajasthan distributor needing a standard CRM may be well served by SaaS; a founder building a fintech or EV charging platform that investors will value needs full assignment of the custom layer. The real mistake is *not knowing which model you signed*.
+A Rajasthan distributor needing a standard CRM may be well served by SaaS; a founder building a fintech or EV charging platform that investors will value needs full assignment of the custom layer. The real mistake is *not knowing which model you signed*. The same ownership test applies to [Salesforce development in Jaipur](https://thetrifusion.in/services/salesforce): custom Apex, Flows and metadata should be handed over under a written assignment, not left only inside a vendor login.
 
 ## Background IP: the part almost every contract forgets
 
@@ -220,7 +220,7 @@ Use this list at the end of any software project:
 
 ## How we handle this at TheTriFusion
 
-We are a software development company in Jaipur. On our [custom software development page](https://thetrifusion.in/services/software-development), we state that clients get full ownership of the code after completion and payment, with the source code repository handed over in the client's own GitHub or GitLab, environments on the client's cloud account, and admin, database and API documentation. Our [published software pricing](https://thetrifusion.in/pricing) lists what each plan includes.
+We are a software development company in Jaipur. On our [custom software development page](https://thetrifusion.in/services/software-development), we state that clients get full ownership of the code after completion and payment, with the source code repository handed over in the client's own GitHub or GitLab, environments on the client's cloud account, and admin, database and API documentation. Our [published software pricing](https://thetrifusion.in/pricing) lists what each plan includes. The same source-code handover applies if you hire a [mobile app development company in Jaipur](https://thetrifusion.in/services/mobile-app-development): the app repository, signing keys and store accounts should end in your company's name.
 
 You can see the kind of systems we build, including the PlugOne EV charging platform, Connect Dairy's operations software and the DailyConcepts ecommerce and POS admin, in our [portfolio of shipped projects](https://thetrifusion.in/portfolio). Each of these is a product the business runs day to day, which is exactly why ownership and handover need to be clear.
 

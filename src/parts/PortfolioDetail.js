@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 
 import { Fade } from "react-awesome-reveal";
 
@@ -9,9 +10,51 @@ import NotFound from "assets/images/NotFound.png";
 import Button from "elements/Button";
 import { portfolioImageAlt, portfolioKind } from "json/landingPageData";
 import PortfolioKindBadge from "components/PortfolioKindBadge";
+import { canonicalInternalHref } from "lib/internalLinks";
 
 function isLiveProjectUrl(credit) {
   return typeof credit === "string" && /^https?:\/\//i.test(credit);
+}
+
+function InlineText({ text }) {
+  if (!text) return null;
+  const re = /\[([^\]]+)\]\(([^)]+)\)/g;
+  const nodes = [];
+  let last = 0;
+  let match;
+  let key = 0;
+  while ((match = re.exec(text))) {
+    if (match.index > last) nodes.push(text.slice(last, match.index));
+    const rawHref = match[2];
+    const external = /^https?:\/\//i.test(rawHref);
+    const href = external ? rawHref : canonicalInternalHref(rawHref);
+    if (external) {
+      nodes.push(
+        <a
+          key={key++}
+          href={href}
+          className="font-semibold text-theme-purple hover:underline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {match[1]}
+        </a>
+      );
+    } else {
+      nodes.push(
+        <Link
+          key={key++}
+          href={href}
+          className="font-semibold text-theme-purple hover:underline"
+        >
+          {match[1]}
+        </Link>
+      );
+    }
+    last = match.index + match[0].length;
+  }
+  if (last < text.length) nodes.push(text.slice(last));
+  return nodes;
 }
 
 export default function PortfolioDetail({ data }) {
@@ -138,7 +181,7 @@ export default function PortfolioDetail({ data }) {
                           {label}
                         </h3>
                         <p className="font-light text-lg text-gray-600 leading-relaxed">
-                          {item.caseStudy[key]}
+                          <InlineText text={item.caseStudy[key]} />
                         </p>
                       </div>
                     ))
@@ -268,7 +311,7 @@ export default function PortfolioDetail({ data }) {
                   href={`/services/${item.relatedServiceSlug}`}
                   className="px-8 py-3 bg-white text-theme-purple border-2 border-theme-purple/40 rounded-full hover:bg-light-theme-purple transition-colors duration-200 shadow-lg text-center"
                 >
-                  Related service
+                  {item.relatedServiceLabel || "Related service"}
                 </Button>
               )}
             </div>

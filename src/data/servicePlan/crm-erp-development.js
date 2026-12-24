@@ -14,7 +14,10 @@ export default {
   metaTitle: "Custom CRM Software Development Company in Jaipur, India",
   bannerTitle: "Custom CRM Software Development Company in Jaipur, India",
   metaDescription:
-    "Custom CRM for Indian SMEs: leads, pipelines, quotations, WhatsApp notes and IndiaMART lead capture. You own the code. CRM module MVP from ₹3,00,000.",
+    "Custom CRM and ERP development company in Jaipur: CRM pipelines, quotations, WhatsApp notes and IndiaMART lead capture; ERP modules on our ERP page. CRM module MVP from ₹3,00,000.",
+  timelineLabel: "6 – 12 Weeks",
+  timelineNote:
+    "A single CRM module MVP is often 6–12 weeks. Larger CRM programmes are phased.",
   keywords:
     "custom CRM software development company Jaipur, CRM development cost India, sales pipeline software Jaipur, Tally WhatsApp CRM, custom CRM vs Zoho Salesforce",
   description:
@@ -186,7 +189,7 @@ export default {
       heading: "CRM or ERP: which do you need?",
       paragraphs: [
         "CRM here means the sales operating system: lead capture, account and contact masters, pipeline stages your team already uses, activity logging, quotations, and manager dashboards. WhatsApp notes and website form capture sit next to the deal — not in a parallel inbox. Network-marketing trees belong on [MLM software](/services/mlm-crm-development).",
-        "When the same company also needs inventory, GST ledgers, procurement or production, that is ERP work on [custom ERP software development](/services/erp-software-development). We can sequence CRM first and ERP second so sales does not wait for the warehouse go-live. Invoice entry, Tally sync and repetitive CRM updates without a model belong on [RPA services](/services/rpa).",
+        "When the same company also needs inventory, GST ledgers, procurement or production, that is ERP work on [custom ERP software development](/services/erp-software-development). We can sequence CRM first and ERP second so sales does not wait for the warehouse go-live. Invoice entry, Tally sync and repetitive CRM updates without a model belong on [RPA services](/services/rpa). For warehouse and GST depth, see the [ERP software development company in Jaipur](/services/erp-software-development) page.",
       ],
       comparison: {
         heading: "CRM or ERP: which do you need?",
@@ -201,10 +204,10 @@ export default {
             ],
           },
           {
-            label: "Canonical URL",
+            label: "Where to read more",
             cells: [
-              "/services/crm-erp-development",
-              "/services/erp-software-development",
+              "[Custom CRM development](/services/crm-erp-development)",
+              "[ERP software development in Jaipur](/services/erp-software-development)",
             ],
           },
         ],
@@ -332,7 +335,7 @@ export default {
     {
       question: "What live CRM or ops work can you show?",
       answer:
-        "Connect Dairy (connectdairy.in) for fleet, roles and P&L; DailyConcepts (dailyconceptsindia.com) for ecommerce plus POS-style admin. MLM CRM clients stay confidential unless they agree to be named.",
+        "Connect Dairy (connectdairy.in) for fleet, roles and P&L; DailyConcepts (dailyconceptsindia.com) for ecommerce plus POS-style admin; Arkis One (Arkis CRM, arkisone.com), a live multi-tenant sales CRM for AWS Partner teams. MLM CRM clients stay confidential unless they agree to be named.",
     },
   ],
   relatedLinks: [
@@ -348,7 +351,7 @@ export default {
     },
     {
       href: "/services/salesforce",
-      title: "Salesforce customisation",
+      title: "Salesforce development company in Jaipur",
       text: "When you already pay for an org.",
     },
     {

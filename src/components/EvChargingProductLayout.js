@@ -963,6 +963,47 @@ export default function EvChargingProductLayout({
               <InlineText text={costSection.paragraphs[1]} />
             </p>
           ) : null}
+          {costSection.comparison ? (
+            <div className="mt-10 overflow-x-auto rounded-2xl border border-gray-200 max-w-5xl">
+              <table className="min-w-full text-sm text-left">
+                <caption className="sr-only">
+                  {costSection.comparison.heading}
+                </caption>
+                <thead className="bg-gray-50 text-theme-blue">
+                  <tr>
+                    <th scope="col" className="px-4 py-3 font-bold">
+                      {costSection.comparison.rowHeader || "Plan"}
+                    </th>
+                    {costSection.comparison.columns.map((column) => (
+                      <th key={column} scope="col" className="px-4 py-3 font-bold">
+                        {column}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {costSection.comparison.rows.map((row) => (
+                    <tr key={row.label} className="border-t border-gray-100">
+                      <th
+                        scope="row"
+                        className="px-4 py-3 font-semibold text-theme-blue align-top"
+                      >
+                        {row.label}
+                      </th>
+                      {row.cells.map((cell, index) => (
+                        <td
+                          key={`${row.label}-${index}`}
+                          className="px-4 py-3 text-gray-600 font-light align-top"
+                        >
+                          <InlineText text={cell} />
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          ) : null}
         </section>
       ) : null}
 

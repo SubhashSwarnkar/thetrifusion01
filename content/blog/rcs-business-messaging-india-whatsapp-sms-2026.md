@@ -182,7 +182,7 @@ Write the SMS or WhatsApp fallback version at the same time as the RCS version. 
 
 ### Step 6: Connect it to your systems
 
-Send from your order system, booking system or CRM, not a hand-uploaded spreadsheet, and route replies to where your team works. If your tools cannot do that, a [custom CRM with follow-ups and WhatsApp notes](https://thetrifusion.in/services/crm-erp-development) can keep the conversation history in one place.
+Send from your order system, booking system or CRM, not a hand-uploaded spreadsheet, and route replies to where your team works. If your tools cannot do that, a [custom CRM with follow-ups and WhatsApp notes](https://thetrifusion.in/services/crm-erp-development) can keep the conversation history in one place. Teams that also need quotations, stock or GST invoices beside messaging usually scope [custom CRM and ERP development in Jaipur](https://thetrifusion.in/services/crm-erp-development) rather than another channel vendor.
 
 ### Step 7: Run a controlled test
 

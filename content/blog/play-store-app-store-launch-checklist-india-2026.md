@@ -197,7 +197,7 @@ Design these screens with your [UI/UX design](https://thetrifusion.in/services/u
 
 On our [iOS app development](https://thetrifusion.in/services/ios-app-development) and Android projects we handle TestFlight and Play testing tracks, listings, privacy details and Data safety answers (prepared with you), review responses and the first production release, with accounts and keys in your company's name. Client apps PlugOne (EV charging: map and sessions on iOS, Android and web) and Connect Dairy (agri logistics) are live.
 
-Published starting prices: mobile app development from ₹50,000 for a small scope; focused native MVPs from ₹2,50,000 each for iOS and Android, with Standard and Premium plans at ₹5,00,000 and ₹9,00,000 ([pricing](https://thetrifusion.in/pricing)). A focused MVP typically takes 8–12 weeks after discovery, plus store review. Store fees are paid by you, in your name.
+Published starting prices: mobile app development from ₹50,000 for a small scope; focused native MVPs from ₹2,50,000 each for iOS and Android, with Standard and Premium plans at ₹5,00,000 and ₹9,00,000 ([pricing](https://thetrifusion.in/pricing)). A focused MVP typically takes 8–12 weeks after discovery, plus store review. Store fees are paid by you, in your name. If you want the build and the store submission planned together, a [mobile app development company in Jaipur](https://thetrifusion.in/services/mobile-app-development) can put accounts, privacy text and review replies in the same written launch budget.
 
 ## Frequently asked questions
 

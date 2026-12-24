@@ -6,7 +6,7 @@ import { LIVE, NAP_LINE, TEAM } from "./_shared";
  * (which stays CRM-first). Do not copy CRM pipeline / Zoho-vs-custom wording here.
  */
 export default {
-  contentUpdatedAt: "2026-12-23",
+  contentUpdatedAt: "2026-12-24",
   metaTitle: "Custom ERP Software Development Company in Jaipur & India",
   bannerTitle: "Custom ERP Software Development Company in Jaipur & India",
   metaDescription:
@@ -114,7 +114,7 @@ export default {
       id: "erp-industries-rajasthan",
       heading: "Industries we build ERP for in Jaipur and Rajasthan",
       paragraphs: [
-        "We scope modules from the process you run, not from a logo wall. The industries below are the briefs we see most from Jaipur and Rajasthan operators — manufacturing units, trading and export houses, textiles, gems and jewellery, construction, pharma distributors, education groups, and multi-store retail. Each paragraph names the modules that usually go first.",
+        "We scope modules from the process you run, not from a logo wall. The industries below are the briefs we see most from Jaipur and Rajasthan operators — manufacturing units, trading and export houses, textiles, gems and jewellery, construction, pharma distributors, education groups, and multi-store retail. Each paragraph names the modules that usually go first. Manufacturers comparing Tally add-ons with a full build can also read [custom ERP vs Tally + add-ons](/blog/custom-erp-vs-tally-add-ons-manufacturers-india).",
       ],
     },
     {
@@ -342,6 +342,11 @@ export default {
       answer:
         "Salesforce on our site is Sales Cloud customization, not a manufacturing ERP. See Salesforce services when you already pay for an org. Manufacturing and warehouse depth belong here or on a boxed ERP you buy.",
     },
+    {
+      question: "Do you build CRM and ERP together?",
+      answer:
+        "Yes. Sales pipelines and follow-ups are covered on [custom CRM development](/services/crm-erp-development); inventory, GST finance, MRP and multi-branch are covered here. Many clients start with one CRM module from ₹3,00,000 and add multi-module ERP from ₹6,00,000.",
+    },
   ],
   relatedLinks: [
     {
@@ -378,6 +383,16 @@ export default {
       href: "/services/devops",
       title: "DevOps and cloud",
       text: "CI/CD and hosting under the ERP once it is live.",
+    },
+    {
+      href: "/services/rpa",
+      title: "RPA services for Tally and invoice automation",
+      text: "Invoice entry and Tally sync bots beside ERP modules.",
+    },
+    {
+      href: "/services",
+      title: "software and app development services in Jaipur",
+      text: "Full service list from the Jaipur studio.",
     },
     {
       href: "/solutions/ecommerce-website-development",

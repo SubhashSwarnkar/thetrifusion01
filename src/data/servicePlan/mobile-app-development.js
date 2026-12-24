@@ -8,13 +8,14 @@ import { LIVE, NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: client quotes for PlugOne and Connect Dairy.
  */
 export default {
-  contentUpdatedAt: "2026-12-23",
-  metaTitle: "Mobile App Development Company in India | iOS & Android, ₹50,000",
-  bannerTitle: "Mobile App Development Company in India: iOS and Android",
+  contentUpdatedAt: "2026-12-24",
+  metaTitle: "Mobile App Development Cost in Rajasthan & Jaipur | From ₹50,000",
+  bannerTitle:
+    "Mobile App Development Company in Jaipur, Rajasthan: iOS and Android App Cost",
   metaDescription:
-    "One React Native or Flutter app for iOS and Android, with backend and admin panel. From ₹50,000; focused MVP in 8–12 weeks. Jaipur team, all India.",
+    "Mobile app development cost in Rajasthan and Jaipur: published plans ₹50,000 / ₹1,00,000 / ₹2,00,000, focused Android or iOS MVP from ₹2,50,000. React Native or Flutter, both stores.",
   keywords:
-    "mobile app development company in India, app development cost in India, Flutter app development company India, React Native Jaipur, iOS Android app company",
+    "mobile app development company in India, app development cost in India, Flutter app development company India, React Native Jaipur, iOS Android app company, mobile app development cost in Rajasthan, app development cost in Jaipur",
   description:
     "TheTriFusion is a mobile app development company in Jaipur that builds one product for iOS and Android — usually React Native or Flutter — with the backend and web admin behind it. Store-only briefs belong on the iOS or Android pages. Marketing websites belong on website development.",
   shortDescription:
@@ -44,7 +45,7 @@ export default {
     href: "/portfolio/plugone-ev-charging-platform",
     hrefLabel: "PlugOne case study",
   },
-  scopeHeading: "Apps we build for iOS and Android",
+  scopeHeading: "Mobile app development services",
   coverageSections: [],
   services: [],
   process: [],
@@ -64,9 +65,9 @@ export default {
   ],
   answerFirst: {
     id: "quick-answer",
-    heading: "How much does it cost to build a mobile app in India?",
+    heading: "How much does mobile app development cost in Rajasthan?",
     text:
-      "TheTriFusion builds one mobile app for both iOS and Android, usually in React Native or Flutter, together with the backend and web admin panel. Small-scope apps start at ₹50,000, and a focused cross-platform MVP typically takes 8–12 weeks after discovery. We handle Play Store and App Store submission, and you own the code.",
+      "TheTriFusion builds one mobile app for both iOS and Android, usually in React Native or Flutter, together with the backend and web admin panel. Small-scope apps start at ₹50,000, and a focused cross-platform MVP typically takes 8–12 weeks after discovery. We handle Play Store and App Store submission, and you own the code. Our studio is in Jaipur, Rajasthan, and the same published plans apply to clients across Rajasthan and India.",
     facts: [
       { label: "Starting price", value: "From ₹50,000" },
       { label: "Typical MVP timeline", value: "8–12 weeks after discovery" },
@@ -109,6 +110,53 @@ export default {
           { label: "Both stores, broader product", cells: ["Quoted after discovery", "Shared React Native or Flutter codebase plus admin"] },
         ],
       },
+    },
+    {
+      id: "mobile-published-plans",
+      heading: "Published mobile app plans",
+      paragraphs: [
+        "These inclusions are copied from the live [pricing](/pricing) Mobile App Development tiers. The signed price still follows a written scope.",
+      ],
+      comparison: {
+        heading: "Published mobile app plans",
+        rowHeader: "Plan",
+        columns: ["Published price", "What it covers (from /pricing)"],
+        rows: [
+          {
+            label: "Basic",
+            cells: [
+              "₹50,000",
+              "Android or iOS (or cross-platform MVP), up to ~5 core screens, basic login, API integration, store submission support, 1 month support",
+            ],
+          },
+          {
+            label: "Standard",
+            cells: [
+              "₹1,00,000",
+              "Android + iOS (cross-platform), about 10–15 screens, admin panel, push notifications, payment gateway integration, store submission for both platforms, 3 months support",
+            ],
+          },
+          {
+            label: "Premium",
+            cells: [
+              "₹2,00,000",
+              "Custom / complex app, advanced backend & admin, third-party integrations, analytics setup, 6 months support",
+            ],
+          },
+          {
+            label: "Focused Android MVP / Focused iOS MVP",
+            cells: ["From ₹2,50,000 each", "Native MVP after discovery"],
+          },
+        ],
+      },
+    },
+    {
+      id: "mobile-cost-rajasthan",
+      heading: "Mobile app development cost in Rajasthan: what changes the quote",
+      paragraphs: [
+        "The same published mobile plans apply whether you are in Jaipur, Jodhpur, Udaipur, Kota, Bhilwara, or elsewhere in Rajasthan and India. Kickoff can be in person at our Jaipur studio or remote; the written scope sets the price, not the city name on the invoice.",
+        "What still moves the quote is the product itself: how many roles the app has, payments, offline use, the admin panel, integrations, and whether both stores launch together. Local industry notes also sit on [mobile app development in Jaipur](/solutions/mobile-app-development-company-jaipur) and [software company in Rajasthan](/solutions/software-company-rajasthan).",
+      ],
     },
     {
       id: "mobile-deliverables",
@@ -194,6 +242,16 @@ export default {
       question: "How much does it cost to develop an app in India?",
       answer:
         "TheTriFusion mobile app development starts from ₹50,000 for a small scope. Focused native MVPs start from ₹2,50,000 each for iOS and Android. The signed price follows a written scope.",
+    },
+    {
+      question: "How much does mobile app development cost in Rajasthan?",
+      answer:
+        "TheTriFusion builds mobile apps from our Jaipur, Rajasthan studio. Published mobile app plans are ₹50,000, ₹1,00,000 and ₹2,00,000, and a focused Android or iOS MVP starts from ₹2,50,000. The final price follows a written scope.",
+    },
+    {
+      question: "Is app development in Jaipur different from other Indian cities?",
+      answer:
+        "The published plans are the same for Jaipur clients and for teams elsewhere in India. Jaipur buyers can kick off in person at our Patrakar Colony studio; remote delivery with weekly demos is available for other cities. The signed price still follows a written scope.",
     },
     {
       question: "How long does it take to build a mobile app?",
@@ -297,6 +355,11 @@ export default {
       href: "/solutions/mobile-app-development-company-jaipur",
       title: "mobile app development in Jaipur",
       text: "Local industry copy for the Patrakar Colony studio.",
+    },
+    {
+      href: "/services",
+      title: "software and app development services in Jaipur",
+      text: "Full service list from the Jaipur studio.",
     },
   ],
 };

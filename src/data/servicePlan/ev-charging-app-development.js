@@ -8,13 +8,14 @@ import { NAP_LINE, SOURCES, TEAM } from "./_shared";
  * Owner-confirmed 2026-11-13: PlugOne uses OCPP (direct) + OCPI (roaming); integrated Ecoplug, Sonic, ChargeMOD, ChargeIndia OCPI hub.
  */
 export default {
-  contentUpdatedAt: "2026-12-23",
+  contentUpdatedAt: "2026-12-24",
   replaceFaqs: true,
   replaceRelatedLinks: true,
-  metaTitle: "EV Charging App & OCPP CMS Development Company in India",
-  bannerTitle: "EV Charging App & OCPP CMS Development Company in India",
+  metaTitle: "EV Charging Software Development Company in India | OCPP CMS & App",
+  bannerTitle:
+    "EV Charging Software Development Company in India: OCPP CMS & Driver App",
   metaDescription:
-    "EV charging app and OCPP CMS development for Indian CPOs: OCPP 1.6J/2.0.1/2.1, OCPI roaming, UPI billing and GST invoices. Live client: PlugOne. From ₹4,50,000.",
+    "EV charging software development for Indian CPOs: OCPP 1.6J/2.0.1/2.1 CMS, OCPI roaming, UPI billing and GST invoices. Live client: PlugOne. From ₹4,50,000.",
   keywords:
     "EV charging management software India, EV charging CMS, OCPP CSMS, charge point management system, white label EV charging app, OCPI roaming India, EV charging app development company",
   whyHeading: "Why charge point operators choose TheTriFusion",
@@ -103,6 +104,34 @@ export default {
       paragraphs: [
         "The [pricing page](/pricing) lists a starting range of ₹4,50,000 ex-GST for an MVP (Basic), with Standard ₹9,00,000 and Premium ₹18,00,000. Every quote is a written scope. See the white-label vs SaaS vs custom comparison for an honest fit check.",
       ],
+      comparison: {
+        heading: "Published EV charging software plans (ex-GST)",
+        rowHeader: "Plan",
+        columns: ["Published price", "What it covers"],
+        rows: [
+          {
+            label: "Basic",
+            cells: [
+              "₹4,50,000",
+              "Driver map MVP, session start/stop, one protocol path",
+            ],
+          },
+          {
+            label: "Standard",
+            cells: [
+              "₹9,00,000",
+              "OCPI or OCPP scoped, iOS + Android + web, operator console",
+            ],
+          },
+          {
+            label: "Premium",
+            cells: [
+              "₹18,00,000",
+              "OCPI + OCPP, roaming-ready locations, network ops handover",
+            ],
+          },
+        ],
+      },
     },
     {
       id: "ocpp-source",
@@ -133,6 +162,12 @@ export default {
     },
   ],
   faqs: [
+    {
+      question:
+        "Which EV charging software development company in India builds white-label OCPP CMS and driver apps?",
+      answer:
+        "TheTriFusion builds white-label EV charging software in Jaipur for CPOs and fleets across India: OCPP 1.6J/2.0.1 CMS, driver app, UPI billing and GST invoices, with OCPI roaming when scoped. Our charging work includes a live client, PlugOne — OCPP + OCPI. Plans start at ₹4,50,000 ex-GST.",
+    },
     {
       question: "What is EV charging management software (CMS/CSMS/CPMS)?",
       answer:

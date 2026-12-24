@@ -7,7 +7,7 @@ import { NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: any Salesforce project delivered (named, with permission).
  */
 export default {
-  contentUpdatedAt: "2026-12-23",
+  contentUpdatedAt: "2026-12-24",
   replaceFaqs: true,
   replaceRelatedLinks: true,
   metaTitle: "Salesforce Development Company in Jaipur & India",
@@ -15,6 +15,11 @@ export default {
     "Salesforce Development & Customisation Company in Jaipur, India",
   metaDescription:
     "Salesforce development in Jaipur & India: Flows, Apex/LWC and integrations by an independent team, on the org you already pay for. From ₹80,000.",
+  startingFromNote:
+    "Salesforce Flows, Apex and integrations on an org you already pay for",
+  timelineLabel: "Scoped after org review",
+  timelineNote:
+    "Timeline is set in the written fix list after we review your org in a sandbox.",
   keywords:
     "salesforce companies in jaipur, Salesforce developers Jaipur, Salesforce Flows Apex India, Salesforce integration India, Salesforce vs custom CRM",
   description:

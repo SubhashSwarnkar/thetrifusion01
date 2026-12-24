@@ -31,7 +31,7 @@ export const fintechCityLandings = [
     ],
     outcomeLine:
       "A Rajasthan retailer network gets BBPS, AEPS, DMT or recharge panels built in Jaipur — you bring the bank or aggregator; we build the software. We do not issue NPCI licences.",
-    intro: `TheTriFusion builds white-label BBPS, AEPS, DMT, recharge and UPI software from ${NAP}: retailer app, distributor panel and admin. Published plans start from ${PRICE.basic}. You bring the bank, BBPOU or API partner. We do not issue RBI or NPCI licences. This Jaipur page is for local operator briefs; the parent [fintech app development](${PARENT}) page covers modules, product URLs and India-wide FAQs.`,
+    intro: `TheTriFusion builds white-label BBPS, AEPS, DMT, recharge and UPI software from ${NAP}: retailer app, distributor panel and admin. Published plans start from ${PRICE.basic}. You bring the bank, BBPOU or API partner. We do not issue RBI or NPCI licences. This Jaipur page is for local operator briefs; the parent [fintech software company in Jaipur](${PARENT}) page covers modules, product URLs and India-wide FAQs.`,
     sections: [
       {
         title: "What Jaipur and Rajasthan operators actually need",

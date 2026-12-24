@@ -75,7 +75,7 @@ If a CTO, tech lead or technical founder can write tickets and review pull reque
 
 ### 2. Can you write the scope on one page?
 
-A one-page, single-skill job (a payment gateway integration, a landing page, one API) suits a freelancer. A product with web, mobile, admin and integrations needs several skills that must work together, which points to an agency or a small dedicated team with a lead. Our [module-by-module custom software cost guide](https://thetrifusion.in/blog/custom-software-development-cost-india-module-by-module) shows how quickly "one app" becomes six modules.
+A one-page, single-skill job (a payment gateway integration, a landing page, one API) suits a freelancer. A product with web, mobile, admin and integrations needs several skills that must work together, which points to an agency or a small dedicated team with a lead. Our [module-by-module custom software cost guide](https://thetrifusion.in/blog/custom-software-development-cost-india-module-by-module) shows how quickly "one app" becomes six modules. If the brief is mainly an iOS or Android product, hiring an app team for [mobile app development in Rajasthan](https://thetrifusion.in/services/mobile-app-development) is often cleaner than stitching several freelancers together.
 
 ### 3. How long is the work?
 

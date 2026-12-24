@@ -116,7 +116,7 @@ Under Sections 6(a) and 8(ii) of the [RBI BBPS Directions, 2024](https://www.rbi
 - **COU wallet reconciliation** matching internal debits against your COU's paginated ledger and daily settlement reports
 - **GST and CA exports** separating pass-through bill principal from commission, TDS, and GST on platform fees
 
-If one login also hosts [AePS software](https://thetrifusion.in/services/fintech-app-development/aeps-software) or [DMT software](https://thetrifusion.in/services/fintech-app-development/dmt-software), maintain **rail-segregated wallet sub-ledgers** so a pending utility bill is never confused with an Aadhaar cash withdrawal or remittance hold.
+If one login also hosts [AePS software](https://thetrifusion.in/services/fintech-app-development/aeps-software) or [DMT software](https://thetrifusion.in/services/fintech-app-development/dmt-software), maintain **rail-segregated wallet sub-ledgers** so a pending utility bill is never confused with an Aadhaar cash withdrawal or remittance hold. The same split applies when the counter also sells prepaid top-ups through [recharge software development](https://thetrifusion.in/services/fintech-app-development/recharge-software).
 
 ### 5. Centralised ODR Dispute Integration and RBI TAT Rules
 
@@ -158,7 +158,7 @@ At TheTriFusion (Trifusion Infotech Pvt Ltd, Jaipur), published white-label fint
 
 - **Basic — ₹99,999:** Single module (BBPS or AEPS or DMT), retailer app + web admin, commission basics, and 1 month support.
 - **Standard — ₹1,99,999:** BBPS + AEPS + DMT bundle, retailer + distributor + admin, iOS + Android + Web, ledger & settlement, and 3 months support.
-- **Premium — ₹3,99,999:** BBPS + AEPS + DMT + XDMT, white-label retailer network, UPI / KYC add-ons, and 6 months support (VAPT scoped separately). See the [fintech app development](https://thetrifusion.in/services/fintech-app-development) hub for multi-rail scope.
+- **Premium — ₹3,99,999:** BBPS + AEPS + DMT + XDMT, white-label retailer network, UPI / KYC add-ons, and 6 months support (VAPT scoped separately). See the [BBPS, AEPS and DMT software development in Jaipur](https://thetrifusion.in/services/fintech-app-development) hub for multi-rail scope.
 
 These are TheTriFusion's own published starting prices, not market averages; every brief still gets a written scope after discovery.
 

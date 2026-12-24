@@ -107,6 +107,7 @@ export const Portfolios = [
     cardDescription:
       "EV charging management software — OCPP + OCPI, live charger map, iOS + Android + web",
     relatedServiceSlug: "ev-charging-app-development",
+    relatedServiceLabel: "EV charging CMS & app",
     seoTitle: "PlugOne EV Charging Platform | OCPP CSMS | India",
     seoDescription:
       "Case study: TheTriFusion built PlugOne’s EV charging platform — OCPP CSMS, driver apps and OCPI roaming in India. Live at plugone.in.",
@@ -130,7 +131,7 @@ export const Portfolios = [
       whatWeBuilt:
         "TheTriFusion built the PlugOne client product stack that is live at plugone.in: an interactive charger map, charging-status tracking, session management across networks, and a smart mobility dashboard. Delivery covered iOS and Android mobile clients plus web, with UI/UX for map and session flows, a CMS/CSMS operators can run, backend integration for live charger data, OCPP for direct charger connection, and OCPI for roaming and aggregation via ChargeIndia. Tested / integrated with Ecoplug, Sonic, ChargeMOD, and ChargeIndia (OCPI hub). The public site is the product home for that work; store listing download counts are not published and are not invented here.",
       deliveryNotes:
-        "Work was led from the Jaipur studio with the same mobile and backend seats that ship other field products. The technical approach keeps hardware on OCPP and roaming on OCPI so the product is not trapped in a single charger vendor API. Related capability pages on this site are EV charging management software (CMS & app) for CSMS-style briefs, and mobile app development when the buyer needs a cross-platform MVP pattern without the EV protocol layer. We name PlugOne as a client case study because the live credit URL is public on this portfolio. Outcome metrics (sessions, revenue, rating averages) stay unpublished until the product owner supplies numbers we can verify.",
+        "Work was led from the Jaipur studio with the same mobile and backend seats that ship other field products. The technical approach keeps hardware on OCPP and roaming on OCPI so the product is not trapped in a single charger vendor API. Related capability pages on this site are [EV charging CMS & app](/services/ev-charging-app-development) for CSMS-style briefs, [OCPP EV charging software](/services/ev-charging-app-development) for protocol-led builds, and [mobile app development for iOS and Android](/services/mobile-app-development) when the buyer needs a cross-platform MVP pattern without the EV protocol layer. We name PlugOne as a client case study because the live credit URL is public on this portfolio. Outcome metrics (sessions, revenue, rating averages) stay unpublished until the product owner supplies numbers we can verify.",
       forBuyers:
         "If you are comparing Jaipur mobile or custom software vendors for a map-plus-session product, PlugOne is evidence that we ship live client software with maps, real-time status, multi-surface delivery (iOS, Android, web), and both OCPP and OCPI. Ask for a written scope that lists the first-release jobs: map, auth, session start/stop, admin fields your operators will edit weekly, and which charger models must pass a protocol test. Do not expect a fake “#1 EV app” claim on this page — the case study only restates what the live product and this repo already show.",
       faqs: [
@@ -172,6 +173,7 @@ export const Portfolios = [
     cardDescription:
       "Agri logistics web & mobile — milk/feed fleets, live tracking, role dashboards",
     relatedServiceSlug: "crm-erp-development",
+    relatedServiceLabel: "Custom CRM development in Jaipur",
     seoTitle: "Connect Dairy Supply Chain | Portfolio | TheTriFusion",
     seoDescription:
       "Connect Dairy case study: agri-logistics web and mobile — milk/feed fleets, live tracking, role dashboards and P&L. Live at connectdairy.in.",
@@ -189,9 +191,9 @@ export const Portfolios = [
       problem:
         "Dairy and cattle-feed logistics teams juggle milk trucks, feed trucks, role-based approvals, and P&L variance across the day. Spreadsheets and chat threads break when fleets move and managers need one console. Connect Dairy needed a live operations product — web plus mobile — that treats fleet, roles, and variance as first-class workflows rather than afterthought reports.",
       whatWeBuilt:
-        "TheTriFusion delivered the Connect Dairy platform live at connectdairy.in: milk-truck management, feed-truck distribution, feed business workflows, live fleet tracking, role-based dashboards, and P&L variance analytics. Delivery included web and mobile surfaces, UI/UX for dense ops screens, dashboard and analytics views for managers, and supply-chain style integration points the operations team runs daily. The product is agri-logistics software, not a marketing microsite.",
+        "TheTriFusion delivered the Connect Dairy platform live at connectdairy.in: milk-truck management, feed-truck distribution, feed business workflows, live fleet tracking, role-based dashboards, and P&L variance analytics. Delivery included web and [mobile app for fleet and operations teams](/services/mobile-app-development), UI/UX for dense ops screens, dashboard and analytics views for managers, and supply-chain style integration points the operations team runs daily. The product is agri-logistics software, not a marketing microsite.",
       deliveryNotes:
-        "This is the named live reference for custom CRM / ops software on /services/crm-erp-development and for broader custom software on /services/software-development. Full warehouse, GST ledger, and manufacturing ERP depth is documented separately on /services/erp-software-development so buyers do not confuse a sales or fleet CRM with a multi-branch ERP programme. Quantitative before/after metrics are not stored in this repository and are not fabricated for SEO. Screenshots beyond the portfolio card need client permission before we publish them.",
+        "This is the named live reference for [custom CRM and operations software](/services/crm-erp-development) and for broader custom software on /services/software-development. Full warehouse, GST ledger, and manufacturing ERP depth is documented separately on [ERP software development for inventory, GST and multi-branch](/services/erp-software-development) so buyers do not confuse a sales or fleet CRM with a multi-branch ERP programme. Quantitative before/after metrics are not stored in this repository and are not fabricated for SEO. Screenshots beyond the portfolio card need client permission before we publish them.",
       forBuyers:
         "Jaipur and Rajasthan operators evaluating a custom CRM or ops build can open connectdairy.in, then ask us for a scoped module MVP (published CRM plans start from ₹3,00,000 on pricing). Bring your roles, the one report managers check every morning, and whether field staff need a phone companion. We will say when a boxed SaaS CRM is enough — Connect Dairy exists because the workflow did not fit a generic seat product without weekly fighting. Office visits are optional; day-to-day delivery runs on video, WhatsApp, and shared boards from Patrakar Colony, Jaipur, with the same in-house engineering seats listed on the team page.",
     },
@@ -218,6 +220,7 @@ export const Portfolios = [
     cardDescription:
       "Bilingual dairy logistics website — Bhilwara & Jaipur milk transport, manpower, cattle feed, tenders",
     relatedServiceSlug: "website-development",
+    relatedServiceLabel: "Website development",
     seoTitle: "Atharv Narayan Dairy Solutions | Portfolio | TheTriFusion",
     seoDescription:
       "Atharv Narayan Dairy Solutions: bilingual English/Hindi dairy logistics website for Bhilwara and Jaipur — milk transport, manpower, cattle feed and tenders.",
@@ -252,6 +255,7 @@ export const Portfolios = [
     cardDescription:
       "Ecommerce + POS admin — checkout, inventory, online and offline Indian retail",
     relatedServiceSlug: "website-development",
+    relatedServiceLabel: "Website development company in India",
     seoTitle: "DailyConcepts Ecommerce + POS | Portfolio | TheTriFusion",
     seoDescription:
       "DailyConcepts India case study: ecommerce storefront with POS-style admin for online and offline retail. Live at dailyconceptsindia.com.",
@@ -271,7 +275,7 @@ export const Portfolios = [
       whatWeBuilt:
         "TheTriFusion built Daily Concepts India, live at dailyconceptsindia.com: a storefront shopping experience with order management and checkout, plus an integrated POS-style system in the admin panel for inventory-minded retail workflows. Delivery included development and UI/UX focused on usable admin screens, not only the public catalogue. The live credit URL is the evidence; GMV, order counts, and conversion rates are not in this repository and are not stated as marketing numbers.",
       deliveryNotes:
-        "On this site, DailyConcepts supports two buyer paths without cannibalizing URLs: website / ecommerce-minded briefs on /services/website-development and /solutions/ecommerce-website-development, and admin-workflow briefs alongside Connect Dairy on /services/crm-erp-development. The portfolio card stays related to website development because the public storefront is the primary artifact; CRM and software pages may still cite the admin lesson in copy.",
+        "On this site, DailyConcepts supports two buyer paths without cannibalizing URLs: website / ecommerce-minded briefs on /services/website-development and /solutions/ecommerce-website-development, and admin-workflow briefs alongside Connect Dairy on /services/crm-erp-development. Product screens for catalogue and POS admin often start with [UI/UX design company in Jaipur](/services/ui-ux-design); storefront identity work sits next to [branding and logo design in Jaipur](/services/branding). The portfolio card stays related to website development because the public storefront is the primary artifact; CRM and software pages may still cite the admin lesson in copy.",
       forBuyers:
         "Jaipur buyers comparing website or light ops vendors should treat DailyConcepts as proof we can ship catalogue + admin together. If you only need a five-page company site, start with the Basic website plan from ₹15,000. If the admin is the product, bring your SKU rules, tax invoices, and whether staff will work primarily in a browser or on a phone — we will scope ecommerce versus custom CRM honestly after discovery. Hosting and domain accounts should stay in your company’s name; we can configure them or work with accounts you already own, then hand over the repo and admin access after completion and payment. For a pure catalogue without custom POS logic, the ecommerce website development solutions page may be the cleaner brief.",
     },
@@ -286,6 +290,7 @@ export const Portfolios = [
     cardDescription:
       "AI-native sales CRM for AWS Partner teams — pipeline, inbox, AI outbound and voice",
     relatedServiceSlug: "crm-erp-development",
+    relatedServiceLabel: "Custom CRM software development",
     seoTitle: "Arkis One (Arkis CRM) | AI Sales CRM | TheTriFusion",
     seoDescription:
       "Arkis CRM case study: multi-tenant, white-label sales CRM for AWS Partner teams with pipeline, inbox, AI outbound and voice. Live at arkisone.com.",
@@ -317,7 +322,7 @@ export const Portfolios = [
       whatWeBuilt:
         "Trifusion Infotech built Arkis CRM, live at arkisone.com, and the About page states that Arkis is built by Trifusion Infotech. The public product pages show the modules: contacts and companies with firmographics, enrichment cards and lifecycle status; a drag-and-drop deal pipeline with AI close scores and activity history tied to contacts and companies; an omnichannel inbox that keeps email, WhatsApp and call notes on one shared timeline, with AI draft replies you can edit before sending and intent tags on inbound messages; AI outbound; analytics covering campaign pulse, win rates and pipeline health; and white-label support for reseller domains, branding and sub-tenant billing. The AI outbound loop runs in six steps shown on the site — source verified contacts with firmographics, run multi-touch campaigns, triage replies as hot, warm, out-of-office or not interested, queue hot leads for an AI voice agent that returns transcripts and a live hand-off, nurture warm leads, and move qualified opportunities into the pipeline. The platform is multi-tenant by design, with roles, subscriptions and reseller sub-tenants, and a Super Admin console for platform control.",
       deliveryNotes:
-        "Arkis is delivered as a self-serve SaaS product: visitors can create a workspace from the public site, and plans are billed in INR with online payments collected by Razorpay. The published plans are Starter, Pro, Enterprise (custom, with a self-hosted option and SSO / advanced security) and White-Label (custom domain and branding, revenue share billing, PWA rebrand), with a 14-day trial. The public site runs on Next.js behind nginx. On this website, Arkis is the named live reference for sales-CRM and SaaS product work alongside Connect Dairy and DailyConcepts on the custom CRM development page. No customer counts, revenue, conversion or usage figures are published on arkisone.com, and none are stated here.",
+        "Arkis is delivered as a self-serve SaaS product: visitors can create a workspace from the public site, and plans are billed in INR with online payments collected by Razorpay. The published plans are Starter, Pro, Enterprise (custom, with a self-hosted option and SSO / advanced security) and White-Label (custom domain and branding, revenue share billing, PWA rebrand), with a 14-day trial. The public site runs on Next.js behind nginx. On this website, Arkis is the named live reference for sales-CRM and SaaS product work alongside Connect Dairy and DailyConcepts on [custom CRM software development in Jaipur](/services/crm-erp-development). No customer counts, revenue, conversion or usage figures are published on arkisone.com, and none are stated here.",
       forBuyers:
         "If you are comparing CRM development partners for a sales pipeline, lead inbox or outbound product, open arkisone.com and look at the product, AI outbound, pricing and white-label pages yourself. Arkis shows that TheTriFusion (Trifusion Infotech, Jaipur) can design and ship a multi-tenant SaaS CRM with subscriptions, an omnichannel inbox, AI outbound and voice qualification, and reseller white-label support. Bring your sales stages, the channels your team uses (email, WhatsApp, calls), and whether you need separate workspaces for different teams or resellers. Published custom CRM plans start from ₹3,00,000 on our pricing page; we will scope honestly after discovery and will not quote outcome metrics for Arkis that have not been published.",
     },

@@ -51,10 +51,11 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "mobile-app-development": {
-    metaTitle: "Mobile App Development Company in India | iOS & Android, ₹50,000",
-    bannerTitle: "Mobile App Development Company in India: iOS and Android",
+    metaTitle: "Mobile App Development Cost in Rajasthan & Jaipur | From ₹50,000",
+    bannerTitle:
+      "Mobile App Development Company in Jaipur, Rajasthan: iOS and Android App Cost",
     metaDescription:
-      "One React Native or Flutter app for iOS and Android, with backend and admin panel. From ₹50,000; focused MVP in 8–12 weeks. Jaipur team, all India.",
+      "Mobile app development cost in Rajasthan and Jaipur: published plans ₹50,000 / ₹1,00,000 / ₹2,00,000, focused Android or iOS MVP from ₹2,50,000. React Native or Flutter, both stores.",
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "digital-marketing": {
@@ -79,10 +80,12 @@ export const serviceIndiaOnpage = {
     ),
   },
   "fintech-app-development": {
-    contentUpdatedAt: "2026-12-23",
-    metaTitle: "Fintech App Development Company India | BBPS, AEPS & DMT",
+    contentUpdatedAt: "2026-12-24",
+    metaTitle: "Fintech App Development Company in Jaipur, India | BBPS, AEPS & DMT",
     bannerTitle:
-      "Fintech App Development Company in India: BBPS, AEPS & DMT Software",
+      "Fintech App Development Company in Jaipur, India: BBPS, AEPS & DMT Software",
+    metaDescription:
+      "Fintech software company in Jaipur for BBPS, AEPS, DMT and recharge: retailer app, distributor panel and admin. From ₹99,999 — you bring the licensed API partner.",
     // Duplicate Jaipur H2 removed; module list lives in servicePlan scopeHeading.
     // relatedLinks come from servicePlan (replaceRelatedLinks); do not re-union here.
     schemaAreaServed: INDIA_AREA_SERVED,
@@ -185,7 +188,7 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   salesforce: {
-    contentUpdatedAt: "2026-12-23",
+    contentUpdatedAt: "2026-12-24",
     metaTitle: "Salesforce Development Company in Jaipur & India",
     bannerTitle:
       "Salesforce Development & Customisation Company in Jaipur, India",
@@ -210,7 +213,7 @@ export const serviceIndiaOnpage = {
     metaTitle: "Custom CRM Software Development Company in Jaipur, India",
     bannerTitle: "Custom CRM Software Development Company in Jaipur, India",
     metaDescription:
-      "Custom CRM for Indian SMEs: leads, pipelines, quotations, WhatsApp notes and IndiaMART lead capture. You own the code. CRM module MVP from ₹3,00,000.",
+      "Custom CRM and ERP development company in Jaipur: CRM pipelines, quotations, WhatsApp notes and IndiaMART lead capture; ERP modules on our ERP page. CRM module MVP from ₹3,00,000.",
     locationLine:
       "Custom CRM from Jaipur — pipelines your sales team will actually use.",
     extraSections: [
@@ -289,11 +292,12 @@ export const serviceIndiaOnpage = {
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "ev-charging-app-development": {
-    contentUpdatedAt: "2026-12-23",
-    metaTitle: "EV Charging App & OCPP CMS Development Company in India",
-    bannerTitle: "EV Charging App & OCPP CMS Development Company in India",
+    contentUpdatedAt: "2026-12-24",
+    metaTitle: "EV Charging Software Development Company in India | OCPP CMS & App",
+    bannerTitle:
+      "EV Charging Software Development Company in India: OCPP CMS & Driver App",
     metaDescription:
-      "EV charging app and OCPP CMS development for Indian CPOs: OCPP 1.6J/2.0.1/2.1, OCPI roaming, UPI billing and GST invoices. Live client: PlugOne. From ₹4,50,000.",
+      "EV charging software development for Indian CPOs: OCPP 1.6J/2.0.1/2.1 CMS, OCPI roaming, UPI billing and GST invoices. Live client: PlugOne. From ₹4,50,000.",
     extraSections: [
       {
         id: "india-city-pages",

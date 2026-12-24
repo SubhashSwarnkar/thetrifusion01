@@ -7,14 +7,17 @@ import { NAP_LINE, SOURCES, TEAM } from "./_shared";
  * TODO OWNER: client count / operators live.
  */
 export default {
-  contentUpdatedAt: "2026-12-23",
+  contentUpdatedAt: "2026-12-24",
   replaceFaqs: true,
   replaceRelatedLinks: true,
-  metaTitle: "Fintech App Development Company India | BBPS, AEPS & DMT",
+  metaTitle: "Fintech App Development Company in Jaipur, India | BBPS, AEPS & DMT",
   bannerTitle:
-    "Fintech App Development Company in India: BBPS, AEPS & DMT Software",
+    "Fintech App Development Company in Jaipur, India: BBPS, AEPS & DMT Software",
   metaDescription:
-    "BBPS, AEPS, DMT and recharge software development in Jaipur: retailer app, distributor panel and admin. From ₹99,999 — you bring the licensed API partner.",
+    "Fintech software company in Jaipur for BBPS, AEPS, DMT and recharge: retailer app, distributor panel and admin. From ₹99,999 — you bring the licensed API partner.",
+  timelineLabel: "8 – 12 Weeks",
+  timelineNote:
+    "Go-live typically takes 8–12 weeks after your API sandbox access is ready.",
   keywords:
     "BBPS AEPS DMT software provider India, white label fintech software India, recharge software company Jaipur, XDMT software India, fintech app development India",
   industries: [],
@@ -228,10 +231,16 @@ export default {
       heading: "Delivery from Jaipur across India",
       paragraphs: [
         "White-label BBPS, AEPS, DMT, recharge and UPI software from ₹99,999: retailer app, distributor panel and admin. You bring the bank or API partner; we do not issue NPCI/RBI licences. Child modules: [BBPS](/services/fintech-app-development/bbps-software), [AEPS](/services/fintech-app-development/aeps-software), [DMT](/services/fintech-app-development/dmt-software), [recharge](/services/fintech-app-development/recharge-software). Local studio flavour: [fintech app development in Jaipur](/solutions/fintech-app-development-jaipur).",
+        "Operators searching for a fintech company in Jaipur for retailer software can see the Jaipur delivery details on [fintech app development in Jaipur](/solutions/fintech-app-development-jaipur).",
       ],
     },
   ],
   faqs: [
+    {
+      question: "Are you a fintech software company in Jaipur?",
+      answer:
+        "Yes. TheTriFusion is a software company in Jaipur, Rajasthan that builds white-label BBPS, AEPS, DMT and recharge software: retailer app, distributor panel and admin. You bring the bank, BBPOU or API partner; published plans are ₹99,999, ₹1,99,999 and ₹3,99,999.",
+    },
     {
       question: "What is BBPS, AEPS and DMT software?",
       answer:
@@ -338,6 +347,11 @@ export default {
       href: "/solutions/fintech-app-development-jaipur",
       title: "fintech app development in Jaipur",
       text: "Local studio flavour — same product family.",
+    },
+    {
+      href: "/services",
+      title: "software and app development services in Jaipur",
+      text: "Full service list from the Jaipur studio.",
     },
   ],
 };

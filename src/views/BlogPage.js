@@ -37,7 +37,15 @@ export default function BlogPage({ posts = [] }) {
           </h1>
           <p className="text-lg font-light text-gray-500">
             Fresh guides from TheTriFusion in Jaipur — software delivery,
-            product choices, and AI that Indian buyers can act on. One new post
+            product choices, and AI that Indian buyers can act on. Browse our{" "}
+            <Link
+              prefetch={false}
+              href="/services"
+              className="font-semibold text-theme-purple hover:underline"
+            >
+              software and app development services in Jaipur
+            </Link>{" "}
+            when a guide points to a scoped build. One new post
             each day.
           </p>
         </header>

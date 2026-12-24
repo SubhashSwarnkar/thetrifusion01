@@ -61,7 +61,7 @@ We checked the public pricing pages below on 1 December 2026. These are examples
 
 Two things jump out. First, the spread is huge: from about ₹1,500 a month to around ₹4 lakh for a broad stack. Second, the cheap end is cheap because you are sharing something: the codebase, the servers, and very often the API route and its margins. That is not wrong. It is a business model. But you should know what you are renting before you build a 500-retailer network on top of it.
 
-Our published plans are starting points after discovery, not fixed SKUs. Every brief still gets a written scope. On our [fintech service page](https://thetrifusion.in/services/fintech-app-development) we state the typical go-live window as 8–12 weeks after your API sandbox access is ready.
+Our published plans are starting points after discovery, not fixed SKUs. Every brief still gets a written scope. On our [fintech service page](https://thetrifusion.in/services/fintech-app-development) we state the typical go-live window as 8–12 weeks after your API sandbox access is ready. Teams comparing a rented portal with a [fintech app development company in Jaipur](https://thetrifusion.in/services/fintech-app-development) should still ask who holds the source code and the bank or BBPOU contract.
 
 ## What you own vs what you rent: the line-by-line view
 

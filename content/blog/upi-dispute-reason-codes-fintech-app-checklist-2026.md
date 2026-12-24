@@ -230,7 +230,7 @@ Most fixes are not a rewrite. Status polling, idempotency, a UTR-keyed audit log
 
 ## Get your fintech app dispute-ready
 
-TheTriFusion is a Jaipur-based software company that builds [fintech app development](https://thetrifusion.in/services/fintech-app-development) projects for Indian operators: retailer apps, distributor panels and admins for BBPS, AEPS, DMT, recharge and UPI.
+TheTriFusion is a Jaipur-based software company that builds [fintech app development](https://thetrifusion.in/services/fintech-app-development) projects for Indian operators: retailer apps, distributor panels and admins for BBPS, AEPS, DMT, recharge and UPI. Operators who want a local partner for UTR search, dispute logs and reversal flows can talk to a [fintech software company in Jaipur](https://thetrifusion.in/services/fintech-app-development).
 
 If you'd like a second pair of eyes on how your app handles pending payments, duplicates and dispute evidence before 23 December, send us a message on WhatsApp or call **+91 63781 33780**, or [request a quote](https://thetrifusion.in/contact?service=fintech-app-development). We'll tell you honestly what needs fixing and what doesn't.
 

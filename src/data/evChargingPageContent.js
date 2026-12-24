@@ -572,6 +572,34 @@ export const evChargingPageContent = {
         "Cost follows scope: driver app only versus full CMS, how many charger models must pass a protocol test, OCPI partners, load management, franchise portals, fleet rules, and store releases for iOS and Android together. Hardware you cannot reach adds time no slide deck can compress.",
         "The [pricing page](/pricing) publishes ₹4,50,000 / ₹9,00,000 / ₹18,00,000 ex-GST. A focused first CMS and driver app is often on the order of 10–14 weeks once access and hardware are ready. We do not lock a week count in the first email.",
       ],
+      comparison: {
+        heading: "Published EV charging software plans (ex-GST)",
+        rowHeader: "Plan",
+        columns: ["Published price", "What it covers"],
+        rows: [
+          {
+            label: "Basic",
+            cells: [
+              "₹4,50,000",
+              "Driver map MVP, session start/stop, one protocol path",
+            ],
+          },
+          {
+            label: "Standard",
+            cells: [
+              "₹9,00,000",
+              "OCPI or OCPP scoped, iOS + Android + web, operator console",
+            ],
+          },
+          {
+            label: "Premium",
+            cells: [
+              "₹18,00,000",
+              "OCPI + OCPP, roaming-ready locations, network ops handover",
+            ],
+          },
+        ],
+      },
     },
   ],
   starterPack: {

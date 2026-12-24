@@ -147,7 +147,7 @@ Indian fintech founders typically weigh three approaches when launching an AePS 
 
 *Note: All TheTriFusion prices listed above are published starting ranges in INR (ex-GST) from [thetrifusion.in/pricing](https://thetrifusion.in/pricing). Final written quotes depend on your sponsor bank's API specification, number of supported L1 RD SDKs, distributor commission complexity, and whether third-party VAPT is scoped alongside the build.*
 
-If you are planning a multi-rail rollout combining Aadhaar banking with bill payments and remittances, explore our [fintech app development](https://thetrifusion.in/services/fintech-app-development) hub to see how the rails fit together cleanly.
+If you are planning a multi-rail rollout combining Aadhaar banking with bill payments and remittances, explore our [fintech app development](https://thetrifusion.in/services/fintech-app-development) hub to see how the rails fit together cleanly. When the same retailer counter also sends money, [DMT software development](https://thetrifusion.in/services/fintech-app-development/dmt-software) needs its own KYC, limits and reversal ledger beside AePS.
 
 ---
 

@@ -23,7 +23,7 @@ sources:
 
 **Short answer:** You do not need a licence to run an EV charging station in India; the activity is de-licensed. You still need land rights, a DISCOM connection, CEA-compliant wiring with electrical-safety clearance, BIS-tested chargers and transparent pricing within service-charge caps. TheTriFusion builds the charging software that runs the station after approval.
 
-The licence question has an easy answer; what follows it decides your launch date and margin. Running sessions, billing and reporting later is the job of [EV charging management software and a driver app](https://thetrifusion.in/services/ev-charging-app-development). Before that come the electricity connection, the safety design and the pricing rules. This guide takes them in the order a project actually moves, with a worked tariff example for Jaipur.
+The licence question has an easy answer; what follows it decides your launch date and margin. Running sessions, billing and reporting later is the job of [EV charging management software and a driver app](https://thetrifusion.in/services/ev-charging-app-development). Before that come the electricity connection, the safety design and the pricing rules. This guide takes them in the order a project actually moves, with a worked tariff example for Jaipur. Once sites and meters are ready, [EV charging software development](https://thetrifusion.in/services/ev-charging-app-development) is what turns a charger into a billed session.
 
 Central rules are cited clause by clause below; state rules vary, so your DISCOM's portal and tariff order are final.
 
