@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 import { useLeadPopupTrigger } from "components/leadPopupTrigger";
+import ContextualWhatsApp from "components/ContextualWhatsApp";
 
 const DeferredWidgets = dynamic(() => import("components/DeferredWidgets"), {
   ssr: false,
@@ -39,6 +40,8 @@ export default function Providers({ children }) {
   return (
     <>
       {children}
+      {/* Immediate mount — no 4.5s DeferredWidgets delay for the floating WA CTA */}
+      <ContextualWhatsApp />
       {ready ? <DeferredWidgets /> : null}
       {showLeadPopup ? <LeadPopup /> : null}
     </>

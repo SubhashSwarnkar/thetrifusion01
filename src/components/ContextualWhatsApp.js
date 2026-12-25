@@ -6,11 +6,7 @@ import { getServiceBySlug } from "data/servicesData";
 
 export default function ContextualWhatsApp() {
   const pathname = usePathname() || "/";
-
-  // Service pages use an in-page sticky WhatsApp/Call bar on mobile — keep one WA entry point.
-  if (pathname.startsWith("/services/")) {
-    return null;
-  }
+  const isServicePage = pathname.startsWith("/services/");
 
   let message = "Hi TriFusion, I want a project consultation.";
 
@@ -28,7 +24,8 @@ export default function ContextualWhatsApp() {
     message = "Hi TriFusion, I want an iOS app development quote from the Jaipur team.";
   } else if (pathname.startsWith("/white-label-development")) {
     message = "Hi TriFusion, I want to discuss white-label / partner development from Jaipur.";
-  } else if (pathname.startsWith("/services/")) {
+  } else if (isServicePage) {
+    // Desktop floating WA on service pages; mobile keeps the sticky bar (md:hidden).
     const slug = pathname.replace("/services/", "").split("/")[0];
     const service = getServiceBySlug(slug);
     message =
@@ -44,5 +41,10 @@ export default function ContextualWhatsApp() {
     message = "Hi TriFusion, I saw your portfolio work and want to discuss a new project.";
   }
 
-  return <WhatsAppWidget defaultMessage={message} />;
+  return (
+    <WhatsAppWidget
+      defaultMessage={message}
+      hideOnMobile={isServicePage}
+    />
+  );
 }

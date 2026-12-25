@@ -4,14 +4,17 @@ import React from "react";
 import { trackEvent, AnalyticsEvents } from "utils/analytics";
 import { WHATSAPP_NUMBER } from "data/companyInfo";
 
+/** @deprecated Modal drawer removed — opens WhatsApp directly. Kept for call-site compatibility. */
 export function openWhatsAppModal(message) {
-  if (typeof window !== "undefined") {
-    window.dispatchEvent(
-      new CustomEvent("open-whatsapp-modal", {
-        detail: { message },
-      })
-    );
-  }
+  if (typeof window === "undefined") return;
+  const digits = String(WHATSAPP_NUMBER || "").replace(/\D/g, "");
+  const text = message || "Hi TriFusion, I want a project consultation.";
+  const url = `https://wa.me/${digits}?text=${encodeURIComponent(text)}`;
+  trackEvent(AnalyticsEvents.CLICK_WHATSAPP, {
+    location: "open_whatsapp_modal",
+    page: window.location.pathname,
+  });
+  window.open(url, "_blank", "noopener,noreferrer");
 }
 
 export default function WhatsAppButton({
@@ -20,19 +23,16 @@ export default function WhatsAppButton({
   className = "tf-float-br fixed right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition-all duration-300 transform hover:scale-110 group",
   label = "Chat with us on WhatsApp",
   children,
-  directLink = false,
+  // Kept for API compatibility; all clicks now go straight to wa.me.
+  directLink = true,
 }) {
-  const whatsappUrl = `https://wa.me/${phoneNumber.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(message)}`;
+  const whatsappUrl = `https://wa.me/${String(phoneNumber || "").replace(/\D/g, "")}?text=${encodeURIComponent(message)}`;
 
-  const handleClick = (e) => {
-    if (!directLink) {
-      e.preventDefault();
-      openWhatsAppModal(message);
-      return;
-    }
+  const handleClick = () => {
     trackEvent(AnalyticsEvents.CLICK_WHATSAPP, {
       message_preview: message.slice(0, 80),
       page_path: typeof window !== "undefined" ? window.location.pathname : "",
+      direct: Boolean(directLink),
     });
   };
 
