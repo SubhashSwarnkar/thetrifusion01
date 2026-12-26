@@ -133,19 +133,12 @@ export default function PrivacyPage() {
               Advertising and cookies
             </h2>
             <p>
-              We may show ads through Google AdSense. The publisher ID in the
-              site code is ca-pub-3861153173590764. AdSense is not loaded on
-              pages that are only there to collect a lead or complete a tool
-              flow, including the thank-you, contact, estimate, planner,
-              timeline, appointment, discuss-project, pricing calculator, and
-              login paths, or on the 404 page. Content pages, including the
-              home page, services, and blog articles, can load it.
-            </p>
-            <p>
-              Third-party vendors, including Google, use cookies to serve ads based on a user&apos;s prior visits to this website or other websites.
-            </p>
-            <p>
-              Google&apos;s use of advertising cookies enables it and its partners to serve ads to users based on their visit to this site and/or other sites on the Internet.
+              This website does not load Google AdSense or display third-party
+              ad units. We use Google Analytics, Google Tag Manager, and Google
+              Ads conversion measurement for analytics and paid advertising
+              campaigns we run elsewhere. Those tools may use cookies and
+              similar technologies as described below and in Google&apos;s
+              policies.
             </p>
             <p>
               You can opt out of personalized advertising from Google at{" "}
@@ -191,7 +184,7 @@ export default function PrivacyPage() {
               ad user data, ad personalization, and analytics storage start as
               denied until an update. Elsewhere they start as granted. If this
               browser already has a saved choice, that choice is applied
-              immediately, before the AdSense script.
+              immediately, before Analytics and advertising tags.
             </p>
             <p>
               The cookie panel offers Accept all and Reject. It is not pinned
@@ -245,8 +238,8 @@ export default function PrivacyPage() {
               session. The consent choice stays in local storage until you
               change it or clear storage. Server logs, if the host keeps them,
               are not given a separate period in this website’s code. Provider
-              retention for Analytics, Ads, AdSense, Tag Manager, and the Meta
-              Pixel follows those products’ settings, as noted above.
+              retention for Analytics, Ads, Tag Manager, and the Meta Pixel
+              follows those products’ settings, as noted above.
             </p>
           </section>
 

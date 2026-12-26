@@ -7,7 +7,7 @@
  * - Jaipur HQ solutions stay in sitemap-solutions
  * - Apex-only sitemap locs
  *
- * Usage: node --import ./scripts/register-extensionless.mjs scripts/test-adsense-recovery-noindex.mjs
+ * Usage: node --import ./scripts/register-extensionless.mjs scripts/test-crawl-budget.mjs
  */
 import {
   BLOGS_REMOVED_FROM_SITE,

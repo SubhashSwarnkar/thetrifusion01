@@ -85,7 +85,7 @@ function urlsForChangedFile(file, all) {
   const home = all.filter((url) => url === `https://${INDEXNOW_HOST}`);
 
   if (
-    /blogData|blogPosts|dailyOrganic|upcomingEvents|organicBatch|offtopicNoindex|adsenseRecovery|indiaIndexable|trafficService/i.test(
+    /blogData|blogPosts|dailyOrganic|upcomingEvents|organicBatch|offtopicNoindex|recoveryNoindex|indiaIndexable|trafficService/i.test(
       file
     )
   ) {

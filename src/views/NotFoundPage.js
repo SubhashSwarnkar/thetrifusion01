@@ -17,23 +17,14 @@ const SUGGESTED = [
 export default function NotFoundPage() {
   useLayoutEffect(() => {
     const root = document.documentElement;
-    root.dataset.adsense = "off";
-    root.classList.remove("tf-ads-on");
-    document
-      .querySelectorAll(
-        'script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]'
-      )
-      .forEach((node) => node.remove());
-    document
-      .querySelectorAll("ins.adsbygoogle, .google-auto-placed")
-      .forEach((node) => node.remove());
+    root.dataset.notFound = "true";
     return () => {
-      delete root.dataset.adsense;
+      delete root.dataset.notFound;
     };
   }, []);
 
   return (
-    <div className="min-h-screen bg-white flex flex-col" data-adsense-page="off">
+    <div className="min-h-screen bg-white flex flex-col" data-not-found="true">
       <Header />
       <main className="flex-1 container mx-auto px-5 pt-32 pb-20 text-center">
         <p className="text-theme-purple font-bold uppercase tracking-[0.2em] text-xs mb-4">

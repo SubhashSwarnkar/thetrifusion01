@@ -1,6 +1,6 @@
 /**
- * Geo / UPI template slug set used by the former AdSense-recovery noindex
- * pass. Empty on purpose: those posts are index,follow again, with a
+ * Soft-noindex slug set used by a former crawl-budget recovery pass.
+ * Empty on purpose: those posts are index,follow again, with a
  * self-canonical, sitemap lastmod, /blog listing, and llms-full line.
  *
  * Ranking helpers stay so a later audit can still name an India-first
@@ -9,11 +9,11 @@
  * Do not add new daily posts here. Blocklist is only ARCHIVE_NOINDEX_SLUGS
  * (301) and BLOG_CANONICAL_REDIRECTS (308).
  */
-export const ADSENSE_RECOVERY_KEPT_SLUGS = new Set([
+export const RECOVERY_KEPT_SLUGS = new Set([
   "ev-charging-csms-india-cpo-guide",
 ]);
 
-export const ADSENSE_RECOVERY_NOINDEX_SLUGS = new Set();
+export const RECOVERY_NOINDEX_SLUGS = new Set();
 
 const INDIA_VARIANT_RE = /(?:^|-)india(?:n)?(?:-|$)/;
 const BROAD_VARIANT_RE =

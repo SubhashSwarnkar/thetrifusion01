@@ -1,4 +1,4 @@
-import { isAdSenseExcludedPath, pathWithoutLocale } from "lib/adsensePaths";
+import { isLeadPopupExcludedPath, pathWithoutLocale } from "lib/pathHelpers";
 
 /** localStorage + cookie key. Values are "dismissed" or "submitted". */
 export const LEAD_POPUP_STORAGE_KEY = "tf_lead_popup";
@@ -84,8 +84,8 @@ export function isCookieBannerOpen() {
 export function isNotFoundView() {
   if (typeof document === "undefined") return false;
   return (
-    document.documentElement.dataset.adsense === "off" ||
-    document.querySelector("[data-adsense-page='off']") != null
+    document.documentElement.dataset.notFound === "true" ||
+    document.querySelector("[data-not-found='true']") != null
   );
 }
 
@@ -107,7 +107,7 @@ export function isLeadPopupEligiblePath(pathname) {
 export function canCountLeadPopupTime() {
   if (typeof window === "undefined") return false;
   if (!isLeadPopupEligiblePath(window.location.pathname)) return false;
-  if (isAdSenseExcludedPath(window.location.pathname)) return false;
+  if (isLeadPopupExcludedPath(window.location.pathname)) return false;
   if (isNotFoundView()) return false;
   if (isCookieBannerOpen()) return false;
   return true;

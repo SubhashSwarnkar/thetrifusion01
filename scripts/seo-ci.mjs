@@ -39,7 +39,7 @@ async function main() {
   await run("node", [
     "--import",
     "./scripts/register-extensionless.mjs",
-    "scripts/test-adsense-recovery-noindex.mjs",
+    "scripts/test-crawl-budget.mjs",
   ]);
   await run("node", [
     "--import",

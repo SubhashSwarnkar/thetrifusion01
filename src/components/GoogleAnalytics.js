@@ -20,7 +20,6 @@ import { GOOGLE_ADS_ID, GTM_ID, META_PIXEL_ID } from "lib/trackingConfig";
  * does not disable Enhanced Measurement history tracking.
  *
  * Meta Pixel stays on first interaction or an 8s fallback.
- * AdSense loads from the standard head snippet in SiteDocument, after consent defaults.
  */
 const META_DELAY_MS = 8000;
 

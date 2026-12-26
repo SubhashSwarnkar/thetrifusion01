@@ -342,10 +342,7 @@ h6 {
   contain-intrinsic-size: auto 1200px;
 }
 
-/*
- * Clear a Google anchor ad (about 90px) plus the iOS home indicator.
- * tf-ads-on is set only on pages that load the AdSense script.
- */
+/* Floating UI clearances for the iOS home indicator / safe area. */
 .tf-float-br {
   bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
 }
@@ -366,22 +363,6 @@ h6 {
   .tf-float-br.tf-float-above-bar {
     bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
   }
-}
-
-html.tf-ads-on .tf-float-br {
-  bottom: calc(1.5rem + 5.5rem + env(safe-area-inset-bottom, 0px));
-}
-
-html.tf-ads-on .tf-float-bl {
-  bottom: calc(2rem + 5.5rem + env(safe-area-inset-bottom, 0px));
-}
-
-html.tf-ads-on .tf-cookie-banner {
-  bottom: calc(1rem + 5.5rem + env(safe-area-inset-bottom, 0px));
-}
-
-html.tf-ads-on .tf-float-br.tf-float-above-bar {
-  bottom: calc(6rem + 5.5rem + env(safe-area-inset-bottom, 0px));
 }
 
 /*
@@ -430,9 +411,6 @@ html.tf-ads-on .tf-float-br.tf-float-above-bar {
     padding-bottom: 0;
   }
 
-  html.tf-ads-on .tf-lead-popup {
-    bottom: calc(6.25rem + 5.5rem + env(safe-area-inset-bottom, 0px));
-  }
 }
 
 @media (max-width: 639px) {
@@ -468,12 +446,6 @@ html.tf-ads-on .tf-float-br.tf-float-above-bar {
   }
 }
 
-@media (min-width: 640px) {
-  html.tf-ads-on .tf-float-br.tf-float-above-bar {
-    bottom: calc(1.5rem + 5.5rem + env(safe-area-inset-bottom, 0px));
-  }
-}
-
 /* WhatsApp panel and the lead popup never share the screen. */
 html.tf-wa-open .tf-lead-root {
   display: none;
@@ -481,8 +453,8 @@ html.tf-wa-open .tf-lead-root {
 
 /*
  * WhatsApp chat. The dock keeps the FAB on the existing corner offsets
- * (safe area, anchor ad, ecommerce bar). The panel is a column: header,
- * scrolling chips, and a footer that stays visible.
+ * (safe area, ecommerce bar). The panel is a column: header, scrolling
+ * chips, and a footer that stays visible.
  */
 .tf-wa-dock {
   z-index: 120;
@@ -512,10 +484,6 @@ html.tf-wa-open .tf-lead-root {
   background: #fff;
   border: 1px solid rgba(16, 185, 129, 0.28);
   box-shadow: 0 20px 50px rgba(15, 23, 42, 0.28);
-}
-
-html.tf-ads-on .tf-wa-panel {
-  --tf-wa-sheet-bottom: 5.5rem;
 }
 
 html.tf-wa-keyboard .tf-wa-panel {
@@ -668,10 +636,6 @@ html.tf-wa-keyboard .tf-wa-send {
     transform-origin: bottom right;
   }
 
-  html.tf-ads-on .tf-wa-panel {
-    --tf-wa-dock-bottom: calc(1.5rem + 5.5rem + env(safe-area-inset-bottom, 0px));
-    --tf-wa-sheet-bottom: 0px;
-  }
 }
 
 @media (prefers-reduced-motion: no-preference) {

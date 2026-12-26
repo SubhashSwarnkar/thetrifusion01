@@ -32,13 +32,13 @@ import { dailyOrganicBatch20260930Posts } from "./dailyOrganicBatch20260930";
 import { dailyOrganicBatch20260929Posts } from "./dailyOrganicBatch20260929";
 import { dailyOrganicBatch20260928Posts } from "./dailyOrganicBatch20260928";
 import { OFFTOPIC_NOINDEX_SLUGS } from "./offtopicNoindexSlugs";
-import { ADSENSE_RECOVERY_NOINDEX_SLUGS } from "./adsenseRecoveryNoindexSlugs";
+import { RECOVERY_NOINDEX_SLUGS } from "./recoveryNoindexSlugs";
 import { BLOG_CANONICAL_REDIRECTS } from "./blogCanonicalRedirects";
 import { HOMEPAGE_INDIA_BLOG_SLUGS } from "./indiaIndexableBlogSlugs";
 
 export { BLOG_CANONICAL_REDIRECTS, HOMEPAGE_INDIA_BLOG_SLUGS };
 
-export { OFFTOPIC_NOINDEX_SLUGS, ADSENSE_RECOVERY_NOINDEX_SLUGS };
+export { OFFTOPIC_NOINDEX_SLUGS, RECOVERY_NOINDEX_SLUGS };
 
 /**
  * Legacy AI/event blog modules stay in the repo for archival reference only.
@@ -2789,7 +2789,7 @@ export function isSoftNoindexBlogPost(post) {
   if (isRedirectedBlogSlug(post.slug)) return false;
   return (
     OFFTOPIC_NOINDEX_SLUGS.has(post.slug) ||
-    ADSENSE_RECOVERY_NOINDEX_SLUGS.has(post.slug)
+    RECOVERY_NOINDEX_SLUGS.has(post.slug)
   );
 }
 
@@ -2800,11 +2800,6 @@ export function isIndexableBlogPost(_post) {
 
 export function isIndexableBlogSlug(_slug) {
   return false;
-}
-
-/** AdSense used to skip event URLs. Empty so restored pages load ads again. */
-export function eventNoindexSlugList() {
-  return [];
 }
 
 export const getPublishedBlogPosts = () =>

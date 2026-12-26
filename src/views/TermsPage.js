@@ -183,15 +183,12 @@ export default function TermsPage() {
               Advertising on the site
             </h2>
             <p>
-              The site may display third-party advertisements served by Google
-              AdSense and its partners on content pages. Ad delivery,
-              measurement, and any personalized ads are governed by Google’s
-              terms and by our Privacy Policy. Clicking an advertisement does
-              not create a contract with {siteConfig.name} for the
-              advertiser’s product. We do not control the landing page an ad
-              opens, and we are not responsible for that advertiser’s goods,
-              claims, or privacy practices. Lead and tool pages listed in the
-              Privacy Policy are not places we intend to run those ads.
+              The site does not display third-party ad units. Paid advertising
+              we run for {siteConfig.name} (for example Google Ads campaigns)
+              is measured with conversion tags described in the Privacy Policy.
+              Clicking an advertisement for our services elsewhere does not by
+              itself create a contract for a deliverable until we confirm scope
+              in writing.
             </p>
           </section>
 
@@ -201,14 +198,14 @@ export default function TermsPage() {
             </h2>
             <p>
               The site loads or links to services we do not own, including
-              Google Analytics, Google Tag Manager, Google Ads, Google
-              AdSense, the Meta Pixel, EmailJS for form delivery, a WhatsApp
-              chat link, and Tawk.to live chat when that script is configured.
-              Your use of those services is also subject to their terms. A
-              failure or change in a third-party script does not make us
-              liable for lost measurements or for a form that could not be
-              delivered because the provider was unavailable. If a form fails,
-              email contact@thetrifusion.in or call +91 63781 33780.
+              Google Analytics, Google Tag Manager, Google Ads conversion
+              tags, the Meta Pixel, EmailJS for form delivery, a WhatsApp chat
+              link, and Tawk.to live chat when that script is configured. Your
+              use of those services is also subject to their terms. A failure
+              or change in a third-party script does not make us liable for
+              lost measurements or for a form that could not be delivered
+              because the provider was unavailable. If a form fails, email
+              contact@thetrifusion.in or call +91 63781 33780.
             </p>
           </section>
 

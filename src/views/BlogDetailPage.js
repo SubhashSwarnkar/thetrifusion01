@@ -6,12 +6,6 @@ import Header from "parts/Header";
 import Footer from "parts/Footer";
 import Breadcrumbs from "components/Breadcrumbs";
 import SEO from "components/common/SEO";
-import {
-  BlogAdBottom,
-  BlogAdSenseAuto,
-  BlogAdSidebar,
-  BlogAdTop,
-} from "components/BlogAdSense";
 import { SITE_URL } from "lib/seoConfig";
 import { WHATSAPP_NUMBER, COMPANY_PHONE_DISPLAY } from "data/companyInfo";
 import { siteConfig } from "config/site";
@@ -58,7 +52,6 @@ export default function BlogDetailPage({
       <Header />
       <Breadcrumbs />
       {languageSwitcher}
-      <BlogAdSenseAuto />
       <main className="container mx-auto max-w-6xl px-5 py-20">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_280px]">
           <article className="min-w-0">
@@ -101,8 +94,6 @@ export default function BlogDetailPage({
               />
             </div>
 
-            <BlogAdTop />
-
             <BlogToc items={post.toc} variant="mobile" />
 
             <div className="prose prose-lg max-w-none">
@@ -117,8 +108,6 @@ export default function BlogDetailPage({
                 </p>
               )}
             </div>
-
-            <BlogAdBottom />
 
             {/* Skip duplicate FAQ block when the article body already has an FAQ heading. */}
             {faqs.length > 0 &&
@@ -312,13 +301,8 @@ export default function BlogDetailPage({
           <aside className="hidden lg:block">
             <div className="sticky top-24 space-y-6">
               <BlogToc items={post.toc} variant="sidebar" />
-              <BlogAdSidebar />
             </div>
           </aside>
-        </div>
-
-        <div className="mt-8 lg:hidden">
-          <BlogAdSidebar />
         </div>
       </main>
       <Footer />

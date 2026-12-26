@@ -1,6 +1,5 @@
 import { siteConfig } from "config/site";
 import { SITE_NAME, SITE_URL, pageMetadata, pages } from "lib/seoConfig";
-import { ADSENSE_CLIENT_ID } from "lib/trackingConfig";
 
 const home = pageMetadata("/");
 const googleVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION;
@@ -51,6 +50,5 @@ export const rootMetadata = {
     "theme-color": "#0f172a",
     "geo.region": "IN-RJ",
     "geo.placename": "Jaipur",
-    "google-adsense-account": ADSENSE_CLIENT_ID,
   },
 };
