@@ -10,9 +10,9 @@ import { LIVE, NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: named lead-engineer bios + personal LinkedIn URLs.
  */
 export default {
-  contentUpdatedAt: "2026-12-23",
-  metaTitle: "Custom Software Development Company in India | From ₹1,00,000",
-  bannerTitle: "Custom Software Development Company in India",
+  contentUpdatedAt: "2026-12-26",
+  metaTitle: "Software Development Company in Jaipur, Rajasthan & India",
+  bannerTitle: "Software Development Company in Jaipur, Rajasthan & India",
   metaDescription:
     "Portals, CRM/ERP modules, APIs and SaaS MVPs for Indian SMEs. Written scope, weekly demos, you own the code. MVPs from ₹1,00,000 in 6–12 weeks.",
   keywords:
@@ -309,6 +309,11 @@ export default {
       question: "Do I need to visit your Jaipur office?",
       answer:
         "No. Delivery is remote with weekly demos for clients across India. The office is at 5th Floor, Amoro Building, Patrakar Colony, Jaipur, Rajasthan 302020. You can visit by appointment, Monday to Saturday, 10 AM–7 PM IST.",
+    },
+    {
+      question: "Are you a software development company in Jaipur?",
+      answer:
+        "Yes. TheTriFusion (Trifusion Infotech Private Limited) is a software development company based at 5th Floor, Amoro Building, Patrakar Colony, Jaipur, Rajasthan 302020. We deliver remotely across Rajasthan and India with weekly demos; you can visit the Jaipur office by appointment, Monday to Saturday, 10 AM–7 PM IST.",
     },
     {
       question: "How is this different from website development?",

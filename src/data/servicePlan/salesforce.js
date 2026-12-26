@@ -245,7 +245,7 @@ export default {
       paragraphs: [
         "Flows, Apex and integrations on an org you already pay for, from ₹80,000. If a commissions CRM will not fit, see [custom CRM](/services/crm-erp-development).",
         "Indian mid-market teams often already pay for Sales Cloud and then ask for a commissions tree, Tally invoice sync, or a WhatsApp note on the lead. We implement what Fits Flows first. Apex and LWC when Flows are not enough. We are an independent Salesforce development team, not a Salesforce consulting partner. Published work starts from ₹80,000. If the cheaper long-term answer is a custom CRM, we say so before you buy more licences.",
-        `Kickoff is a video review of your org with the access you grant, or a visit to ${NAP_LINE} when a Jaipur sales team wants to walk through the sandbox in person. Hindi field labels are ordinary when your sales team works in Hindi. Website or ERP connections are scoped after we read the other system’s docs. Partner vs independent buying notes: [Salesforce partner vs independent developer](/blog/salesforce-partner-vs-independent-developer-india-2026).`,
+        `Kickoff is a video review of your org with the access you grant, or a visit to ${NAP_LINE} when a Jaipur sales team wants to walk through the sandbox in person. Delivery across Rajasthan and India is from our Jaipur studio — see [software company in Rajasthan](/solutions/software-company-rajasthan). Hindi field labels are ordinary when your sales team works in Hindi. Website or ERP connections are scoped after we read the other system’s docs. Partner vs independent buying notes: [Salesforce partner vs independent developer](/blog/salesforce-partner-vs-independent-developer-india-2026).`,
       ],
     },
   ],

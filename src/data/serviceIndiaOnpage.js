@@ -35,23 +35,25 @@ function citySection(heading, paragraphs, links) {
 
 export const serviceIndiaOnpage = {
   "website-development": {
-    contentUpdatedAt: "2026-12-23",
-    // Keep title; H1 trimmed (drop generic "Jaipur Studio"). Location copy lives in servicePlan.
-    metaTitle: "Website Development Company in India | From ₹15,000",
-    bannerTitle: "Website Development Company in India",
+    contentUpdatedAt: "2026-12-26",
+    metaTitle: "Website Development Company in Jaipur & India | From ₹15,000",
+    bannerTitle: "Website Development Company in Jaipur & India",
     metaDescription:
       "Business websites, WordPress, Next.js and ecommerce built in Jaipur for all India. From ₹15,000, live in 3–8 weeks, with SEO set up at launch.",
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "software-development": {
-    metaTitle: "Custom Software Development Company in India | From ₹1,00,000",
-    bannerTitle: "Custom Software Development Company in India",
+    contentUpdatedAt: "2026-12-26",
+    metaTitle: "Software Development Company in Jaipur, Rajasthan & India",
+    bannerTitle: "Software Development Company in Jaipur, Rajasthan & India",
     metaDescription:
       "Portals, CRM/ERP modules, APIs and SaaS MVPs for Indian SMEs. Written scope, weekly demos, you own the code. MVPs from ₹1,00,000 in 6–12 weeks.",
     schemaAreaServed: INDIA_AREA_SERVED,
   },
   "mobile-app-development": {
-    metaTitle: "Mobile App Development Cost in Rajasthan & Jaipur | From ₹50,000",
+    contentUpdatedAt: "2026-12-26",
+    metaTitle:
+      "Mobile App Development Company in Jaipur, Rajasthan | From ₹50,000",
     bannerTitle:
       "Mobile App Development Company in Jaipur, Rajasthan: iOS and Android App Cost",
     metaDescription:
@@ -303,7 +305,7 @@ export const serviceIndiaOnpage = {
         id: "india-city-pages",
         heading: "EV charging software from Jaipur for operators across India",
         paragraphs: [
-          "White-label EV charging management software (CMS & app) for Indian CPOs, fleets and charger owners — from ₹4,50,000 ex-GST after discovery. Live client proof: [PlugOne](/portfolio/plugone-ev-charging-platform) (OCPP + OCPI; Ecoplug, Sonic, ChargeMOD, ChargeIndia). See [custom software](/services/software-development) when charging sits inside a larger product; [Android](/services/android-app-development) when drivers need a Play Store client.",
+          "White-label EV charging management software (CMS & app) for Indian CPOs, fleets and charger owners — built from Jaipur as a [software company in Rajasthan](/solutions/software-company-rajasthan), from ₹4,50,000 ex-GST after discovery. Live client proof: [PlugOne](/portfolio/plugone-ev-charging-platform) (OCPP + OCPI; Ecoplug, Sonic, ChargeMOD, ChargeIndia). See [custom software](/services/software-development) when charging sits inside a larger product; [Android](/services/android-app-development) when drivers need a Play Store client.",
         ],
       },
     ],

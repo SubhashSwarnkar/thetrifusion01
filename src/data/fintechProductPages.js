@@ -623,7 +623,7 @@ export const fintechProductPages = [
     slug: "recharge-software",
     path: `${FINTECH_HUB_PATH}/recharge-software`,
     breadcrumbName: "Recharge software",
-    contentUpdatedAt: "2026-12-23",
+    contentUpdatedAt: "2026-12-26",
     metaTitle: "Recharge Software Development Company India | Mobile & DTH",
     h1: "Recharge Software Development Company in India — Mobile & DTH Panels",
     metaDescription:
@@ -739,6 +739,14 @@ export const fintechProductPages = [
         ],
       },
       {
+        heading:
+          "Recharge software development from Jaipur for businesses across Rajasthan and India",
+        paragraphs: [
+          "TheTriFusion builds white-label recharge software from our Jaipur office at 5th Floor, Amoro Building, Patrakar Colony, Jaipur, Rajasthan 302020. Delivery is remote with weekly demos for retailer networks across Rajasthan and India — the same model we use as a [software company in Rajasthan](/solutions/software-company-rajasthan).",
+          "Published fintech plans start from ₹99,999 (starting price, ex-GST). You bring the recharge aggregator API; we build the retailer, distributor and admin panels. Visits to the Patrakar Colony studio are by appointment, Monday to Saturday, 10 AM–7 PM IST.",
+        ],
+      },
+      {
         heading: "Handover for a recharge panel",
         paragraphs: [
           "At handover you receive the branded retailer recharge flow, distributor balance tools, admin with operator filters and failure-reason reports, a short pending-retry policy aligned to partner codes, and notes on how plan-fetch updates when the aggregator changes pack APIs. Source and environments follow the contract.",
@@ -821,6 +829,12 @@ export const fintechProductPages = [
         question: "Is utility bill pay part of recharge software?",
         answer:
           "Usually no — enrolled utility bills belong on Bharat BillPay via the BBPS page. Recharge software here is prepaid mobile, DTH and similar top-ups on your aggregator.",
+      },
+      {
+        question:
+          "Do you build recharge software for businesses in Jaipur and Rajasthan?",
+        answer:
+          "Yes. TheTriFusion builds recharge software from 5th Floor, Amoro Building, Patrakar Colony, Jaipur, Rajasthan 302020, with remote delivery and weekly demos for businesses across Jaipur, Rajasthan and India. You bring the aggregator API; published plans start from ₹99,999 (starting price, ex-GST).",
       },
     ],
     related: [

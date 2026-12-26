@@ -14,8 +14,10 @@ const ORGANIZATION_ID = `${siteConfig.url}/#organization`;
 const LOCAL_BUSINESS_ID = `${siteConfig.url}/#localbusiness`;
 export const FOUNDER_ID = `${siteConfig.url}/#founder`;
 
-/** India and worldwide. No invented coordinates or city-level office pins. */
+/** HQ city + state + India + worldwide. No invented coordinates. */
 const AREA_SERVED = [
+  { "@type": "City", name: "Jaipur" },
+  { "@type": "AdministrativeArea", name: "Rajasthan" },
   { "@type": "Country", name: "India" },
   { "@type": "Place", name: "Worldwide" },
 ];
@@ -287,7 +289,8 @@ export function websiteSchema() {
 
 /**
  * Sitewide graph: Organization + WebSite + Founder.
- * LocalBusiness is emitted only on homepage and /contact (see those routes).
+ * LocalBusiness is emitted on homepage, /contact, /services, /services/*,
+ * and Jaipur HQ /solutions/* landings (same @id / NAP — do not diverge).
  */
 export function siteGraphSchema() {
   return {

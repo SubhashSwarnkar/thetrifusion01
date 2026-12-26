@@ -279,6 +279,63 @@ export default function ServicesPage({ relatedGuides = [] }) {
                 BBPS / AEPS / DMT / recharge pages have their own URLs so intents
                 do not compete.
               </p>
+              <p className="mt-4 font-light text-base text-gray-500 leading-relaxed max-w-2xl">
+                Serving Jaipur, Rajasthan and India from our Patrakar Colony
+                studio — see{" "}
+                <a
+                  href={absoluteSiteUrl(
+                    "/solutions/software-company-rajasthan"
+                  )}
+                  className="font-semibold text-theme-purple hover:underline"
+                >
+                  software company in Rajasthan
+                </a>
+                , plus priority pages for{" "}
+                <a
+                  href={absoluteSiteUrl("/services/software-development")}
+                  className="font-semibold text-theme-purple hover:underline"
+                >
+                  software development
+                </a>
+                ,{" "}
+                <a
+                  href={absoluteSiteUrl("/services/website-development")}
+                  className="font-semibold text-theme-purple hover:underline"
+                >
+                  website development
+                </a>
+                ,{" "}
+                <a
+                  href={absoluteSiteUrl("/services/mobile-app-development")}
+                  className="font-semibold text-theme-purple hover:underline"
+                >
+                  mobile apps
+                </a>
+                ,{" "}
+                <a
+                  href={absoluteSiteUrl("/services/erp-software-development")}
+                  className="font-semibold text-theme-purple hover:underline"
+                >
+                  ERP
+                </a>
+                ,{" "}
+                <a
+                  href={absoluteSiteUrl(
+                    "/services/ev-charging-app-development"
+                  )}
+                  className="font-semibold text-theme-purple hover:underline"
+                >
+                  EV charging
+                </a>
+                , and{" "}
+                <a
+                  href={absoluteSiteUrl("/services/fintech-app-development")}
+                  className="font-semibold text-theme-purple hover:underline"
+                >
+                  fintech
+                </a>
+                .
+              </p>
             </div>
             <nav aria-label="Service groups" className="flex flex-wrap gap-2">
               {groups.map((group) => (

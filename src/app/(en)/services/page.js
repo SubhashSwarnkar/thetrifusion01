@@ -3,7 +3,12 @@ import JsonLd from "components/JsonLd";
 import { services } from "data/servicesData";
 import { fintechProductPages } from "data/fintechProductPages";
 import { SERVICE_HUB_FAQS } from "data/serviceHub";
-import { breadcrumbSchema, faqSchema, itemListSchema } from "lib/schema";
+import {
+  breadcrumbSchema,
+  faqSchema,
+  itemListSchema,
+  localBusinessSchema,
+} from "lib/schema";
 import { pageMetadata } from "lib/seoConfig";
 import { getLatestMarkdownGuides } from "lib/blogMarkdown";
 
@@ -21,6 +26,7 @@ export default function RoutePage() {
 
   return (
     <>
+      <JsonLd data={localBusinessSchema()} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },

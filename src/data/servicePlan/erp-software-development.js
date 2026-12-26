@@ -41,7 +41,7 @@ export default {
       heading: "What ERP means on this page",
       paragraphs: [
         "ERP here is the operating system of the business: stock that matches the invoice, purchase orders that match goods receipt, production that consumes BOMs, and a ledger that closes GST without a weekend of spreadsheet surgery. It is not a sales CRM with an inventory tab bolted on. If your brief is leads, stages, WhatsApp follow-ups and quotations, start on [custom CRM development](/services/crm-erp-development). If your brief is warehouses, job cards, GST books and branch stock, stay here.",
-        "We build from Jaipur for SMEs across Rajasthan and India. Delivery is remote with weekly demos. Hosting and cloud accounts should sit in your company's name. Related greenfield work that is not a full ERP sits on [custom software development](/services/software-development); spreadsheet cutovers without a full module map sit on [business modernization](/services/business-modernization).",
+        "We build from Jaipur for SMEs across Rajasthan and India as a [software company in Rajasthan](/solutions/software-company-rajasthan). Delivery is remote with weekly demos. Hosting and cloud accounts should sit in your company's name. Related greenfield work that is not a full ERP sits on [custom software development](/services/software-development); spreadsheet cutovers without a full module map sit on [business modernization](/services/business-modernization).",
       ],
       included: [
         "Finance and accounting with GST invoices, credit/debit notes, and Tally export or sync when scoped",

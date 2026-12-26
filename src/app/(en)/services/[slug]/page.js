@@ -8,6 +8,7 @@ import { hreflangLanguagesForPath } from "data/i18n/routes";
 import {
   breadcrumbSchema,
   faqSchema,
+  localBusinessSchema,
   serviceSchema,
   softwareApplicationSchema,
   webPageSchema,
@@ -71,6 +72,7 @@ export default function RoutePage({ params }) {
     <>
       {service ? (
         <>
+          <JsonLd data={localBusinessSchema()} />
           <JsonLd
             data={serviceSchema({
               name: shortServiceName,

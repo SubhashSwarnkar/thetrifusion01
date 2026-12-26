@@ -127,32 +127,32 @@ export const featuredSolutionNav = [
   },
   {
     slug: "website-development-company-jaipur",
-    navLabel: "Websites",
+    navLabel: "Website development in Jaipur",
     group: "jaipur-hq",
   },
   {
     slug: "custom-software-development-jaipur",
-    navLabel: "Custom software",
+    navLabel: "Custom software in Jaipur",
     group: "jaipur-hq",
   },
   {
     slug: "mobile-app-development-company-jaipur",
-    navLabel: "Mobile apps",
+    navLabel: "Mobile app development in Jaipur",
     group: "jaipur-hq",
   },
   {
     slug: "digital-marketing-company-jaipur",
-    navLabel: "Digital marketing",
+    navLabel: "Digital marketing in Jaipur",
     group: "jaipur-hq",
   },
   {
     slug: "fintech-app-development-jaipur",
-    navLabel: "Fintech",
+    navLabel: "Fintech app development in Jaipur",
     group: "jaipur-hq",
   },
   {
     slug: "ecommerce-website-development-jaipur",
-    navLabel: "Ecommerce",
+    navLabel: "Ecommerce development in Jaipur",
     group: "jaipur-hq",
   },
 ];

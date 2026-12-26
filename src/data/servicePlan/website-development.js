@@ -10,10 +10,9 @@ import { LIVE, MAPS_SEARCH, NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: team size phrasing beyond “about ten” if you want a precise number on-page.
  */
 export default {
-  contentUpdatedAt: "2026-12-23",
-  metaTitle: "Website Development Company in India | From ₹15,000",
-  // Keep title; H1 trimmed (drop generic "Jaipur Studio").
-  bannerTitle: "Website Development Company in India",
+  contentUpdatedAt: "2026-12-26",
+  metaTitle: "Website Development Company in Jaipur & India | From ₹15,000",
+  bannerTitle: "Website Development Company in Jaipur & India",
   metaDescription:
     "Business websites, WordPress, Next.js and ecommerce built in Jaipur for all India. From ₹15,000, live in 3–8 weeks, with SEO set up at launch.",
   keywords:
@@ -305,6 +304,11 @@ export default {
       question: "How do I get a quote for my website?",
       answer:
         "Send your business name, the pages you need, two reference sites you like and your deadline on WhatsApp at +91 63781 33780 or through the contact form. We reply with a written scope and price.",
+    },
+    {
+      question: "Are you a website development company in Jaipur?",
+      answer:
+        "Yes. TheTriFusion is a website development company based at 5th Floor, Amoro Building, Patrakar Colony, Jaipur, Rajasthan 302020. We build business sites for clients across Rajasthan and India with remote delivery and weekly demos; visits to the Jaipur office are by appointment, Monday to Saturday, 10 AM–7 PM IST.",
     },
   ],
   replaceRelatedLinks: true,

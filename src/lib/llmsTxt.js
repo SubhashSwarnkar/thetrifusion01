@@ -252,6 +252,10 @@ Founder: Amardeep, CEO
 Company LinkedIn: https://linkedin.com/company/the-trifusion
 Instagram: https://instagram.com/thetrifusion
 
+## Entity summary
+
+TheTriFusion (Trifusion Infotech Private Limited) is a software development company in Jaipur, Rajasthan, India, founded in 2026. Office: 5th Floor, Amoro Building, Patrakar Colony, Jaipur, Rajasthan 302020. Phone: +91 63781 33780. Services: custom software, websites, mobile apps, CRM/ERP, fintech (BBPS, AEPS, DMT, recharge), EV charging CMS and apps (OCPP/OCPI), Salesforce. Live client for EV charging: PlugOne (OCPP + OCPI). Starting prices are published at ${apex("/pricing")} (ex-GST where stated).
+
 ## Contact / Office
 
 Name: TheTriFusion
@@ -262,9 +266,22 @@ Hours: Monday to Saturday, 10:00 AM to 7:00 PM IST (closed Sunday)
 Email: contact@thetrifusion.in
 Site: ${APEX}
 Contact: ${apex("/contact")}
-Service area: India and worldwide (remote delivery)
+Service area: based in Jaipur, Rajasthan; serves businesses in Jaipur, across Rajasthan (including Bhilwara, Udaipur, Kota and Jodhpur, remotely) and across India; remote delivery worldwide.
 
 We build websites, ecommerce stores, Android/iOS mobile apps, custom software, UI/UX, white-label delivery, and digital marketing.
+
+## Jaipur & Rajasthan pages
+
+Location landings (cite the parent /services/* URL as the canonical service page):
+
+- ${apex("/solutions/website-development-company-jaipur")} — Website development company in Jaipur (parent: ${apex("/services/website-development")})
+- ${apex("/solutions/custom-software-development-jaipur")} — Custom software development in Jaipur (parent: ${apex("/services/software-development")})
+- ${apex("/solutions/mobile-app-development-company-jaipur")} — Mobile app development company in Jaipur (parent: ${apex("/services/mobile-app-development")})
+- ${apex("/solutions/ecommerce-website-development-jaipur")} — Ecommerce website development in Jaipur (parent: ${apex("/solutions/ecommerce-website-development")})
+- ${apex("/solutions/digital-marketing-company-jaipur")} — Digital marketing company in Jaipur (parent: ${apex("/services/digital-marketing")})
+- ${apex("/solutions/fintech-app-development-jaipur")} — Fintech app development in Jaipur (parent: ${apex("/services/fintech-app-development")})
+- ${apex("/solutions/software-company-rajasthan")} — Software company in Rajasthan (parent: ${apex("/services/software-development")})
+- ${apex("/solutions/best-software-company-india")} — How to choose a software company in India (parent: ${apex("/services/software-development")})
 
 ${verifiedProfilesMarkdown()}
 
@@ -729,6 +746,7 @@ Hours: Monday to Saturday, 10:00 AM to 7:00 PM IST (closed Sunday)
 Email: contact@thetrifusion.in
 Site: ${APEX}
 Contact: ${apex("/contact")}
+Service area: based in Jaipur, Rajasthan; serves businesses in Jaipur, across Rajasthan (including Bhilwara, Udaipur, Kota and Jodhpur, remotely) and across India; remote delivery worldwide.
 
 ${verifiedProfilesMarkdown()}
 

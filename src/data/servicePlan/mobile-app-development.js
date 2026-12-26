@@ -8,8 +8,9 @@ import { LIVE, NAP_LINE, TEAM } from "./_shared";
  * TODO OWNER: client quotes for PlugOne and Connect Dairy.
  */
 export default {
-  contentUpdatedAt: "2026-12-24",
-  metaTitle: "Mobile App Development Cost in Rajasthan & Jaipur | From ₹50,000",
+  contentUpdatedAt: "2026-12-26",
+  metaTitle:
+    "Mobile App Development Company in Jaipur, Rajasthan | From ₹50,000",
   bannerTitle:
     "Mobile App Development Company in Jaipur, Rajasthan: iOS and Android App Cost",
   metaDescription:

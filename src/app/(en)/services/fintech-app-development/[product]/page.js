@@ -8,6 +8,7 @@ import {
 import {
   breadcrumbSchema,
   faqSchema,
+  localBusinessSchema,
   serviceSchema,
   webPageSchema,
 } from "lib/schema";
@@ -42,6 +43,7 @@ export default function RoutePage({ params }) {
 
   return (
     <>
+      <JsonLd data={localBusinessSchema()} />
       <JsonLd
         data={serviceSchema({
           name: page.h1,
