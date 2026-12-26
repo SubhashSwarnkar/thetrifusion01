@@ -104,7 +104,7 @@ Our [pricing page](https://thetrifusion.in/pricing) lists three illustrative on-
 |---|---|---|
 | Basic | ₹50,000 / project | 20 hours/month, standard developer, email support, basic project management, monthly reporting |
 | Standard | ₹1,50,000 / project | 40 hours/month, senior developer, priority support, advanced project management, weekly reporting, dedicated manager |
-| Premium | ₹3,00,000 / project | 80+ hours/month, expert developers, 24/7 support, full project management, daily reporting, dedicated team, flexible scaling |
+| Premium | ₹3,00,000 / project | 80+ hours/month, expert developers, Priority support (Mon–Sat, 10 AM–7 PM IST), full project management, daily reporting, dedicated team, flexible scaling |
 
 We do not publish a monthly rate card for full-time seats. As our [on-demand page](https://thetrifusion.in/services/on-demand) says, monthly and part-time rates are quoted in writing once we know the stack and hours. Any vendor's headline rate means little until you compare the same hours, seniority and reporting.
 

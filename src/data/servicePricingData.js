@@ -43,7 +43,7 @@ export const getAllServicePricingPlans = () => {
             "Premium UI/UX design",
             "Complete documentation",
             "6 months support",
-            "24/7 priority support",
+            "Priority support (Mon–Sat, 10 AM–7 PM IST)",
             "Advanced API integration",
             "Cloud deployment",
             "Performance optimization",
@@ -238,7 +238,7 @@ export const getAllServicePricingPlans = () => {
             "Unlimited processes",
             "Full documentation",
             "6 months support",
-            "24/7 support",
+            "Priority support (Mon–Sat, 10 AM–7 PM IST)",
             "Advanced integrations",
             "Performance monitoring"
           ]
@@ -265,7 +265,7 @@ export const getAllServicePricingPlans = () => {
             "All systems",
             "Full documentation",
             "6 months support",
-            "24/7 support",
+            "Priority support (Mon–Sat, 10 AM–7 PM IST)",
             "Change management",
             "Ongoing optimization"
           ]
@@ -292,7 +292,7 @@ export const getAllServicePricingPlans = () => {
             "Unlimited users",
             "Advanced training",
             "6 months support",
-            "24/7 support",
+            "Priority support (Mon–Sat, 10 AM–7 PM IST)",
             "Custom development",
             "Ongoing optimization"
           ]
@@ -319,7 +319,7 @@ export const getAllServicePricingPlans = () => {
             "Deep learning",
             "Complete documentation",
             "6 months support",
-            "24/7 support",
+            "Priority support (Mon–Sat, 10 AM–7 PM IST)",
             "Continuous learning",
             "Performance optimization"
           ]
@@ -346,7 +346,7 @@ export const getAllServicePricingPlans = () => {
             "Full monitoring suite",
             "Complete documentation",
             "6 months support",
-            "24/7 support",
+            "Priority support (Mon–Sat, 10 AM–7 PM IST)",
             "Cloud infrastructure",
             "Performance optimization"
           ]
@@ -370,7 +370,7 @@ export const getAllServicePricingPlans = () => {
           premium: [
             "80+ hours/month",
             "Expert developers",
-            "24/7 support",
+            "Priority support (Mon–Sat, 10 AM–7 PM IST)",
             "Full project management",
             "Daily reporting",
             "Dedicated team",
